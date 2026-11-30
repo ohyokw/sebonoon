@@ -1,13 +1,15 @@
 {
- "lastAttemptAt": "2026-11-29T21:42:43.597Z",
- "lastSuccessAt": "2026-11-29T21:42:43.597Z",
- "status": "ok",
- "errors": [],
+ "lastAttemptAt": "2026-11-30T13:27:18.996Z",
+ "lastSuccessAt": "2026-11-30T13:27:18.996Z",
+ "status": "partial",
+ "errors": [
+  "GN:Associated Press: 429 Too Many Requests — https://news.google.com/rss/search?q=when%3A1d%20source%3A%22Associated%20Press%22&hl=en-US&gl=US&ceid=US:en"
+ ],
  "quality": {
   "passed": true,
-  "score": 90,
+  "score": 100,
   "reasons": [
-   "-10 중복 제목 10건"
+   "모든 품질 기준 통과"
   ]
  }
 }
