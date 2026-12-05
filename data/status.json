@@ -1,13 +1,13 @@
 {
- "lastAttemptAt": "2026-12-04T17:54:26.300Z",
- "lastSuccessAt": "2026-12-04T17:54:26.300Z",
+ "lastAttemptAt": "2026-12-05T02:53:17.668Z",
+ "lastSuccessAt": "2026-12-05T02:53:17.668Z",
  "status": "ok",
  "errors": [],
  "quality": {
   "passed": true,
-  "score": 90,
+  "score": 100,
   "reasons": [
-   "-10 중복 제목 13건"
+   "모든 품질 기준 통과"
   ]
  }
 }
