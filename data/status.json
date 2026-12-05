@@ -1,11 +1,8 @@
 {
- "lastAttemptAt": "2026-12-05T11:49:47.547Z",
- "lastSuccessAt": "2026-12-05T11:49:47.547Z",
- "status": "partial",
- "errors": [
-  "GN토픽/headlines/section/topic/WORLD: 429 Too Many Requests — https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
-  "GN:Reuters: 429 Too Many Requests — https://news.google.com/rss/search?q=when%3A1d%20%22artificial%20intelligence%22%20source%3AReuters&hl=en-US&gl=US&ceid=US:en"
- ],
+ "lastAttemptAt": "2026-12-05T21:52:03.632Z",
+ "lastSuccessAt": "2026-12-05T21:52:03.632Z",
+ "status": "ok",
+ "errors": [],
  "quality": {
   "passed": true,
   "score": 100,
