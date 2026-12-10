@@ -1,207 +1,213 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-09T16:29:16.705Z",
+ "generatedAt": "2026-12-10T09:30:23.516Z",
  "date": "2026-12-10",
  "news": {
   "world": [
    {
-    "title": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMEo5UmlsY0lnWHpUWGV5dDY1UWVFTkZQZmZ3ODBQMzNpZGxkU1RzS3hNYlZlalRNazBCcjhQX1FfVWxuX1pUWUVvb3JrSnZCUUNrWk1fMEtFdXpaMnk0YUpxLVF0OFU?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Wed, 09 Dec 2026 14:46:00 GMT"
-   },
-   {
-    "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
-    "link": "https://www.yna.co.kr/view/AKR20261210001400072",
-    "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:21:28 +0900"
-   },
-   {
-    "title": "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합)",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjcGc1WEc5OTBsSEM0MFlGYzJaZHk2Nml4LWl1Rjk3LUpRa1QxQmtSY1NvMHZaSG5INk5OQkpPbU02YzlZb2dXT2NEZ1o2Yzl4dGNF?oc=5",
+    "title": "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\"",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZ1Q5Q1RVVl94SWVJZ1VpOXNhOFZjNUlsV2wwR3F2bEoxb2xXQkJqTE9lRXllQXA1Uklzcm96djRLZG1YNXBNWUVaeUxXSDdxVXJF?oc=5",
     "source": "뉴스1",
-    "pubDate": "Wed, 09 Dec 2026 12:36:57 GMT"
+    "pubDate": "Thu, 10 Dec 2026 07:28:55 GMT"
    },
    {
-    "title": "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소",
-    "link": "https://www.yna.co.kr/view/AKR20261210002200085",
+    "title": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261210151451089",
     "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:19:04 +0900"
+    "pubDate": "Thu, 10 Dec 2026 17:55:15 +0900"
    },
    {
-    "title": "아이젠코트, 초정통파 정당과 연정합의…네타냐후 축출 '청신호'",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtTGlsdDA0aVI0bkQxVUVuLUFucUdCd2RwMTgtaF9pMkJscWwxWklyRFZ0Rm11ZVVyUkgyeUthcUtyXzdoT0Z0aWN1VHJjV3FJVHJMYjNUZG1zMXfSAWBBVV95cUxPd3Y2U3VOS0twRlAzc1lKVzhpQVNhYWh0OGhZdzZwQndhY2NlNVJ5a2h1dU5PRC1MZG92UHVkSWxJMVlnUGk5VXVYaEpYWV9aREpQOEdhN3B1WGYzbG9OcTE?oc=5",
+    "title": "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJUlU5ckFWT1lBZVFobHhUdWRaeEotRDFrRkw4SXNOVlNlOTNZdVlZNFlBek55dTZDWFdWSmowanNsOTdEanJSSzNKYVY3czNCYlZnZUdZbVdyV3dkX0E?oc=5",
+    "source": "YTN",
+    "pubDate": "Thu, 10 Dec 2026 06:40:00 GMT"
+   },
+   {
+    "title": "[쇼츠] 방화복 불타는데도 사투 벌인 '현실판 슈퍼히어로'",
+    "link": "https://www.yna.co.kr/view/AKR20261210180500704",
     "source": "연합뉴스",
-    "pubDate": "Wed, 09 Dec 2026 13:28:20 GMT"
+    "pubDate": "Thu, 10 Dec 2026 17:46:53 +0900"
    },
    {
-    "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261209152151009",
+    "title": "美국무, 트럼프 비판한 젤렌스키 향해 \"감사함 몰라\" 직격",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBeUtXRkFWRUg5WGZlRGViVjVQcUJIMk1EQVNlUG9YUTd4aE5OMHFrNWVIbnlocy04RU5sRG1HRjBUNVVPMGxkUEREbW0xQUhVS3JSZDl5WkNJSGfSAWBBVV95cUxPcEZvbWQtTjk3TmFTLWxTSFYtdDA5YW9DMS1sVlAwa3haUk5iX0w3ZGFkYVpLWWlEZ0lKb0xWcEhxNEZhZmVMMThSUml0bFg5QWFsejZodF9Na1I1SXdvT00?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:15:33 +0900"
+    "pubDate": "Wed, 09 Dec 2026 22:24:23 GMT"
    },
    {
-    "title": "中, 전투기·무인기에 극초음속 미사일…소형화 기술 과시",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96SW96M2dBenV0QzlUa1hCM0d2UHhGczhfU0VsQ09VRzBQVXl0RnNBbGlNb2xvbzY0blExT0MtWXc3N3VZUGdiMS05ZjdadFNXVXBLanJkdkNjdkNYMXZwNEgwWmE5ZlE?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Wed, 09 Dec 2026 01:42:00 GMT"
-   },
-   {
-    "title": "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\"",
-    "link": "https://www.yna.co.kr/view/AKR20261209119400009",
+    "title": "[영상] 방화복 불타는데도…사투 벌인 카자흐스탄 소방관",
+    "link": "https://www.yna.co.kr/view/AKR20261210175300704",
     "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:00:02 +0900"
+    "pubDate": "Thu, 10 Dec 2026 17:31:47 +0900"
    },
    {
-    "title": "챗GPT, 총기난사범에 시뮬레이션 제공…시나리오 그대로 범행",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92RW1QTGhhMlZGU3Z6REdoYTlwM3BUa19TX0tRSXQ0alFaTlYtVkZqbzBReUFvVEk1SVJlbFRCdDZ1ME82Zmd6QVpZeU1LRjR5ZEpEeVZmbUtqWlHSAWBBVV95cUxPYV9SSUFXZVlZdHV0TFhURFRwVU9hSXR5Q2dPbjhZZlZuMzc0cXdZZnJZeTFHd0ZxNG1mT0tzeFZnVTZwQV9YanE2U2JzN1lWSTNfVzZNaGJOTk9BOFJ2WmQ?oc=5",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 09 Dec 2026 03:29:07 GMT"
+    "title": "트럼프, 이란戰 철군 민주당 요구 거부…\"이기는 중인데 나오라니\"",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpncDF3eE1OZjJYbjZudFhoQlQwc3F2cE04SEZKc0tmUUpwaC14S1NVU05xU015MGZfZ1Vma1VkZ3ItYzNlQkg3RG16TXlFWVVsVTgwbFY?oc=5",
+    "source": "뉴스1",
+    "pubDate": "Thu, 10 Dec 2026 05:24:18 GMT"
    },
    {
-    "title": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\"",
-    "link": "https://www.yna.co.kr/view/AKR20261210000900071",
+    "title": "[영상] \"작년과는 완전히 달랐다\" 김정은 방중 그날…베이징에선",
+    "link": "https://www.yna.co.kr/view/AKR20261210174500797",
     "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 00:42:05 +0900"
+    "pubDate": "Thu, 10 Dec 2026 17:21:45 +0900"
+   },
+   {
+    "title": "채찍·죽도에 맞은 20대 장교...일본 자위대 '사적 훈련' 중 사망 [자막뉴스]",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DZ3JLbDVuRFZhc1V0OGlySGY3SE92djdzVjFRTFpuRWxIREozdDktOF92dDhIQ0RPQWpkbWFaeUs0Rmd2bHhINnhuaEs5cW9FV0t1djJ2aEM5Vld5ZHc?oc=5",
+    "source": "YTN",
+    "pubDate": "Thu, 10 Dec 2026 02:01:00 GMT"
+   },
+   {
+    "title": "中음악플랫폼, 뉴욕 피살 中이민자 비하한 美래퍼 음원 삭제",
+    "link": "https://www.yna.co.kr/view/AKR20261210172700083",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 17:18:46 +0900"
    }
   ],
   "korea": [
    {
-    "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
-    "link": "https://www.yna.co.kr/view/AKR20261210001400072",
+    "title": "野의장실 연좌농성에 물리적 충돌…탄핵표결엔 박수-고성 교차",
+    "link": "https://www.yna.co.kr/view/AKR20261210182000001",
     "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:21:28 +0900"
+    "pubDate": "Thu, 10 Dec 2026 18:17:32 +0900"
    },
    {
-    "title": "지성오, 여친 흉기협박 집유 기간 강도살인..10일 송치",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VckZHZ0ctMEhscmVzcTEwalp1X25kSy1kSmY3LVRlU0ZJekkyWU5ZblZHOGp5SzEwUlZBdGFTMkZyUFBZckdNM2YxWWI0QmJZaWJQQ2FQSTBMWWlfTTJ5WHJuQlNwZ00?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Wed, 09 Dec 2026 09:25:00 GMT"
-   },
-   {
-    "title": "철도파업 위기 넘겼다…'인력·숙소' 핵심 쟁점 한 발씩 양보",
-    "link": "https://www.yna.co.kr/view/AKR20261210002000063",
-    "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:20:24 +0900"
-   },
-   {
-    "title": "정부, 우박·호우 피해지역에 특별교부세 10억 긴급 지원",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hT1k5a2JQdFNudVNESTZBa1RXaDJKT1J0YnBJUEpQUHY2UEhMOFlnX2s2Q0xlcV9WaFdpM19pU1BhR0dyVi02dWxRZGhKMHRhYTQyaEVrUFBObFU?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Wed, 09 Dec 2026 07:40:00 GMT"
-   },
-   {
-    "title": "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소",
-    "link": "https://www.yna.co.kr/view/AKR20261210002200085",
-    "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:19:04 +0900"
-   },
-   {
-    "title": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMEo5UmlsY0lnWHpUWGV5dDY1UWVFTkZQZmZ3ODBQMzNpZGxkU1RzS3hNYlZlalRNazBCcjhQX1FfVWxuX1pUWUVvb3JrSnZCUUNrWk1fMEtFdXpaMnk0YUpxLVF0OFU?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Wed, 09 Dec 2026 14:46:00 GMT"
-   },
-   {
-    "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261209152151009",
-    "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:15:33 +0900"
-   },
-   {
-    "title": "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합)",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjcGc1WEc5OTBsSEM0MFlGYzJaZHk2Nml4LWl1Rjk3LUpRa1QxQmtSY1NvMHZaSG5INk5OQkpPbU02YzlZb2dXT2NEZ1o2Yzl4dGNF?oc=5",
+    "title": "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\"",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZ1Q5Q1RVVl94SWVJZ1VpOXNhOFZjNUlsV2wwR3F2bEoxb2xXQkJqTE9lRXllQXA1Uklzcm96djRLZG1YNXBNWUVaeUxXSDdxVXJF?oc=5",
     "source": "뉴스1",
-    "pubDate": "Wed, 09 Dec 2026 12:36:57 GMT"
+    "pubDate": "Thu, 10 Dec 2026 07:28:55 GMT"
    },
    {
-    "title": "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\"",
-    "link": "https://www.yna.co.kr/view/AKR20261209119400009",
+    "title": "강원소방, 항·포구 화재 안전 사수…\"전원 차단 등 수칙 준수\"",
+    "link": "https://www.yna.co.kr/view/AKR20261210184300062",
     "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 01:00:02 +0900"
+    "pubDate": "Thu, 10 Dec 2026 18:15:54 +0900"
    },
    {
-    "title": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합)",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QU2RvSUlfajNWRk1nVlRWZE10WFJfMVNieGlaX2k0QnR1aWdNOUJCRnl4TDRiR3ZpNlhXZjFlUUNsRG5BM3VkREg0eEFkNTRSdUNIQmZsNUduQUE4eHRoaVM0a21LSDRWSENNQkVod3I?oc=5",
+    "title": "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJUlU5ckFWT1lBZVFobHhUdWRaeEotRDFrRkw4SXNOVlNlOTNZdVlZNFlBek55dTZDWFdWSmowanNsOTdEanJSSzNKYVY3czNCYlZnZUdZbVdyV3dkX0E?oc=5",
+    "source": "YTN",
+    "pubDate": "Thu, 10 Dec 2026 06:40:00 GMT"
+   },
+   {
+    "title": "코오롱인더, 전자재료 사업부문 IMM PE에 매각…2천200억 규모",
+    "link": "https://www.yna.co.kr/view/AKR20261210185400003",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 18:15:51 +0900"
+   },
+   {
+    "title": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbHRpTzFhOUlKM1A1Z0RnUnh4bDRkYU9zbDZ4Z0wwcFByUEYtNnN6WXFudFlaaGowMWFtcjNZQlRvYmNwUGdxa3BZMTZxbUk5a3l0cWNMdmJsUG9qYUNRWDdWaWZSQWszSGI2bk9yemw?oc=5",
     "source": "연합인포맥스",
-    "pubDate": "Wed, 09 Dec 2026 02:58:38 GMT"
+    "pubDate": "Thu, 10 Dec 2026 06:49:38 GMT"
    },
    {
-    "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261210000251063",
+    "title": "조작기소 특검, 내일부터 특별수사관 모집…본격 인력확보 나서",
+    "link": "https://www.yna.co.kr/view/AKR20261210184700004",
     "source": "연합뉴스",
-    "pubDate": "Thu, 10 Dec 2026 00:54:17 +0900"
+    "pubDate": "Thu, 10 Dec 2026 18:14:33 +0900"
    },
    {
-    "title": "공개데이터 AI에 주니 새 왜소행성 후보 발견…명왕성 2배 거리",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wdGNCTXptNWZJeGdjeUEzUTFkRFhsWGRwaWJpNEFJTFRfb0dad1JPdVpwTlE3QVltWVNzRWRpclNraWVtQURBYnpxMGZXeVRuMkZpMGtZMTl5MkHSAWBBVV95cUxONTNvZEpRclBkaThqampsVDhWOGx4bUxyV3JKUDlaX2Z2ZzBuUjJJLW8xVnpPUmVsQ1dJcHdKSG45OE1INnYteFFDVGVXZ3hnMjUzeG84d1BFaXc1ZmhoZlI?oc=5",
+    "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Wed, 09 Dec 2026 05:59:13 GMT"
+    "pubDate": "Wed, 09 Dec 2026 19:38:03 GMT"
+   },
+   {
+    "title": "[북한단신] 룡성기계련합기업소 2단계 현대화 공사 추진",
+    "link": "https://www.yna.co.kr/view/AKR20261210173500504",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 18:12:55 +0900"
+   },
+   {
+    "title": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
+    "source": "YTN",
+    "pubDate": "Thu, 10 Dec 2026 06:40:00 GMT"
+   },
+   {
+    "title": "대법 전원합의체서 曺원장 빠지면…핵심 상고심 선고 불투명",
+    "link": "https://www.yna.co.kr/view/AKR20261210144100004",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 18:10:49 +0900"
+   },
+   {
+    "title": "장신영 아들, 엄마 따라 배우 꿈…중앙대 연기 전공·동국대 연극학부 합격",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iREdhdEpUejlONUtReTk3bHVqd3ZfVElKeUNCcnpzSFNfdFVGd0NnSU9hdkw3UGtqOHhXcWNPWEVaU0pqbDI2eDQ3M09nSFBrVnZmeXZkNmdGSVBTb2c?oc=5",
+    "source": "YTN",
+    "pubDate": "Thu, 10 Dec 2026 01:09:00 GMT"
    }
   ],
   "business": [
    {
-    "title": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합)",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QU2RvSUlfajNWRk1nVlRWZE10WFJfMVNieGlaX2k0QnR1aWdNOUJCRnl4TDRiR3ZpNlhXZjFlUUNsRG5BM3VkREg0eEFkNTRSdUNIQmZsNUduQUE4eHRoaVM0a21LSDRWSENNQkVod3I?oc=5",
+    "title": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
+    "source": "YTN",
+    "pubDate": "Thu, 10 Dec 2026 06:40:00 GMT"
+   },
+   {
+    "title": "국가공무원 7급 695명 최종 합격…평균 연령 28.6세",
+    "link": "https://www.yna.co.kr/view/AKR20261210111800001",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 18:00:04 +0900"
+   },
+   {
+    "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 09 Dec 2026 19:38:03 GMT"
+   },
+   {
+    "title": "[연합뉴스 이 시각 헤드라인]",
+    "link": "https://www.yna.co.kr/view/AKR20261210180200011",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 18:00:01 +0900"
+   },
+   {
+    "title": "11월 가계대출 4.7조 증가…집단대출 중심 증가세 지속",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51OHJhTTVmUTctMUhkaXFMa1NZUzc2dS1BQTg3aFdvMzVORjQtZnRtTF9KVWFpdHVzNFVuUXM3TEt3VkxiTnYxbjEyVThVUmJHX0NFMm5aUU9jaHUwOXlkcTYzbHdhNndPclpVamFxTEE?oc=5",
     "source": "연합인포맥스",
-    "pubDate": "Wed, 09 Dec 2026 02:58:38 GMT"
+    "pubDate": "Thu, 10 Dec 2026 05:00:11 GMT"
    },
    {
-    "title": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261209061551003",
+    "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
+    "link": "https://www.yna.co.kr/view/AKR20261210175800002",
     "source": "연합뉴스",
-    "pubDate": "Wed, 9 Dec 2026 22:17:20 +0900"
+    "pubDate": "Thu, 10 Dec 2026 17:34:36 +0900"
    },
    {
-    "title": "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZlVjTWxkXzluZFhJQ3dCaHFSdzJpbVdPX3U4MXRuWUZXdVhlLUVNbVpyeXp6WlEtU2JyMU9RNWs5SUs0c09taHpaR25IMENjdEFlbmZGU0hZTlU?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Wed, 09 Dec 2026 12:23:00 GMT"
-   },
-   {
-    "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261209180151001",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 9 Dec 2026 22:10:58 +0900"
-   },
-   {
-    "title": "\"AI끼리 인간이 이해 못 할 언어 소통\"…MS, 규제 입법 촉구",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yTWd1azdOWUlOUk92TkZBaHNXaDRVdVQ5SUNJalZXVGdSWEJja0l5WWt0dllweThkUlU4MS1jV29aeXF6cDBYUjhqVjdMLUxwaWM3czAyVFg0elpTNDR0U3BLYURjM2M?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Wed, 09 Dec 2026 07:16:00 GMT"
-   },
-   {
-    "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261209053551071",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 9 Dec 2026 21:16:20 +0900"
-   },
-   {
-    "title": "한국 성장률 전망과 트럼프 연준 금리 압박까지 이시각 주요뉴스",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qYnpCcnozRTZTTXE2bkdiZ0JCUFJlRUtHbVNFRHZNUl9qTWdBeVF6aXkyY3pCTkFRLWFGcEpfSkJ2bGFSeExqYzNJRzhCdmM3OTNlQW4zUzNNQll1NnR5blVpNFNWZjBEQ0hjTzJnUzPSAXRBVV95cUxNOHJfX0dkN29aaFpudk1Kdld0ZFUzLUlhSmhudVI0OF9NWkZPSV9uXzVYVnYxODVudW1vTDYzQ1RobXVaXzlJQkdWc290aV9KWUxzTEZvQmJadl9aWTJtN2xmU19rSjZKQUMwT3A4T1l5SDhhZQ?oc=5",
+    "title": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zalMzMzJIbUVIWkpPaGJMdlJpaWNSWnhSczE5b0xYVDBFXy1vNFBWcjlKLWRJM0ZvRllrZlRhMjZmSzU1YVlUMGMxQWZqUDZyRmM5Wm5iWGduQjJwOElwVkk3cS10ei1KQmtHRE9MYTU?oc=5",
     "source": "연합인포맥스",
-    "pubDate": "Wed, 09 Dec 2026 06:42:46 GMT"
+    "pubDate": "Thu, 10 Dec 2026 06:20:17 GMT"
    },
    {
-    "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
-    "link": "https://www.yna.co.kr/view/AKR20261209180100001",
+    "title": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
+    "link": "https://www.yna.co.kr/view/AKR20261210175100030",
     "source": "연합뉴스",
-    "pubDate": "Wed, 9 Dec 2026 21:06:53 +0900"
+    "pubDate": "Thu, 10 Dec 2026 17:30:11 +0900"
    },
    {
-    "title": "NHN페이코 탈퇴회원 개인정보도 유출…“문자로 통지”",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vaGJiRms4alVVaUdrVW15cFZqS2oyRlBhWUxxLUxRSUZrcmMxOEVaTGhoS3JNeWUxbm5FOU85OHBtdG93OXQwMlpQeEczTU5YSnRwdzVaQUhUVGhuOURUUFI1M2RHUQ?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Wed, 09 Dec 2026 09:10:00 GMT"
+    "title": "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4bU9RLTR2N0F2SzBqWmtLQ2FDb28zOENMTkNhWEwyTHJYWVdZR0ZZcEFqZkZ4Tzg2RkhiOUFKd3hMejdDWERBc2tUdzhRdHk4Smtwc1kzMWdreGRVWGw3NGtFRV9zdEVzdHJwajNOaWg?oc=5",
+    "source": "연합인포맥스",
+    "pubDate": "Thu, 10 Dec 2026 01:30:10 GMT"
    },
    {
-    "title": "횡령 숨기고 매출 부풀려…증선위, 회계기준 위반 5곳 제재",
-    "link": "https://www.yna.co.kr/view/AKR20261209177000002",
+    "title": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261210120051002",
     "source": "연합뉴스",
-    "pubDate": "Wed, 9 Dec 2026 19:55:07 +0900"
+    "pubDate": "Thu, 10 Dec 2026 17:20:49 +0900"
    }
   ],
   "tech": [
+   {
+    "title": "“AI ‘신경어’로 대화…인간 못 알아들어” MS 백서 발표 [지금뉴스]",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03ZTR6bmt0ZE5IeTZTcE9oSVJHYlktemtkSW5kZlZsZllWVXhGRGNNT1NKS1R0MU1jQUNoWG1nc0k0WF9FbnBBZnlUV0sxUmh4MFU5NG5vNk95ZUE?oc=5",
+    "source": "KBS 뉴스",
+    "pubDate": "Wed, 09 Dec 2026 03:43:00 GMT"
+   },
    {
     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
     "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -209,10 +215,10 @@
     "pubDate": "Wed, 09 Dec 2026 14:54:05 +0000"
    },
    {
-    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+    "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+    "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "pubDate": "Wed, 09 Dec 2026 13:09:45 GMT"
+    "pubDate": "Thu, 10 Dec 2026 08:18:07 GMT"
    },
    {
     "title": "Fraud prevention as a catalyst for growth",
@@ -221,10 +227,10 @@
     "pubDate": "Wed, 09 Dec 2026 14:22:13 +0000"
    },
    {
-    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "pubDate": "Wed, 09 Dec 2026 13:08:04 GMT"
+    "pubDate": "Thu, 10 Dec 2026 03:59:52 GMT"
    },
    {
     "title": "The Download: AI maps the world, and reverse game theory",
@@ -233,36 +239,18 @@
     "pubDate": "Wed, 09 Dec 2026 13:10:00 +0000"
    },
    {
-    "title": "TikTok first company to be fined under Australia's social media ban",
+    "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
     "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "pubDate": "Wed, 09 Dec 2026 11:01:36 GMT"
+    "pubDate": "Thu, 10 Dec 2026 03:04:24 GMT"
    }
   ],
   "science": [
    {
-    "title": "껍데기 장식품 골라붙이는 '패셔니스타' 심해 달팽이",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GQWlGeFJmTVBpa3JBYVEtbXg2djZxVnUyMXRLTnFfZ01OTjVuS0gydFNEUkVmMHlxWFY5Z1kxdHdodC1JQmdXSGZKTEw2VGVnTHQzTw?oc=5",
-    "source": "DongA Science",
-    "pubDate": "Wed, 09 Dec 2026 00:05:00 GMT"
-   },
-   {
-    "title": "[인터뷰] ITER 사무총장 \"AI 도입해 핵융합 구현 앞당길 것\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QUtmNkZ1QTYweVBPaTBGc2p2QlQtTnlDNzU4RlpuNERabVhJSEZWaE5DQXFUREVVNTcwdHVjOFFVbmlIcmU2SS1ablVOSmREUkJSREk4dDZ2eXPSAWBBVV95cUxPdl9OaHpJTnBqMlk5NXpXLVFTb3drN21KTE5YclhiMndacTlWaVdJQVJIbVNONF9rOFRVVks0N004T21OYzNIVTAzVjg3R2lpMFd3Q280OGtIaE5YejV3NmY?oc=5",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 08 Dec 2026 22:00:04 GMT"
-   },
-   {
     "title": "'허블보다 100배 넓게'…NASA 차세대 우주망원경 첫 사진 공개",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsVmU1cDNGZDVwdFZ2X0Z0dWhjQ0FadlBZN0dMSXoxZGxHMlE0Q0ZyRFprcnc3UTBXUmpLdWVVTDF6MExvOWtCMHBkMk02cjBfdzBsY0dKVFN4RUk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdmZmLWw3TEFiVjFnTTU4WjNUT2FzclgxSXRpbWE0Z0FzdTNNRWJMUERrSEhjcWZGYXN1Y0FFUGNaMk10QUs2Q0szZW5pcllCTE9aM3BfdVlBZWPSAWBBVV95cUxNNlFidmlVeG5ReUxqTDZpaDZ5MmJxX1VGWlNpdGpZdnI0cDJ4eGRoT1AySHluR3JzZm1xc0E1UWhGbkRacFVoM2gtck5XLUNnWnNDZERmWFdnUXhldWotVFQ?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Tue, 08 Dec 2026 22:23:01 GMT"
-   },
-   {
-    "title": "美 NIH, 논문 '투고' 시 논문 사전공개 의무화 추진",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53czhHN3EySTZxTURKdHNDWE5EUWVMenNoS3pFRDJFR0JOcmgwSnFlNVZwRU05Y0p3WDJZSTZ1LU1nZ2dkRWo2WENRcXBzdU9fQW11UA?oc=5",
-    "source": "DongA Science",
-    "pubDate": "Fri, 04 Dec 2026 06:49:00 GMT"
+    "pubDate": "Tue, 08 Dec 2026 01:21:32 GMT"
    },
    {
     "title": "전세계 폐배터리 43% '실종'…韓 1인당 발생량 세계 평균 2배",
@@ -273,28 +261,16 @@
   ],
   "ai": [
    {
-    "title": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xbUtTdTlUUERkaGxzZ0pxRTNxSmpkdzV5VFg4OFRsekJJVXdpSDN4SllKb3R1WWQ2SUNYMDlGRlB1RGM3aE1UOXM2U3JVTzJUaWhBeGI4bFhFSWvSAWBBVV95cUxQbWs1VVFtUGl6NjFjV0FaS2pYNGpkYTF0YU94RktGdFA4QVJoVUVxanpRLTlYNDRWVFBzQmlRenBHbEl6OVlpNC15X3ZxNTN5enVvZWM1QWk1Mmc1akxPU0Y?oc=5",
+    "title": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0Z0FtbGpibEc1RXJSWnJwOVVzZnhnSFd5T2F4RzlUbWRHSENGNm9LWWhiMkRCdzE3SVNoUHlMa2p6ZEpDeHRyNGV0aFUtYV9VSldDa1VtelQxZ2vSAWBBVV95cUxQbWZEY1haR3dOcDNNcEpzUm83V3c1TGY1cjlGOWs5WFY0Q3VPQ1hlT3otU3hhX1A1bnZjX3lDSWM4NVVrODVsZkt5YUdxTGlpRUpIaFdTSElsa1lxOG9aWjU?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Wed, 09 Dec 2026 09:39:32 GMT"
-   },
-   {
-    "title": "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZlVjTWxkXzluZFhJQ3dCaHFSdzJpbVdPX3U4MXRuWUZXdVhlLUVNbVpyeXp6WlEtU2JyMU9RNWs5SUs0c09taHpaR25IMENjdEFlbmZGU0hZTlU?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Wed, 09 Dec 2026 12:23:00 GMT"
-   },
-   {
-    "title": "AI 비서가 된 안경...삼성·구글·젠틀몬스터 AI 안경 합작",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rbFNnUlVWbDc2T1NYbUZwU1FwWS1OZTV3MFNCZk8zUkZSQlJxX1h4LUZ3N3U3LTIzd1FSSTJ3LU5CQ0JkNF9Qb0V1c1Uya1I1TTMydloya1NSZHhGSXc?oc=5",
-    "source": "YTN",
-    "pubDate": "Wed, 09 Dec 2026 14:11:00 GMT"
+    "pubDate": "Thu, 10 Dec 2026 07:00:02 GMT"
    },
    {
     "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVVTUmgyMFR6YzFiaW93eElySkg4aWZTVmFmWmhnVzIxUHRtTC05S042NEVSYVpWTzM0cXVTT3E0T3pjRzNtSUxZb1p2ZUFzS1VUV0NPdVZfU2YzUWlRTW5lWmdiQ2tIUXRtT1NCZzNtSG5hMXRobC1rbEJ4dTg1SzYzY2FlZnR5QWRlelRtNkQ0WVI5RXRGSG9uTmRrZUREblFpTHZLUW5qX1RKVEdZ?oc=5",
     "source": "Reuters",
-    "pubDate": "Wed, 09 Dec 2026 12:20:38 GMT"
+    "pubDate": "Thu, 10 Dec 2026 01:30:03 GMT"
    },
    {
     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -303,10 +279,10 @@
     "pubDate": "Wed, 09 Dec 2026 14:54:05 +0000"
    },
    {
-    "title": "Only half of euro zone workers find AI useful, ECB poll shows",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1NicE1DLVVzay1aRldmcXZqOER0bFBHUjF2b2xvRExPWlcyZDh3WnRwVy1XRjFtWUFmY0djNGUtbE9JQWlHbDdGdkZvTE9CVEJFY1lhTFNLTXlOenNiWHF0ZEM4SEJsMkZBRzRZT0lwcjh3RzJlQ1hPUVpLM0RnX3hGbld0UWFtU0ZsY2VSN0xkbkd1RlkyZExFdE14TEgwMGpkTDZLenBuLUkxcUpkb2V5LUlHdVU?oc=5",
+    "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
     "source": "Reuters",
-    "pubDate": "Wed, 09 Dec 2026 07:14:42 GMT"
+    "pubDate": "Thu, 10 Dec 2026 05:57:43 GMT"
    },
    {
     "title": "The Download: AI maps the world, and reverse game theory",
@@ -315,110 +291,110 @@
     "pubDate": "Wed, 09 Dec 2026 13:10:00 +0000"
    },
    {
-    "title": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVVSakFGdHc5S2tFZEhnY3NyTXhGTi1nbExRSzcwZ2VDSXE4R3lJeUo4ZnVtWFpfblhZT2tkOGg3OVp6Y1NTcGVWcnoxSTVLRmRvbWE2WGF4UFVJdTQtMmpxc042VEZjWHJBRVR4cGtacC1fNVBLWU9yTTVLaXNHcWVJN3VCMDVwUHI5Z2I4QmRPWl9VRjdWRy1BUVpNTl96ZEtsM25icWlEeWFPaUNZdkpjV1JPUjdYRmJnX21RWDBUSDhLMzV2bQ?oc=5",
+    "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
     "source": "Reuters",
-    "pubDate": "Tue, 08 Dec 2026 21:13:43 GMT"
+    "pubDate": "Wed, 09 Dec 2026 22:32:08 GMT"
    }
   ],
   "crypto": [
    {
-    "title": "비트코인 잠잠해지자 거래대금 '뚝'…업비트 20% 급감",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acGk0UmE1MXlkSG1lMUU0OU9wZ290VUhqZGVfdVFjaWtPZkwxUUhwTlVkUEFNaHJ2LUV4YzEwSFc1a1RyNHppNTZScTI5VzduMzhXc3JGRXF0bWvSAWBBVV95cUxOdldDZ044MGVGQlJBQ1g2SzdsanlHREJHaXExZnZCUWphR0c5S1d6Yi1WTUxuRklEc3pXeEZCdWdXTjJEUW1ieUYzcVZGQk0tSEZfNUdseF9vVHN3Sldhd28?oc=5",
+    "title": "피델리티 \"양자컴퓨터 위협 대비해 비트코인 새 주소로 옮겨야\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LUGdMNFVFRm5Kdm4tMTh2ajhzYVBPQm13VjFmQllzVVFkT2FRMno1MEdRcEFMQUFEZEFHN29WN196MWU0UHR0d2dkWG42MTRHcWh1RmdGd2pUSFXSAWBBVV95cUxQMUVEWnBpajBVcDZmMEZubU82d0gwMXRyRURfRXNEMmNvc1JnM2pYbTROVlh3cHYyWmstNnF1bGlpNFIxSUtyb3Z0Z2pUd0lBSVJ6N2hFMHAxTUlUbTZTU2Y?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Wed, 09 Dec 2026 07:55:44 GMT"
+    "pubDate": "Thu, 10 Dec 2026 02:36:12 GMT"
    },
    {
-    "title": "양자컴퓨터 위협에…취약 비트코인 동결 논쟁 재점화",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUZQRmI4dmk5VnlQZ3pLQTZhV000R3NkcXQxU0RySnhTZXdVcU1HallQVm1GS25GTW1GRG1YVUY1NzFrSmFnVDc5T0hTV3V3WDk2aktpbTViblpUWFBUQnpXTVVZLTRVQVFSZC1pOVV2V3FnUHFTd2FpQ1JhdFpFb00xdjhTajIxRV83bTE5OUJyMjNVdXFFTElVMnV0bzhpNlYxX0NDZWpPSENWdkF1OXpIYTg0bUppclQ5TkRsNWNDRXZydmV1SnR2LWY?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Wed, 09 Dec 2026 11:09:22 GMT"
+    "title": "[월가 톡톡] 비트코인 고점서 5억달러 베팅한 게임스톱, 결국 손절",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10TERwOFVMdE5LalVmeDNMalNpMVdwdkRlQjRmLUdkakt2OU9MdGg1UE9fVDNQN2MtdVIwYXZYejI2bmk2Sk5ucmZFaUFJd2FTVlA3c0dPWm0yeGNkLXJfRVdqYjVZcHRPTVplRzBfNHM?oc=5",
+    "source": "연합인포맥스",
+    "pubDate": "Thu, 10 Dec 2026 06:33:14 GMT"
    },
    {
-    "title": "구글 연구진, 아직 개발되지 않은 양자컴퓨터 가정…BTC 키 21초 만에 뚫는 공격 모델 제시",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGFzVkl3YjI3Zk91VFkxTUlWN0g3TFBKbGt1WXVXSnUxUlZRRFNabW1QQ2R1U1huektsTUlnMERKeUt3MmZFMDdEWVY3QWlpVXhLb1BZN0dlSUlLemVHa1ZYdUZwa2UwUVpjN1ZJNWR3UlIyeWRRc3gtRjYwU2pQQjJBX3A3QXVhRXY5RE9hdEluYUxZTWhOOGRUMUhxU3RCcGxpcTlsWWw2LUtudWtGSTFHNUJ3TERvNDNBRk1RQ2ZUdGhUaDF3LWdlLW9PeUFjVEkwb1M4MjM3T1NXenRjSQ?oc=5",
+    "title": "루미스 새 법안…비트코인 ETF, 양자 포크 후 코인 처분 금지",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQmtFX1JTc2NGOHpxVDlzNmtoeV8ySTV6WXhGRV84Zlc0Z0JMTkRSaV9aX1VDWmtCcnJYVzBZN2h0dnIwT1FucTY2eW5YYWZXdnJxWGpiQ2Q4ay1xTDJ2Tmd1cEc4a2hIS1gyT1hDeEtmWWRRQjNtckZFVDNZRzlZakdoNm8yVUhhV3F4a1E0UFNrdkgxeEF4X3p1Ym1tSXJJWUdKcW9sazVFSmhHUE9OalZ1VVAySUxZcndnNWx6VktQSEhH?oc=5",
     "source": "CoinDesk",
-    "pubDate": "Wed, 09 Dec 2026 13:13:39 GMT"
+    "pubDate": "Thu, 10 Dec 2026 05:55:04 GMT"
    },
    {
-    "title": "크립토 데일리",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeU9iVDdDMUNHZzNFc05OeDlFQkROQVJXaVlkaG9ISjZzbXFOTDdLMlhkdGNMYlVTM3pQMUN4SEFzSGZkWHc1ckdLS2tQRDhveTVycnpfNkFPSWZWcU5pdWttc0ZYOUxQVnVQVEpGdk9mMjVrN0xLOEl4VmdiWnhOX2FXYWNvTjhGOWtiV3NQUHM2NnZaeGc0YkN1YV8zTmVPYkkwSTdvREV2V0xGODN6UG8wYw?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Wed, 09 Dec 2026 12:28:16 GMT"
+    "title": "비트코인 붕괴 대안 양자내성암호 지원 세계 최하위",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMmxCcHhwcWZaMjlhaVJ2NnhpUkZyYzBYXzNEZkRPdzBvcE56bWxST090SFF0SXJhZUM3TnZiallzd1NyNVlCUDZBWXFVOUZuWFVYYkFxSXJrTUJmektFMk44dnE2a3lXYzRTQWcyVGZSVlVOUjlJOEhlaFRselE?oc=5",
+    "source": "YTN 사이언스",
+    "pubDate": "Thu, 10 Dec 2026 07:00:42 GMT"
    },
    {
-    "title": "이더리움재단, ‘전시 모드’ 돌입…양자컴퓨터·AI 공격 대비해 네트워크 방어",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXVRWHhzcFlONU1faEVVN2F2enVscTRKNlE1Zmd1QmtpX3lMOTlLeTVpb29FbExQVUhib0szbHlKSEotVGFnWVJMRU05cm4tV09xZzMyVUZ2SllmME1lNkc4anVudG0zTnhDazRkMEltT0pFSlJKSEJveXZxcXE2NVgtM3h6VjBZX1ZJcmJaSkZ3YzhraFVSMzg5bTQ4QVBfSVE0R2wwNjN3dWR4WlNCTWVJbjFmODktQ094czdXYUlPaUpBaDZaOA?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Wed, 09 Dec 2026 07:22:00 GMT"
+    "title": "비트코인 ETF, 41일 만에 사흘 연속 순유입…코인 투심 살아나나",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HZ3ExSnRGTkV1eS10Tklsc3ZmellXTnZ4NmRQVlFZaEc5emZTc3FyUW9NSlJmeGJIZTJLblBLM2hHQmZ3Sm1qR1lqRVZNOGY0Y3QzWmFTbGJzX2k1VTBYOWZXSlhSdw?oc=5",
+    "source": "뉴스1",
+    "pubDate": "Thu, 10 Dec 2026 06:51:32 GMT"
    },
    {
-    "title": "비트코인 옵션시장…하락 우려 완화 조짐",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNnVGNm9tRUpmejRtSUlzZHFyS0VFaUUtTk9PdHpKc3VjTHRLaEhlYWJab1hvQWJjNWdxRHJuZlRvclRxWnd0OWU3SFFyWmp3NjBTeWtScmFOWnh5UGZZVjFvRTRUWC1HOVhvVXdDWmtSX3JnVmtMNzZwOWpRZW5nWmhCZDNmQWxRQUFFUGlOY0l5OGxEbGJJaW51VnA5ZGJpYzR0RHVrUmNmSDU5?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Wed, 09 Dec 2026 10:21:15 GMT"
+    "title": "양자암호 공포 완화에 비트코인 5만달러 복귀…\"당장 위협 아냐\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBldGxTZ0xKQ1c3M0NaWE9RTHV1NnNOQ2hNejRta1V1ODV4Yi1hblVnY2xRWVk0d05ROEg4TnRuZ1Z3bUt0dElYSGNvSHEyWlhpV2pSY1NmY2tkSE3SAWBBVV95cUxQZmtQMWR5dnd3ZHFTSGNaMlRtMm5Sb1ZUcmZ4NFJ0Z05FSDVTZ3o4RTZGZV9xSHRPSkFBdms2TlR3RU55N2FGb21qOUk4d3pENTBuRXEtUS1XbGVOSUtjb1c?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 09 Dec 2026 22:30:24 GMT"
    },
    {
-    "title": "2009년 활동한 채굴자, 비트코인 1만9300개 이체…거래소 유입은 0개",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeTMyRnUwb0p3T21hTjIxT204c0YwN014U3piZWF6SWtKOENwZFg2SHRUS0t3YlMwY0tidkFGNllOUy01akQ0TGNzdVpKRk8xV2hRRlkyS2tkSjBJcGhRM0VhcWZPX2VXclF3anhhbFJsRzlvQldnSnZ0cU9FdWltMUF3LXhaeW4teThNVkxUUnFvb01QcGl1WkRzdUxYN2lubWtOb1cxd1diRDJXU2ZvZF9XVXFzbmNiUnRUQUhMbw?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Wed, 09 Dec 2026 07:09:51 GMT"
+    "title": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zX2lEYUdHVjJZWE45eVgxYWJlX0JkME1EdWxuOHo4VXpMUVBlSjF3TV82ejNJcGtidWVyVEtpd24xbUltSjRhTG5UMW1EaFZUdHBRQ3lmOFBUdTdkMklieWlPN05NYTBQY0FYc2k2cjJBUVBy0gF0QVVfeXFMTnNfaURhR0dWMllYTjl5WDFhYmVfQmQwTUR1bG44ejhVekxRUGVKMXdNXzZ6M0lwa2J1ZXJUS2l3bjFtSW1KNGFMblQxbURoVlR0cFFDeWY4UFR1N2QySWJ5aU83Tk1hMFBjQVhzaTZyMkFRUHI?oc=5",
+    "source": "연합인포맥스",
+    "pubDate": "Wed, 09 Dec 2026 23:27:21 GMT"
    },
    {
-    "title": "비트코인, 강세 속 4만8000달러 돌파…애널리스트들, 연준 금리 인상을 큰 실수로 평가",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1M1amM3b0NaMXBpUG9yRXRUWUVMbkFabzNoc2FiNXgzejZUajlTRzN4SVA1dEYzTjZ0VW1WWU5lOUR5aWV5UWpkTUF1YW9ZNWhOSXRCMmJSVUNoYmxDSmVoVGlQQmhZTzJMNFpJSUJ1VWkwOE9VUndlQW9pQS1OM3hGWnFuUTNxR1NGYkNuLWR0eHVTUXpUWjVKRWpmTHd1cDVJNzRnWkpRU0M0QVJpa3pQUnltSWM?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Wed, 09 Dec 2026 10:19:09 GMT"
+    "title": "코인베이스·페이팔 등 암호화폐업계, 양자컴퓨터 위협 공동 대응",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VRk1xUjlIRlhweVAtYUt5U0tDOVRCYlVqME9pQV9ocmpuLUd3RXpHNEc3d0lSMGE1bmdEV1ZLNFphYzFyZWpXR2R5N1hOTUJBa0NTOUZ0TmM5RE8tMDROckJuWklmc1U?oc=5",
+    "source": "뉴스1",
+    "pubDate": "Thu, 10 Dec 2026 01:45:33 GMT"
    }
   ],
   "wealth": [
    {
-    "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSXNsS2V6YjIwQkloemtrSWU3aTFsVGxENDhyRmF4OVdpZGFwOC1YSnJUTVRna1ZYWDhHeWd4Vng4Qnl2b05ldFJvSVgxczJSNzJ1WXpVVnNUVUXSAWBBVV95cUxOc09TU2d5Y0prQ2hrR3pZenpKYkYtOFFNbUpQRTZadWZWWVV6Y0ZsTVg5bGFCZGpzbFZsWTRpXzlPTW05TEV1NzVaUGt2WGotalFETFBLRUl0MVIydXNLZlY?oc=5",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 09 Dec 2026 12:16:20 GMT"
+    "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZmVvbUFSSXVCaFo0a1d3WVZYQ0JGYzlHRk90bS16WXRsaS1SZTh1bVkzb1diRklobDMzMlZoSTR3YlVleE1QN0hKZWRHOUNmd3VMcnR5WFBieElrT3p6OENWMDhxZTZKMVF4d1g5TQ?oc=5",
+    "source": "YTN",
+    "pubDate": "Thu, 10 Dec 2026 05:26:00 GMT"
    },
    {
-    "title": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdTQwZFZFSm5fcVp2T1oxN3JyWXdfdjdEUlpVZ1NDZklKZmNhMHlaZXZrMGR5SUlnWkNzZEtsRUVFeUFjMDdVSFN6RkdfWEdPN0FvQ2tJandZdGZ3TmQyQnZ1dnBiSmRRZmdxYURsOFI?oc=5",
+    "title": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbHRpTzFhOUlKM1A1Z0RnUnh4bDRkYU9zbDZ4Z0wwcFByUEYtNnN6WXFudFlaaGowMWFtcjNZQlRvYmNwUGdxa3BZMTZxbUk5a3l0cWNMdmJsUG9qYUNRWDdWaWZSQWszSGI2bk9yemw?oc=5",
     "source": "연합인포맥스",
-    "pubDate": "Wed, 09 Dec 2026 15:44:30 GMT"
+    "pubDate": "Thu, 10 Dec 2026 06:49:38 GMT"
    },
    {
-    "title": "“내년에 국민연금 또 오른다”…보험료 폭탄 피하려면? [잇슈 머니]",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zOXpwdTFpcUwxZFhTMkV3cXlhLW9iNjZQSVV1RURpVi1Ydmt1WHlwcnZFdEQ3aGNhWWdYQzFnZ21DTjRfb09rbDRhQnRmV1JKSV91V1NiU194eUJPUFF1S1FiSlJyUQ?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Tue, 08 Dec 2026 21:58:00 GMT"
-   },
-   {
-    "title": "산업은행, KDB생명·IBK연금보험 합병 검토",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsejZUbnJWZXU1WWplb0xlN2E2cVp0MTVpUkNtaWczdVhfN2QtbnRxVzhXTGhkZGdXLXU3MEtaUC1aTFZ0UHEtOXp3OEduV0U1R0xSb09wazJsU3PSAWBBVV95cUxQUXc1ckV2dFUyQjByRXNvUWx5ODNjX241RW96cTRrdXFwS0QzV3JmZ3Fnal9jdERzY0J3SEdMSDM3cTY3a2RDc2FST0tUWHAzMG81eFRncWEzNm1kNEdfUEw?oc=5",
+    "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TFQ2dUtsT3ZWaDdWUVp4UHBKSTJpdXNZbUNuNjEtd2hjeGhXVGVoVXpuQWhWckFFX0loQ3BjOGhkcFFFODhUT3hYaUc4WHpJZzliMXVXajNlY3PSAWBBVV95cUxPengwd3d4eGlHQ3JHRElkckNnR2RuRC1ibkVLMjg2eWJzd1dybjJQa2hDZ3duZm9uQkZSbVhhc1pXV2VCdVU0Z0FTZWo5SEstenBsTFBWanlxWHZzWjBsR1M?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Wed, 09 Dec 2026 10:53:16 GMT"
+    "pubDate": "Thu, 10 Dec 2026 06:56:02 GMT"
    },
    {
-    "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tS01ldUlxQVRRSlFTdXhySE9TYm1jeWxVc1FzS0NHLWRhQzQ3X1hoYmREbDBnR05sTmgtbjlYSW5aX2NRM0ZFOFRsZ0hMNTdrY0QwSUFJdzExUnPSAWBBVV95cUxPV1h0MTY2VnZmMktBN3Q4aFBsN2M1UkRIN2l1d0lPRXg0THdiUTd0cEFLSlhSM2N6dkR1LXBKMVVqU2Jsd00yNXVZZzFFaEF5dk1TRGpWZ1E2WFFwOHBBQ04?oc=5",
+    "title": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rb3ZnNmhUU3dsSks0UVdwakNOSUlhYVVGbEVtNEZnT1FEQjVBX1VfQ1VVaUxabEdpWUdtbjQwbjRHWUxZZlRJWFFLRW94aWxWTDlhaUg5Z1VKSFnSAWBBVV95cUxOaU1TYk9VRnBuYmwtMmt3RGE0eFVoajRXazdBQ2RKR25tRG43SHM2WGZKOHEtVTlFbUVOSHVxdXV0NUR4TE1yNTN5cTV6OTJ4Q2xqVFgyRmxDeWJtakM2aS0?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Tue, 08 Dec 2026 23:09:30 GMT"
+    "pubDate": "Thu, 10 Dec 2026 06:51:30 GMT"
    },
    {
-    "title": "美 퇴직연금에 사모시장 투자 대문이 열렸다",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5saHhfeE1nMDNoZG8yTEhvdzdxZEh0d01XZjZPZEx1N3NrVmRLUDNSU2t5WlRWalhucHBkZm8xU0hrUEo5SGJwT1NQdm5XbXhHZzlwUnNldk1KaXlmVnVvR05nRDdQSVNjRkRLYTJzblo?oc=5",
+    "title": "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감 |",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRSWJqcFYxRjJYbUMwbkNFNm92UEw4Vld3UEVnQnlCOTN4T3NjbHhmVVNWTTVIcnJZVkNLSnB4X0lWR1FaZmNSTFlzcm9IcVo3UHAxN3NfVzdOUExlbDFuVWxsdU9nb0ZHNnZTZnRJcE9qQ0Ra?oc=5",
     "source": "연합인포맥스",
-    "pubDate": "Wed, 09 Dec 2026 07:24:15 GMT"
+    "pubDate": "Thu, 10 Dec 2026 07:18:05 GMT"
    },
    {
-    "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbXNidVMwWUZXVHJPVWt0dTFnYXhjd0ZLRk9aeEs5YTdKR1hWRU14cFNVNDA3d2ZHWXc1c2hPMGlib3VObldNOXFyVHFqY1A2aUlveENFajhxY1nSAWBBVV95cUxQazByNW1YaktGd04xNXJpNi1MaVFTekRRcVZ2Smt2SndMR2JLc09GWWtqRWx5Z3FiSnNpWmVSXzVoY2lMYzZuaU9rRzM0RmZiTGVoSHpqQVVZbTFDNVdaSms?oc=5",
+    "title": "60만원 알바비에 국민연금 9만원?…복지부·국민연금 \"허위정보\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nQlN2ajNFNGtOYWdGdXJPX3hOR2ZCakFVdjdzTndndEEtalFzcElLbVVCM1d4S25vMDI0M0MydGZwejkzazdhaTNVTDhQX21VOUtheWpQRnNDVzjSAWBBVV95cUxPTzhhZFNNTkdjZ2JZVTBnMXpYOGl5RW1zS0xDaHlPek5MajdLSDdrU1F0enBEclRydjIwR0I0LWtnZHRpa09zZVBGSDZPS2hBVGFZNDVtYUFqem9GODhvMVI?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Wed, 09 Dec 2026 07:13:22 GMT"
+    "pubDate": "Thu, 10 Dec 2026 08:59:25 GMT"
    },
    {
-    "title": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75%",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzMzdPY0QzUWUycWpfM1F2ZG5TZXg1cHdhMFBrT3BTcUVEeW9USmxIdzJMWng4Z3lOQWdBTHV6Sk9oZ1V2YUxMdnhfWGs2LTYwTHhBbGdEWUxMMzluSER6WHF4d014dndlSHh4aHR1eDhhWTct0gF0QVVfeXFMUDMzN09jRDNRZTJxal8zUXZkblNleDVwd2EwUGtPcFNxRUR5b1RKbEh3MkxaeDhneU5BZ0FMdXpKT2hnVXZhTEx2eF9YazYtNjBMeEFsZ0RZTEwzOW5IRHpYcXh3TXh2d2VIeHhodHV4OGFZNy0?oc=5",
+    "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
     "source": "연합인포맥스",
-    "pubDate": "Wed, 09 Dec 2026 07:19:46 GMT"
+    "pubDate": "Wed, 09 Dec 2026 21:21:00 GMT"
+   },
+   {
+    "title": "속보 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYd3Q4REkzbFVJX1p2NEk3WXJTZkF4RTlXWV9uVjVBLWVNa3RjX2xYRHdJV2dqYnFaRUdrSXc3NkQ3TldlRzFpTC00a29ScTUtQ3hCV1JDdE44RmtfWUE?oc=5",
+    "source": "YTN",
+    "pubDate": "Thu, 10 Dec 2026 06:40:00 GMT"
    }
   ]
  },
@@ -439,17 +415,17 @@
    "shortage": false
   },
   "tech": {
-   "count": 6,
+   "count": 7,
    "target": 8,
    "shortage": false
   },
   "science": {
-   "count": 5,
+   "count": 2,
    "target": 8,
-   "shortage": false
+   "shortage": true
   },
   "ai": {
-   "count": 8,
+   "count": 6,
    "target": 10,
    "shortage": false
   },
@@ -466,23 +442,23 @@
  },
  "events": [
   {
-   "id": "evt-business-8wxlt",
-   "category": "business",
-   "headline": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
+   "id": "evt-korea-c3p1kr",
+   "category": "korea",
+   "headline": "野의장실 연좌농성에 물리적 충돌…탄핵표결엔 박수-고성 교차",
    "status": "new",
    "articles": [
     {
-     "title": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
+     "title": "野의장실 연좌농성에 물리적 충돌…탄핵표결엔 박수-고성 교차",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209061551003",
-     "publishedAt": "Wed, 9 Dec 2026 22:17:20 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261210182000001",
+     "publishedAt": "Thu, 10 Dec 2026 18:17:32 +0900"
     }
    ],
-   "importanceScore": 38,
+   "importanceScore": 36,
    "importanceReasons": [
-    "국제적 파급",
     "한국 관련",
+    "사회적 파급력",
     "최신 보도"
    ],
    "confidence": "low",
@@ -490,39 +466,50 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
-    "whatHappened": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
+    "headline": "野의장실 연좌농성에 물리적 충돌…탄핵표결엔 박수-고성 교차",
+    "whatHappened": "野의장실 연좌농성에 물리적 충돌…탄핵표결엔 박수-고성 교차",
     "confirmedFacts": [
-     "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합) (연합뉴스)"
+     "野의장실 연좌농성에 물리적 충돌…탄핵표결엔 박수-고성 교차 (연합뉴스)"
     ],
-    "whyItMatters": [],
+    "whyItMatters": [
+     "정치 일정의 결과는 정책 방향 전반을 바꿀 수 있습니다."
+    ],
     "koreaImpact": [],
     "uncertainty": [
      "단일 출처 보도 단계 — 교차 확인 필요."
     ],
-    "whatToWatch": []
+    "whatToWatch": [
+     "공식 결과 발표와 이후 정책 발표 확인 필요."
+    ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-business-1eqo527",
-   "category": "business",
-   "headline": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+   "id": "evt-korea-4l1atz",
+   "category": "korea",
+   "headline": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
    "status": "new",
    "articles": [
     {
-     "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209053551071",
-     "publishedAt": "Wed, 9 Dec 2026 21:16:20 +0900"
+     "title": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:40:00 GMT"
     },
     {
-     "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSXNsS2V6YjIwQkloemtrSWU3aTFsVGxENDhyRmF4OVdpZGFwOC1YSnJUTVRna1ZYWDhHeWd4Vng4Qnl2b05ldFJvSVgxczJSNzJ1WXpVVnNUVUXSAWBBVV95cUxOc09TU2d5Y0prQ2hrR3pZenpKYkYtOFFNbUpQRTZadWZWWVV6Y0ZsTVg5bGFCZGpzbFZsWTRpXzlPTW05TEV1NzVaUGt2WGotalFETFBLRUl0MVIydXNLZlY?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 12:16:20 GMT"
+     "title": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:40:00 GMT"
+    },
+    {
+     "title": "속보 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYd3Q4REkzbFVJX1p2NEk3WXJTZkF4RTlXWV9uVjVBLWVNa3RjX2xYRHdJV2dqYnFaRUdrSXc3NkQ3TldlRzFpTC00a29ScTUtQ3hCV1JDdE44RmtfWUE?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:40:00 GMT"
     }
    ],
    "importanceScore": 36,
@@ -536,11 +523,12 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-    "whatHappened": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+    "headline": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+    "whatHappened": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
     "confirmedFacts": [
-     "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합) (연합뉴스)",
-     "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합) (연합뉴스)"
+     "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승 (YTN)",
+     "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승 (YTN)",
+     "속보 미국 기준금리 인상에도 반등...코스피 1.7% 상승 (YTN)"
     ],
     "whyItMatters": [
      "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
@@ -555,20 +543,20 @@
      "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-business-6muuiw",
-   "category": "business",
-   "headline": "한국 성장률 전망과 트럼프 연준 금리 압박까지 이시각 주요뉴스",
+   "id": "evt-wealth-12lzaq9",
+   "category": "wealth",
+   "headline": "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감 |",
    "status": "new",
    "articles": [
     {
-     "title": "한국 성장률 전망과 트럼프 연준 금리 압박까지 이시각 주요뉴스",
+     "title": "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감 |",
      "source": "연합인포맥스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qYnpCcnozRTZTTXE2bkdiZ0JCUFJlRUtHbVNFRHZNUl9qTWdBeVF6aXkyY3pCTkFRLWFGcEpfSkJ2bGFSeExqYzNJRzhCdmM3OTNlQW4zUzNNQll1NnR5blVpNFNWZjBEQ0hjTzJnUzPSAXRBVV95cUxNOHJfX0dkN29aaFpudk1Kdld0ZFUzLUlhSmhudVI0OF9NWkZPSV9uXzVYVnYxODVudW1vTDYzQ1RobXVaXzlJQkdWc290aV9KWUxzTEZvQmJadl9aWTJtN2xmU19rSjZKQUMwT3A4T1l5SDhhZQ?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 06:42:46 GMT"
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRSWJqcFYxRjJYbUMwbkNFNm92UEw4Vld3UEVnQnlCOTN4T3NjbHhmVVNWTTVIcnJZVkNLSnB4X0lWR1FaZmNSTFlzcm9IcVo3UHAxN3NfVzdOUExlbDFuVWxsdU9nb0ZHNnZTZnRJcE9qQ0Ra?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 07:18:05 GMT"
     }
    ],
    "importanceScore": 36,
@@ -582,10 +570,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "한국 성장률 전망과 트럼프 연준 금리 압박까지 이시각 주요뉴스",
-    "whatHappened": "한국 성장률 전망과 트럼프 연준 금리 압박까지 이시각 주요뉴스",
+    "headline": "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감 |",
+    "whatHappened": "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감 |",
     "confirmedFacts": [
-     "한국 성장률 전망과 트럼프 연준 금리 압박까지 이시각 주요뉴스 (연합인포맥스)"
+     "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감 | (연합인포맥스)"
     ],
     "whyItMatters": [
      "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
@@ -600,26 +588,26 @@
      "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-business-f6u6ny",
+   "id": "evt-business-13x8om8",
    "category": "business",
-   "headline": "횡령 숨기고 매출 부풀려…증선위, 회계기준 위반 5곳 제재",
+   "headline": "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점",
    "status": "new",
    "articles": [
     {
-     "title": "횡령 숨기고 매출 부풀려…증선위, 회계기준 위반 5곳 제재",
-     "source": "연합뉴스",
+     "title": "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점",
+     "source": "연합인포맥스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209177000002",
-     "publishedAt": "Wed, 9 Dec 2026 19:55:07 +0900"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4bU9RLTR2N0F2SzBqWmtLQ2FDb28zOENMTkNhWEwyTHJYWVdZR0ZZcEFqZkZ4Tzg2RkhiOUFKd3hMejdDWERBc2tUdzhRdHk4Smtwc1kzMWdreGRVWGw3NGtFRV9zdEVzdHJwajNOaWg?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 01:30:10 GMT"
     }
    ],
-   "importanceScore": 36,
+   "importanceScore": 34,
    "importanceReasons": [
     "한국 관련",
-    "경제 파급력",
+    "기술 파급력",
     "최신 보도"
    ],
    "confidence": "low",
@@ -627,182 +615,138 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "횡령 숨기고 매출 부풀려…증선위, 회계기준 위반 5곳 제재",
-    "whatHappened": "횡령 숨기고 매출 부풀려…증선위, 회계기준 위반 5곳 제재",
+    "headline": "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점",
+    "whatHappened": "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점",
     "confirmedFacts": [
-     "횡령 숨기고 매출 부풀려…증선위, 회계기준 위반 5곳 제재 (연합뉴스)"
+     "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점 (연합인포맥스)"
     ],
     "whyItMatters": [
-     "무역·제재 조치는 공급망과 기업 실적에 영향을 줄 가능성이 있습니다."
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-ai-5oysr9",
+   "category": "ai",
+   "headline": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+   "status": "new",
+   "articles": [
+    {
+     "title": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0Z0FtbGpibEc1RXJSWnJwOVVzZnhnSFd5T2F4RzlUbWRHSENGNm9LWWhiMkRCdzE3SVNoUHlMa2p6ZEpDeHRyNGV0aFUtYV9VSldDa1VtelQxZ2vSAWBBVV95cUxQbWZEY1haR3dOcDNNcEpzUm83V3c1TGY1cjlGOWs5WFY0Q3VPQ1hlT3otU3hhX1A1bnZjX3lDSWM4NVVrODVsZkt5YUdxTGlpRUpIaFdTSElsa1lxOG9aWjU?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 07:00:02 GMT"
+    }
+   ],
+   "importanceScore": 34,
+   "importanceReasons": [
+    "한국 관련",
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+    "whatHappened": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+    "confirmedFacts": [
+     "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-korea-1tmyyln",
+   "category": "korea",
+   "headline": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+   "status": "new",
+   "articles": [
+    {
+     "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
+     "publishedAt": "Wed, 09 Dec 2026 19:38:03 GMT"
+    },
+    {
+     "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
+     "publishedAt": "Wed, 09 Dec 2026 19:38:03 GMT"
+    }
+   ],
+   "importanceScore": 30,
+   "importanceReasons": [
+    "한국 관련",
+    "경제 파급력"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+    "whatHappened": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+    "confirmedFacts": [
+     "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합) (연합뉴스)",
+     "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합) (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
     ],
     "koreaImpact": [
-     "한국 수출 기업(반도체·자동차 등)의 판로·비용에 영향 가능성."
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
     ],
     "uncertainty": [
      "단일 출처 보도 단계 — 교차 확인 필요."
     ],
     "whatToWatch": [
-     "적용 시점·품목 범위·상대국 보복 조치 발표 확인 필요."
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-korea-16rftu5",
-   "category": "korea",
-   "headline": "공개데이터 AI에 주니 새 왜소행성 후보 발견…명왕성 2배 거리",
-   "status": "new",
-   "articles": [
-    {
-     "title": "공개데이터 AI에 주니 새 왜소행성 후보 발견…명왕성 2배 거리",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wdGNCTXptNWZJeGdjeUEzUTFkRFhsWGRwaWJpNEFJTFRfb0dad1JPdVpwTlE3QVltWVNzRWRpclNraWVtQURBYnpxMGZXeVRuMkZpMGtZMTl5MkHSAWBBVV95cUxONTNvZEpRclBkaThqampsVDhWOGx4bUxyV3JKUDlaX2Z2ZzBuUjJJLW8xVnpPUmVsQ1dJcHdKSG45OE1INnYteFFDVGVXZ3hnMjUzeG84d1BFaXc1ZmhoZlI?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 05:59:13 GMT"
-    }
-   ],
-   "importanceScore": 34,
-   "importanceReasons": [
-    "한국 관련",
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "공개데이터 AI에 주니 새 왜소행성 후보 발견…명왕성 2배 거리",
-    "whatHappened": "공개데이터 AI에 주니 새 왜소행성 후보 발견…명왕성 2배 거리",
-    "confirmedFacts": [
-     "공개데이터 AI에 주니 새 왜소행성 후보 발견…명왕성 2배 거리 (연합뉴스)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-business-14d90po",
-   "category": "business",
-   "headline": "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니",
-   "status": "new",
-   "articles": [
-    {
-     "title": "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZlVjTWxkXzluZFhJQ3dCaHFSdzJpbVdPX3U4MXRuWUZXdVhlLUVNbVpyeXp6WlEtU2JyMU9RNWs5SUs0c09taHpaR25IMENjdEFlbmZGU0hZTlU?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 12:23:00 GMT"
-    },
-    {
-     "title": "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZlVjTWxkXzluZFhJQ3dCaHFSdzJpbVdPX3U4MXRuWUZXdVhlLUVNbVpyeXp6WlEtU2JyMU9RNWs5SUs0c09taHpaR25IMENjdEFlbmZGU0hZTlU?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 12:23:00 GMT"
-    }
-   ],
-   "importanceScore": 34,
-   "importanceReasons": [
-    "한국 관련",
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니",
-    "whatHappened": "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니",
-    "confirmedFacts": [
-     "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니 (KBS 뉴스)",
-     "시선 따라 피드백, 실시간 통역까지…화제의 ‘AI 안경’ 써보니 (KBS 뉴스)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-business-tqb2p6",
-   "category": "business",
-   "headline": "\"AI끼리 인간이 이해 못 할 언어 소통\"…MS, 규제 입법 촉구",
-   "status": "new",
-   "articles": [
-    {
-     "title": "\"AI끼리 인간이 이해 못 할 언어 소통\"…MS, 규제 입법 촉구",
-     "source": "연합뉴스TV",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yTWd1azdOWUlOUk92TkZBaHNXaDRVdVQ5SUNJalZXVGdSWEJja0l5WWt0dllweThkUlU4MS1jV29aeXF6cDBYUjhqVjdMLUxwaWM3czAyVFg0elpTNDR0U3BLYURjM2M?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:16:00 GMT"
-    }
-   ],
-   "importanceScore": 34,
-   "importanceReasons": [
-    "한국 관련",
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "\"AI끼리 인간이 이해 못 할 언어 소통\"…MS, 규제 입법 촉구",
-    "whatHappened": "\"AI끼리 인간이 이해 못 할 언어 소통\"…MS, 규제 입법 촉구",
-    "confirmedFacts": [
-     "\"AI끼리 인간이 이해 못 할 언어 소통\"…MS, 규제 입법 촉구 (연합뉴스TV)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-world-1v9wtr5",
+   "id": "evt-world-1qdc5dp",
    "category": "world",
-   "headline": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
+   "headline": "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\"",
    "status": "new",
    "articles": [
     {
-     "title": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
-     "source": "연합뉴스TV",
+     "title": "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\"",
+     "source": "뉴스1",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMEo5UmlsY0lnWHpUWGV5dDY1UWVFTkZQZmZ3ODBQMzNpZGxkU1RzS3hNYlZlalRNazBCcjhQX1FfVWxuX1pUWUVvb3JrSnZCUUNrWk1fMEtFdXpaMnk0YUpxLVF0OFU?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 14:46:00 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZ1Q5Q1RVVl94SWVJZ1VpOXNhOFZjNUlsV2wwR3F2bEoxb2xXQkJqTE9lRXllQXA1Uklzcm96djRLZG1YNXBNWUVaeUxXSDdxVXJF?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 07:28:55 GMT"
     },
     {
-     "title": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
-     "source": "연합뉴스TV",
+     "title": "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\"",
+     "source": "뉴스1",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMEo5UmlsY0lnWHpUWGV5dDY1UWVFTkZQZmZ3ODBQMzNpZGxkU1RzS3hNYlZlalRNazBCcjhQX1FfVWxuX1pUWUVvb3JrSnZCUUNrWk1fMEtFdXpaMnk0YUpxLVF0OFU?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 14:46:00 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZ1Q5Q1RVVl94SWVJZ1VpOXNhOFZjNUlsV2wwR3F2bEoxb2xXQkJqTE9lRXllQXA1Uklzcm96djRLZG1YNXBNWUVaeUxXSDdxVXJF?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 07:28:55 GMT"
     }
    ],
    "importanceScore": 28,
@@ -815,11 +759,11 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
-    "whatHappened": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
+    "headline": "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\"",
+    "whatHappened": "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\"",
     "confirmedFacts": [
-     "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐 (연합뉴스TV)",
-     "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐 (연합뉴스TV)"
+     "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\" (뉴스1)",
+     "우크라군, 러 남서부 타간로크 집중 공습…\"8명 사망·78명 부상\" (뉴스1)"
     ],
     "whyItMatters": [
      "군사적 긴장은 에너지 가격과 국제 정세 전반에 영향을 줄 가능성이 있습니다."
@@ -834,110 +778,20 @@
      "휴전·협상 관련 후속 발표와 주변국 반응 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-world-1cqwcat",
-   "category": "world",
-   "headline": "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합)",
-   "status": "new",
-   "articles": [
-    {
-     "title": "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합)",
-     "source": "뉴스1",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjcGc1WEc5OTBsSEM0MFlGYzJaZHk2Nml4LWl1Rjk3LUpRa1QxQmtSY1NvMHZaSG5INk5OQkpPbU02YzlZb2dXT2NEZ1o2Yzl4dGNF?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 12:36:57 GMT"
-    },
-    {
-     "title": "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합)",
-     "source": "뉴스1",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjcGc1WEc5OTBsSEM0MFlGYzJaZHk2Nml4LWl1Rjk3LUpRa1QxQmtSY1NvMHZaSG5INk5OQkpPbU02YzlZb2dXT2NEZ1o2Yzl4dGNF?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 12:36:57 GMT"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "안보 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합)",
-    "whatHappened": "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합)",
-    "confirmedFacts": [
-     "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합) (뉴스1)",
-     "러 \"日 홋카이도 극초음속 미사일 배치 대응할 것…군국주의 부활\"(종합) (뉴스1)"
-    ],
-    "whyItMatters": [
-     "군사적 긴장은 에너지 가격과 국제 정세 전반에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [
-     "유가·환율 경로로 한국 물가에 영향 가능성."
-    ],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "휴전·협상 관련 후속 발표와 주변국 반응 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-korea-xl9pst",
+   "id": "evt-korea-133f4c",
    "category": "korea",
-   "headline": "지성오, 여친 흉기협박 집유 기간 강도살인..10일 송치",
+   "headline": "강원소방, 항·포구 화재 안전 사수…\"전원 차단 등 수칙 준수\"",
    "status": "new",
    "articles": [
     {
-     "title": "지성오, 여친 흉기협박 집유 기간 강도살인..10일 송치",
-     "source": "연합뉴스TV",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VckZHZ0ctMEhscmVzcTEwalp1X25kSy1kSmY3LVRlU0ZJekkyWU5ZblZHOGp5SzEwUlZBdGFTMkZyUFBZckdNM2YxWWI0QmJZaWJQQ2FQSTBMWWlfTTJ5WHJuQlNwZ00?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 09:25:00 GMT"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "지성오, 여친 흉기협박 집유 기간 강도살인..10일 송치",
-    "whatHappened": "지성오, 여친 흉기협박 집유 기간 강도살인..10일 송치",
-    "confirmedFacts": [
-     "지성오, 여친 흉기협박 집유 기간 강도살인..10일 송치 (연합뉴스TV)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-korea-1g9mlbp",
-   "category": "korea",
-   "headline": "철도파업 위기 넘겼다…'인력·숙소' 핵심 쟁점 한 발씩 양보",
-   "status": "new",
-   "articles": [
-    {
-     "title": "철도파업 위기 넘겼다…'인력·숙소' 핵심 쟁점 한 발씩 양보",
+     "title": "강원소방, 항·포구 화재 안전 사수…\"전원 차단 등 수칙 준수\"",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261210002000063",
-     "publishedAt": "Thu, 10 Dec 2026 01:20:24 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261210184300062",
+     "publishedAt": "Thu, 10 Dec 2026 18:15:54 +0900"
     }
    ],
    "importanceScore": 28,
@@ -950,10 +804,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "철도파업 위기 넘겼다…'인력·숙소' 핵심 쟁점 한 발씩 양보",
-    "whatHappened": "철도파업 위기 넘겼다…'인력·숙소' 핵심 쟁점 한 발씩 양보",
+    "headline": "강원소방, 항·포구 화재 안전 사수…\"전원 차단 등 수칙 준수\"",
+    "whatHappened": "강원소방, 항·포구 화재 안전 사수…\"전원 차단 등 수칙 준수\"",
     "confirmedFacts": [
-     "철도파업 위기 넘겼다…'인력·숙소' 핵심 쟁점 한 발씩 양보 (연합뉴스)"
+     "강원소방, 항·포구 화재 안전 사수…\"전원 차단 등 수칙 준수\" (연합뉴스)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -962,20 +816,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-korea-t9h1tk",
+   "id": "evt-korea-12egldl",
    "category": "korea",
-   "headline": "정부, 우박·호우 피해지역에 특별교부세 10억 긴급 지원",
+   "headline": "코오롱인더, 전자재료 사업부문 IMM PE에 매각…2천200억 규모",
    "status": "new",
    "articles": [
     {
-     "title": "정부, 우박·호우 피해지역에 특별교부세 10억 긴급 지원",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hT1k5a2JQdFNudVNESTZBa1RXaDJKT1J0YnBJUEpQUHY2UEhMOFlnX2s2Q0xlcV9WaFdpM19pU1BhR0dyVi02dWxRZGhKMHRhYTQyaEVrUFBObFU?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:40:00 GMT"
+     "title": "코오롱인더, 전자재료 사업부문 IMM PE에 매각…2천200억 규모",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210185400003",
+     "publishedAt": "Thu, 10 Dec 2026 18:15:51 +0900"
     }
    ],
    "importanceScore": 28,
@@ -988,10 +842,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "정부, 우박·호우 피해지역에 특별교부세 10억 긴급 지원",
-    "whatHappened": "정부, 우박·호우 피해지역에 특별교부세 10억 긴급 지원",
+    "headline": "코오롱인더, 전자재료 사업부문 IMM PE에 매각…2천200억 규모",
+    "whatHappened": "코오롱인더, 전자재료 사업부문 IMM PE에 매각…2천200억 규모",
     "confirmedFacts": [
-     "정부, 우박·호우 피해지역에 특별교부세 10억 긴급 지원 (KBS 뉴스)"
+     "코오롱인더, 전자재료 사업부문 IMM PE에 매각…2천200억 규모 (연합뉴스)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1000,186 +854,484 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-korea-1dbouph",
+   "id": "evt-korea-1bqnanc",
    "category": "korea",
-   "headline": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
+   "headline": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"",
    "status": "new",
    "articles": [
     {
-     "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261210000251063",
-     "publishedAt": "Thu, 10 Dec 2026 00:54:17 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
-    "whatHappened": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
-    "confirmedFacts": [
-     "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합) (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-business-guxlbw",
-   "category": "business",
-   "headline": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
-   "status": "new",
-   "articles": [
-    {
-     "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209180151001",
-     "publishedAt": "Wed, 9 Dec 2026 22:10:58 +0900"
-    },
-    {
-     "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209180100001",
-     "publishedAt": "Wed, 9 Dec 2026 21:06:53 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
-    "whatHappened": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
-    "confirmedFacts": [
-     "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합) (연합뉴스)",
-     "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\" (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-business-1ya63bt",
-   "category": "business",
-   "headline": "NHN페이코 탈퇴회원 개인정보도 유출…“문자로 통지”",
-   "status": "new",
-   "articles": [
-    {
-     "title": "NHN페이코 탈퇴회원 개인정보도 유출…“문자로 통지”",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vaGJiRms4alVVaUdrVW15cFZqS2oyRlBhWUxxLUxRSUZrcmMxOEVaTGhoS3JNeWUxbm5FOU85OHBtdG93OXQwMlpQeEczTU5YSnRwdzVaQUhUVGhuOURUUFI1M2RHUQ?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 09:10:00 GMT"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "NHN페이코 탈퇴회원 개인정보도 유출…“문자로 통지”",
-    "whatHappened": "NHN페이코 탈퇴회원 개인정보도 유출…“문자로 통지”",
-    "confirmedFacts": [
-     "NHN페이코 탈퇴회원 개인정보도 유출…“문자로 통지” (KBS 뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-crypto-1h5fe0g",
-   "category": "crypto",
-   "headline": "비트코인, 강세 속 4만8000달러 돌파…애널리스트들, 연준 금리 인상을 큰 실수로 평가",
-   "status": "new",
-   "articles": [
-    {
-     "title": "비트코인, 강세 속 4만8000달러 돌파…애널리스트들, 연준 금리 인상을 큰 실수로 평가",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1M1amM3b0NaMXBpUG9yRXRUWUVMbkFabzNoc2FiNXgzejZUajlTRzN4SVA1dEYzTjZ0VW1WWU5lOUR5aWV5UWpkTUF1YW9ZNWhOSXRCMmJSVUNoYmxDSmVoVGlQQmhZTzJMNFpJSUJ1VWkwOE9VUndlQW9pQS1OM3hGWnFuUTNxR1NGYkNuLWR0eHVTUXpUWjVKRWpmTHd1cDVJNzRnWkpRU0M0QVJpa3pQUnltSWM?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 10:19:09 GMT"
-    }
-   ],
-   "importanceScore": 26,
-   "importanceReasons": [
-    "경제 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "비트코인, 강세 속 4만8000달러 돌파…애널리스트들, 연준 금리 인상을 큰 실수로 평가",
-    "whatHappened": "비트코인, 강세 속 4만8000달러 돌파…애널리스트들, 연준 금리 인상을 큰 실수로 평가",
-    "confirmedFacts": [
-     "비트코인, 강세 속 4만8000달러 돌파…애널리스트들, 연준 금리 인상을 큰 실수로 평가 (CoinDesk)"
-    ],
-    "whyItMatters": [
-     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [
-     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
-    ],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-wealth-v7vzat",
-   "category": "wealth",
-   "headline": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
-   "status": "new",
-   "articles": [
-    {
-     "title": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
+     "title": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"",
      "source": "연합인포맥스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdTQwZFZFSm5fcVp2T1oxN3JyWXdfdjdEUlpVZ1NDZklKZmNhMHlaZXZrMGR5SUlnWkNzZEtsRUVFeUFjMDdVSFN6RkdfWEdPN0FvQ2tJandZdGZ3TmQyQnZ1dnBiSmRRZmdxYURsOFI?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 15:44:30 GMT"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbHRpTzFhOUlKM1A1Z0RnUnh4bDRkYU9zbDZ4Z0wwcFByUEYtNnN6WXFudFlaaGowMWFtcjNZQlRvYmNwUGdxa3BZMTZxbUk5a3l0cWNMdmJsUG9qYUNRWDdWaWZSQWszSGI2bk9yemw?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:49:38 GMT"
+    },
+    {
+     "title": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"",
+     "source": "연합인포맥스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbHRpTzFhOUlKM1A1Z0RnUnh4bDRkYU9zbDZ4Z0wwcFByUEYtNnN6WXFudFlaaGowMWFtcjNZQlRvYmNwUGdxa3BZMTZxbUk5a3l0cWNMdmJsUG9qYUNRWDdWaWZSQWszSGI2bk9yemw?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:49:38 GMT"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"",
+    "whatHappened": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"",
+    "confirmedFacts": [
+     "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\" (연합인포맥스)",
+     "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\" (연합인포맥스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-korea-1gf92r0",
+   "category": "korea",
+   "headline": "조작기소 특검, 내일부터 특별수사관 모집…본격 인력확보 나서",
+   "status": "new",
+   "articles": [
+    {
+     "title": "조작기소 특검, 내일부터 특별수사관 모집…본격 인력확보 나서",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210184700004",
+     "publishedAt": "Thu, 10 Dec 2026 18:14:33 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "조작기소 특검, 내일부터 특별수사관 모집…본격 인력확보 나서",
+    "whatHappened": "조작기소 특검, 내일부터 특별수사관 모집…본격 인력확보 나서",
+    "confirmedFacts": [
+     "조작기소 특검, 내일부터 특별수사관 모집…본격 인력확보 나서 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-korea-1eqr68",
+   "category": "korea",
+   "headline": "[북한단신] 룡성기계련합기업소 2단계 현대화 공사 추진",
+   "status": "new",
+   "articles": [
+    {
+     "title": "[북한단신] 룡성기계련합기업소 2단계 현대화 공사 추진",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210173500504",
+     "publishedAt": "Thu, 10 Dec 2026 18:12:55 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "[북한단신] 룡성기계련합기업소 2단계 현대화 공사 추진",
+    "whatHappened": "[북한단신] 룡성기계련합기업소 2단계 현대화 공사 추진",
+    "confirmedFacts": [
+     "[북한단신] 룡성기계련합기업소 2단계 현대화 공사 추진 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-korea-1ghsbx7",
+   "category": "korea",
+   "headline": "대법 전원합의체서 曺원장 빠지면…핵심 상고심 선고 불투명",
+   "status": "new",
+   "articles": [
+    {
+     "title": "대법 전원합의체서 曺원장 빠지면…핵심 상고심 선고 불투명",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210144100004",
+     "publishedAt": "Thu, 10 Dec 2026 18:10:49 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "대법 전원합의체서 曺원장 빠지면…핵심 상고심 선고 불투명",
+    "whatHappened": "대법 전원합의체서 曺원장 빠지면…핵심 상고심 선고 불투명",
+    "confirmedFacts": [
+     "대법 전원합의체서 曺원장 빠지면…핵심 상고심 선고 불투명 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-korea-4hh0sd",
+   "category": "korea",
+   "headline": "장신영 아들, 엄마 따라 배우 꿈…중앙대 연기 전공·동국대 연극학부 합격",
+   "status": "new",
+   "articles": [
+    {
+     "title": "장신영 아들, 엄마 따라 배우 꿈…중앙대 연기 전공·동국대 연극학부 합격",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iREdhdEpUejlONUtReTk3bHVqd3ZfVElKeUNCcnpzSFNfdFVGd0NnSU9hdkw3UGtqOHhXcWNPWEVaU0pqbDI2eDQ3M09nSFBrVnZmeXZkNmdGSVBTb2c?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 01:09:00 GMT"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "장신영 아들, 엄마 따라 배우 꿈…중앙대 연기 전공·동국대 연극학부 합격",
+    "whatHappened": "장신영 아들, 엄마 따라 배우 꿈…중앙대 연기 전공·동국대 연극학부 합격",
+    "confirmedFacts": [
+     "장신영 아들, 엄마 따라 배우 꿈…중앙대 연기 전공·동국대 연극학부 합격 (YTN)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-business-qreba5",
+   "category": "business",
+   "headline": "국가공무원 7급 695명 최종 합격…평균 연령 28.6세",
+   "status": "new",
+   "articles": [
+    {
+     "title": "국가공무원 7급 695명 최종 합격…평균 연령 28.6세",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210111800001",
+     "publishedAt": "Thu, 10 Dec 2026 18:00:04 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "국가공무원 7급 695명 최종 합격…평균 연령 28.6세",
+    "whatHappened": "국가공무원 7급 695명 최종 합격…평균 연령 28.6세",
+    "confirmedFacts": [
+     "국가공무원 7급 695명 최종 합격…평균 연령 28.6세 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-business-45h",
+   "category": "business",
+   "headline": "[연합뉴스 이 시각 헤드라인]",
+   "status": "developing",
+   "articles": [
+    {
+     "title": "[연합뉴스 이 시각 헤드라인]",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210180200011",
+     "publishedAt": "Thu, 10 Dec 2026 18:00:01 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "[연합뉴스 이 시각 헤드라인]",
+    "whatHappened": "[연합뉴스 이 시각 헤드라인]",
+    "confirmedFacts": [
+     "[연합뉴스 이 시각 헤드라인] (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-business-hc07z4",
+   "category": "business",
+   "headline": "11월 가계대출 4.7조 증가…집단대출 중심 증가세 지속",
+   "status": "new",
+   "articles": [
+    {
+     "title": "11월 가계대출 4.7조 증가…집단대출 중심 증가세 지속",
+     "source": "연합인포맥스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51OHJhTTVmUTctMUhkaXFMa1NZUzc2dS1BQTg3aFdvMzVORjQtZnRtTF9KVWFpdHVzNFVuUXM3TEt3VkxiTnYxbjEyVThVUmJHX0NFMm5aUU9jaHUwOXlkcTYzbHdhNndPclpVamFxTEE?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 05:00:11 GMT"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "11월 가계대출 4.7조 증가…집단대출 중심 증가세 지속",
+    "whatHappened": "11월 가계대출 4.7조 증가…집단대출 중심 증가세 지속",
+    "confirmedFacts": [
+     "11월 가계대출 4.7조 증가…집단대출 중심 증가세 지속 (연합인포맥스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-business-156lkct",
+   "category": "business",
+   "headline": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
+   "status": "new",
+   "articles": [
+    {
+     "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210175800002",
+     "publishedAt": "Thu, 10 Dec 2026 17:34:36 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
+    "whatHappened": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
+    "confirmedFacts": [
+     "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-business-15hiu7a",
+   "category": "business",
+   "headline": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)",
+   "status": "new",
+   "articles": [
+    {
+     "title": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)",
+     "source": "연합인포맥스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zalMzMzJIbUVIWkpPaGJMdlJpaWNSWnhSczE5b0xYVDBFXy1vNFBWcjlKLWRJM0ZvRllrZlRhMjZmSzU1YVlUMGMxQWZqUDZyRmM5Wm5iWGduQjJwOElwVkk3cS10ei1KQmtHRE9MYTU?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:20:17 GMT"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)",
+    "whatHappened": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)",
+    "confirmedFacts": [
+     "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합) (연합인포맥스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-business-3zvm3l",
+   "category": "business",
+   "headline": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
+   "status": "new",
+   "articles": [
+    {
+     "title": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210175100030",
+     "publishedAt": "Thu, 10 Dec 2026 17:30:11 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
+    "whatHappened": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
+    "confirmedFacts": [
+     "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-business-e4r3b8",
+   "category": "business",
+   "headline": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
+   "status": "new",
+   "articles": [
+    {
+     "title": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210120051002",
+     "publishedAt": "Thu, 10 Dec 2026 17:20:49 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
+    "whatHappened": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
+    "confirmedFacts": [
+     "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합) (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-wealth-fbtxqm",
+   "category": "wealth",
+   "headline": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZmVvbUFSSXVCaFo0a1d3WVZYQ0JGYzlHRk90bS16WXRsaS1SZTh1bVkzb1diRklobDMzMlZoSTR3YlVleE1QN0hKZWRHOUNmd3VMcnR5WFBieElrT3p6OENWMDhxZTZKMVF4d1g5TQ?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 05:26:00 GMT"
     }
    ],
    "importanceScore": 26,
@@ -1192,10 +1344,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
-    "whatHappened": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
+    "headline": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+    "whatHappened": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
     "confirmedFacts": [
-     "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기 (연합인포맥스)"
+     "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\" (YTN)"
     ],
     "whyItMatters": [
      "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
@@ -1210,20 +1362,20 @@
      "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-wealth-silk6c",
+   "id": "evt-wealth-qoqdyx",
    "category": "wealth",
-   "headline": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+   "headline": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
    "status": "new",
    "articles": [
     {
-     "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+     "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbXNidVMwWUZXVHJPVWt0dTFnYXhjd0ZLRk9aeEs5YTdKR1hWRU14cFNVNDA3d2ZHWXc1c2hPMGlib3VObldNOXFyVHFqY1A2aUlveENFajhxY1nSAWBBVV95cUxQazByNW1YaktGd04xNXJpNi1MaVFTekRRcVZ2Smt2SndMR2JLc09GWWtqRWx5Z3FiSnNpWmVSXzVoY2lMYzZuaU9rRzM0RmZiTGVoSHpqQVVZbTFDNVdaSms?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:13:22 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TFQ2dUtsT3ZWaDdWUVp4UHBKSTJpdXNZbUNuNjEtd2hjeGhXVGVoVXpuQWhWckFFX0loQ3BjOGhkcFFFODhUT3hYaUc4WHpJZzliMXVXajNlY3PSAWBBVV95cUxPengwd3d4eGlHQ3JHRElkckNnR2RuRC1ibkVLMjg2eWJzd1dybjJQa2hDZ3duZm9uQkZSbVhhc1pXV2VCdVU0Z0FTZWo5SEstenBsTFBWanlxWHZzWjBsR1M?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:56:02 GMT"
     }
    ],
    "importanceScore": 26,
@@ -1236,10 +1388,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
-    "whatHappened": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+    "headline": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+    "whatHappened": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
     "confirmedFacts": [
-     "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락 (연합뉴스)"
+     "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원 (연합뉴스)"
     ],
     "whyItMatters": [
      "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다.",
@@ -1257,20 +1409,20 @@
      "원/달러 환율 추이와 외환 당국 대응 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-wealth-1vlanxp",
+   "id": "evt-wealth-121qppk",
    "category": "wealth",
-   "headline": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75%",
+   "headline": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
    "status": "new",
    "articles": [
     {
-     "title": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75%",
-     "source": "연합인포맥스",
+     "title": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
+     "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzMzdPY0QzUWUycWpfM1F2ZG5TZXg1cHdhMFBrT3BTcUVEeW9USmxIdzJMWng4Z3lOQWdBTHV6Sk9oZ1V2YUxMdnhfWGs2LTYwTHhBbGdEWUxMMzluSER6WHF4d014dndlSHh4aHR1eDhhWTct0gF0QVVfeXFMUDMzN09jRDNRZTJxal8zUXZkblNleDVwd2EwUGtPcFNxRUR5b1RKbEh3MkxaeDhneU5BZ0FMdXpKT2hnVXZhTEx2eF9YazYtNjBMeEFsZ0RZTEwzOW5IRHpYcXh3TXh2d2VIeHhodHV4OGFZNy0?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:19:46 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rb3ZnNmhUU3dsSks0UVdwakNOSUlhYVVGbEVtNEZnT1FEQjVBX1VfQ1VVaUxabEdpWUdtbjQwbjRHWUxZZlRJWFFLRW94aWxWTDlhaUg5Z1VKSFnSAWBBVV95cUxOaU1TYk9VRnBuYmwtMmt3RGE0eFVoajRXazdBQ2RKR25tRG43SHM2WGZKOHEtVTlFbUVOSHVxdXV0NUR4TE1yNTN5cTV6OTJ4Q2xqVFgyRmxDeWJtakM2aS0?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:51:30 GMT"
     }
    ],
    "importanceScore": 26,
@@ -1283,10 +1435,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75%",
-    "whatHappened": "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75%",
+    "headline": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
+    "whatHappened": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
     "confirmedFacts": [
-     "노무라, BOE 금리 인상 전망 1회→3회로 수정…최종금리 4.75% (연합인포맥스)"
+     "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합) (연합뉴스)"
     ],
     "whyItMatters": [
      "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
@@ -1301,288 +1453,20 @@
      "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-tech-1hu0om1",
-   "category": "tech",
-   "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "status": "new",
-   "articles": [
-    {
-     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-     "source": "MIT Tech Review",
-     "sourceType": "specialist",
-     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-     "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000"
-    },
-    {
-     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-     "source": "MIT Tech Review",
-     "sourceType": "specialist",
-     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-     "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "whatHappened": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "confirmedFacts": [
-     "A landmark report forecast AI doom by 2030. We checked if it’s on track (MIT Tech Review)",
-     "A landmark report forecast AI doom by 2030. We checked if it’s on track (MIT Tech Review)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-tech-1jwo63r",
-   "category": "tech",
-   "headline": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-   "status": "new",
-   "articles": [
-    {
-     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-     "source": "BBC",
-     "sourceType": "public",
-     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "Wed, 09 Dec 2026 13:09:45 GMT"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "whatHappened": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "confirmedFacts": [
-     "AI warning from doctors as families blame ChatGPT for sons' deaths (BBC)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-tech-1twnoef",
-   "category": "tech",
-   "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "status": "new",
-   "articles": [
-    {
-     "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-     "source": "BBC",
-     "sourceType": "public",
-     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "Wed, 09 Dec 2026 13:08:04 GMT"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "whatHappened": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "confirmedFacts": [
-     "Anthropic tries to block Claude AI from being used to crack security systems (BBC)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-tech-1rau3ys",
-   "category": "tech",
-   "headline": "The Download: AI maps the world, and reverse game theory",
-   "status": "new",
-   "articles": [
-    {
-     "title": "The Download: AI maps the world, and reverse game theory",
-     "source": "MIT Tech Review",
-     "sourceType": "specialist",
-     "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-     "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000"
-    },
-    {
-     "title": "The Download: AI maps the world, and reverse game theory",
-     "source": "MIT Tech Review",
-     "sourceType": "specialist",
-     "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-     "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "The Download: AI maps the world, and reverse game theory",
-    "whatHappened": "The Download: AI maps the world, and reverse game theory",
-    "confirmedFacts": [
-     "The Download: AI maps the world, and reverse game theory (MIT Tech Review)",
-     "The Download: AI maps the world, and reverse game theory (MIT Tech Review)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-ai-14ekaq1",
-   "category": "ai",
-   "headline": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
-   "status": "new",
-   "articles": [
-    {
-     "title": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xbUtTdTlUUERkaGxzZ0pxRTNxSmpkdzV5VFg4OFRsekJJVXdpSDN4SllKb3R1WWQ2SUNYMDlGRlB1RGM3aE1UOXM2U3JVTzJUaWhBeGI4bFhFSWvSAWBBVV95cUxQbWs1VVFtUGl6NjFjV0FaS2pYNGpkYTF0YU94RktGdFA4QVJoVUVxanpRLTlYNDRWVFBzQmlRenBHbEl6OVlpNC15X3ZxNTN5enVvZWM1QWk1Mmc1akxPU0Y?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 09:39:32 GMT"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
-    "whatHappened": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
-    "confirmedFacts": [
-     "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개 (연합뉴스)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-ai-1ht8im",
-   "category": "ai",
-   "headline": "AI 비서가 된 안경...삼성·구글·젠틀몬스터 AI 안경 합작",
-   "status": "new",
-   "articles": [
-    {
-     "title": "AI 비서가 된 안경...삼성·구글·젠틀몬스터 AI 안경 합작",
-     "source": "YTN",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rbFNnUlVWbDc2T1NYbUZwU1FwWS1OZTV3MFNCZk8zUkZSQlJxX1h4LUZ3N3U3LTIzd1FSSTJ3LU5CQ0JkNF9Qb0V1c1Uya1I1TTMydloya1NSZHhGSXc?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 14:11:00 GMT"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "AI 비서가 된 안경...삼성·구글·젠틀몬스터 AI 안경 합작",
-    "whatHappened": "AI 비서가 된 안경...삼성·구글·젠틀몬스터 AI 안경 합작",
-    "confirmedFacts": [
-     "AI 비서가 된 안경...삼성·구글·젠틀몬스터 AI 안경 합작 (YTN)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
    "id": "evt-ai-wqxd60",
    "category": "ai",
    "headline": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-   "status": "new",
+   "status": "developing",
    "articles": [
     {
      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
      "source": "Reuters",
      "sourceType": "wire",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVVTUmgyMFR6YzFiaW93eElySkg4aWZTVmFmWmhnVzIxUHRtTC05S042NEVSYVpWTzM0cXVTT3E0T3pjRzNtSUxZb1p2ZUFzS1VUV0NPdVZfU2YzUWlRTW5lWmdiQ2tIUXRtT1NCZzNtSG5hMXRobC1rbEJ4dTg1SzYzY2FlZnR5QWRlelRtNkQ0WVI5RXRGSG9uTmRrZUREblFpTHZLUW5qX1RKVEdZ?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 12:20:38 GMT"
+     "publishedAt": "Thu, 10 Dec 2026 01:30:03 GMT"
     }
    ],
    "importanceScore": 24,
@@ -1611,20 +1495,20 @@
      "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-ai-12lvx2y",
+   "id": "evt-ai-14vo2so",
    "category": "ai",
-   "headline": "Only half of euro zone workers find AI useful, ECB poll shows",
+   "headline": "TSMC's November revenue jumps 63.5% y/y on AI demand",
    "status": "new",
    "articles": [
     {
-     "title": "Only half of euro zone workers find AI useful, ECB poll shows",
+     "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
      "source": "Reuters",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1NicE1DLVVzay1aRldmcXZqOER0bFBHUjF2b2xvRExPWlcyZDh3WnRwVy1XRjFtWUFmY0djNGUtbE9JQWlHbDdGdkZvTE9CVEJFY1lhTFNLTXlOenNiWHF0ZEM4SEJsMkZBRzRZT0lwcjh3RzJlQ1hPUVpLM0RnX3hGbld0UWFtU0ZsY2VSN0xkbkd1RlkyZExFdE14TEgwMGpkTDZLenBuLUkxcUpkb2V5LUlHdVU?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:14:42 GMT"
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 05:57:43 GMT"
     }
    ],
    "importanceScore": 24,
@@ -1637,10 +1521,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "Only half of euro zone workers find AI useful, ECB poll shows",
-    "whatHappened": "Only half of euro zone workers find AI useful, ECB poll shows",
+    "headline": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+    "whatHappened": "TSMC's November revenue jumps 63.5% y/y on AI demand",
     "confirmedFacts": [
-     "Only half of euro zone workers find AI useful, ECB poll shows (Reuters)"
+     "TSMC's November revenue jumps 63.5% y/y on AI demand (Reuters)"
     ],
     "whyItMatters": [
      "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
@@ -1653,20 +1537,62 @@
      "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-crypto-ta9iv0",
+   "id": "evt-ai-mdvz6p",
+   "category": "ai",
+   "headline": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+   "status": "new",
+   "articles": [
+    {
+     "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+     "source": "Reuters",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
+     "publishedAt": "Wed, 09 Dec 2026 22:32:08 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+    "whatHappened": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+    "confirmedFacts": [
+     "Trump meets with AI advisers, corporate executives about AI-powered hacks (Reuters)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-crypto-xgu0ls",
    "category": "crypto",
-   "headline": "이더리움재단, ‘전시 모드’ 돌입…양자컴퓨터·AI 공격 대비해 네트워크 방어",
+   "headline": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
    "status": "new",
    "articles": [
     {
-     "title": "이더리움재단, ‘전시 모드’ 돌입…양자컴퓨터·AI 공격 대비해 네트워크 방어",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSXVRWHhzcFlONU1faEVVN2F2enVscTRKNlE1Zmd1QmtpX3lMOTlLeTVpb29FbExQVUhib0szbHlKSEotVGFnWVJMRU05cm4tV09xZzMyVUZ2SllmME1lNkc4anVudG0zTnhDazRkMEltT0pFSlJKSEJveXZxcXE2NVgtM3h6VjBZX1ZJcmJaSkZ3YzhraFVSMzg5bTQ4QVBfSVE0R2wwNjN3dWR4WlNCTWVJbjFmODktQ094czdXYUlPaUpBaDZaOA?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:22:00 GMT"
+     "title": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
+     "source": "연합인포맥스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zX2lEYUdHVjJZWE45eVgxYWJlX0JkME1EdWxuOHo4VXpMUVBlSjF3TV82ejNJcGtidWVyVEtpd24xbUltSjRhTG5UMW1EaFZUdHBRQ3lmOFBUdTdkMklieWlPN05NYTBQY0FYc2k2cjJBUVBy0gF0QVVfeXFMTnNfaURhR0dWMllYTjl5WDFhYmVfQmQwTUR1bG44ejhVekxRUGVKMXdNXzZ6M0lwa2J1ZXJUS2l3bjFtSW1KNGFMblQxbURoVlR0cFFDeWY4UFR1N2QySWJ5aU83Tk1hMFBjQVhzaTZyMkFRUHI?oc=5",
+     "publishedAt": "Wed, 09 Dec 2026 23:27:21 GMT"
     }
    ],
    "importanceScore": 24,
@@ -1679,102 +1605,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "이더리움재단, ‘전시 모드’ 돌입…양자컴퓨터·AI 공격 대비해 네트워크 방어",
-    "whatHappened": "이더리움재단, ‘전시 모드’ 돌입…양자컴퓨터·AI 공격 대비해 네트워크 방어",
+    "headline": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
+    "whatHappened": "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향",
     "confirmedFacts": [
-     "이더리움재단, ‘전시 모드’ 돌입…양자컴퓨터·AI 공격 대비해 네트워크 방어 (CoinDesk)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-world-zd8sgw",
-   "category": "world",
-   "headline": "中, 전투기·무인기에 극초음속 미사일…소형화 기술 과시",
-   "status": "new",
-   "articles": [
-    {
-     "title": "中, 전투기·무인기에 극초음속 미사일…소형화 기술 과시",
-     "source": "연합뉴스TV",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96SW96M2dBenV0QzlUa1hCM0d2UHhGczhfU0VsQ09VRzBQVXl0RnNBbGlNb2xvbzY0blExT0MtWXc3N3VZUGdiMS05ZjdadFNXVXBLanJkdkNjdkNYMXZwNEgwWmE5ZlE?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 01:42:00 GMT"
-    }
-   ],
-   "importanceScore": 22,
-   "importanceReasons": [
-    "안보 관련"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "中, 전투기·무인기에 극초음속 미사일…소형화 기술 과시",
-    "whatHappened": "中, 전투기·무인기에 극초음속 미사일…소형화 기술 과시",
-    "confirmedFacts": [
-     "中, 전투기·무인기에 극초음속 미사일…소형화 기술 과시 (연합뉴스TV)"
-    ],
-    "whyItMatters": [
-     "군사적 긴장은 에너지 가격과 국제 정세 전반에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [
-     "유가·환율 경로로 한국 물가에 영향 가능성."
-    ],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "휴전·협상 관련 후속 발표와 주변국 반응 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-korea-171jsgt",
-   "category": "korea",
-   "headline": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합)",
-   "status": "new",
-   "articles": [
-    {
-     "title": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합)",
-     "source": "연합인포맥스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QU2RvSUlfajNWRk1nVlRWZE10WFJfMVNieGlaX2k0QnR1aWdNOUJCRnl4TDRiR3ZpNlhXZjFlUUNsRG5BM3VkREg0eEFkNTRSdUNIQmZsNUduQUE4eHRoaVM0a21LSDRWSENNQkVod3I?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 02:58:38 GMT"
-    },
-    {
-     "title": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합)",
-     "source": "연합인포맥스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QU2RvSUlfajNWRk1nVlRWZE10WFJfMVNieGlaX2k0QnR1aWdNOUJCRnl4TDRiR3ZpNlhXZjFlUUNsRG5BM3VkREg0eEFkNTRSdUNIQmZsNUduQUE4eHRoaVM0a21LSDRWSENNQkVod3I?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 02:58:38 GMT"
-    }
-   ],
-   "importanceScore": 22,
-   "importanceReasons": [
-    "한국 관련"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합)",
-    "whatHappened": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합)",
-    "confirmedFacts": [
-     "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합) (연합인포맥스)",
-     "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합) (연합인포맥스)"
+     "비트코인 5만 달러 회복에 가상자산주 급등…구글 양자컴퓨팅 우려 완화 영향 (연합인포맥스)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1783,20 +1617,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-wealth-12e1ngo",
+   "id": "evt-wealth-1gun5eo",
    "category": "wealth",
-   "headline": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
+   "headline": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
    "status": "new",
    "articles": [
     {
-     "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-     "source": "연합뉴스",
+     "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
+     "source": "연합인포맥스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tS01ldUlxQVRRSlFTdXhySE9TYm1jeWxVc1FzS0NHLWRhQzQ3X1hoYmREbDBnR05sTmgtbjlYSW5aX2NRM0ZFOFRsZ0hMNTdrY0QwSUFJdzExUnPSAWBBVV95cUxPV1h0MTY2VnZmMktBN3Q4aFBsN2M1UkRIN2l1d0lPRXg0THdiUTd0cEFLSlhSM2N6dkR1LXBKMVVqU2Jsd00yNXVZZzFFaEF5dk1TRGpWZ1E2WFFwOHBBQ04?oc=5",
-     "publishedAt": "Tue, 08 Dec 2026 23:09:30 GMT"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
+     "publishedAt": "Wed, 09 Dec 2026 21:21:00 GMT"
     }
    ],
    "importanceScore": 20,
@@ -1808,10 +1642,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-    "whatHappened": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
+    "headline": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
+    "whatHappened": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
     "confirmedFacts": [
-     "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목 (연합뉴스)"
+     "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) (연합인포맥스)"
     ],
     "whyItMatters": [
      "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
@@ -1826,27 +1660,64 @@
      "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-world-cmjkv5",
+   "id": "evt-world-9rbhbo",
    "category": "world",
-   "headline": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
+   "headline": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
    "status": "new",
    "articles": [
     {
-     "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
+     "title": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261210001400072",
-     "publishedAt": "Thu, 10 Dec 2026 01:21:28 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261210151451089",
+     "publishedAt": "Thu, 10 Dec 2026 17:55:15 +0900"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
+    "whatHappened": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
+    "confirmedFacts": [
+     "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합) (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-world-tz6los",
+   "category": "world",
+   "headline": "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전",
+   "status": "new",
+   "articles": [
+    {
+     "title": "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJUlU5ckFWT1lBZVFobHhUdWRaeEotRDFrRkw4SXNOVlNlOTNZdVlZNFlBek55dTZDWFdWSmowanNsOTdEanJSSzNKYVY3czNCYlZnZUdZbVdyV3dkX0E?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:40:00 GMT"
     },
     {
-     "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261210001400072",
-     "publishedAt": "Thu, 10 Dec 2026 01:21:28 +0900"
+     "title": "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJUlU5ckFWT1lBZVFobHhUdWRaeEotRDFrRkw4SXNOVlNlOTNZdVlZNFlBek55dTZDWFdWSmowanNsOTdEanJSSzNKYVY3czNCYlZnZUdZbVdyV3dkX0E?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:40:00 GMT"
     }
    ],
    "importanceScore": 18,
@@ -1858,11 +1729,11 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
-    "whatHappened": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
+    "headline": "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전",
+    "whatHappened": "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전",
     "confirmedFacts": [
-     "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다 (연합뉴스)",
-     "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다 (연합뉴스)"
+     "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전 (YTN)",
+     "인도 '살인' 호랑이 동물원 탈출...닷새째 생포작전 (YTN)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1871,27 +1742,27 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-world-1f7juc4",
+   "id": "evt-world-oogalt",
    "category": "world",
-   "headline": "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소",
+   "headline": "[쇼츠] 방화복 불타는데도 사투 벌인 '현실판 슈퍼히어로'",
    "status": "new",
    "articles": [
     {
-     "title": "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소",
+     "title": "[쇼츠] 방화복 불타는데도 사투 벌인 '현실판 슈퍼히어로'",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261210002200085",
-     "publishedAt": "Thu, 10 Dec 2026 01:19:04 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261210180500704",
+     "publishedAt": "Thu, 10 Dec 2026 17:46:53 +0900"
     },
     {
-     "title": "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소",
+     "title": "[영상] 방화복 불타는데도…사투 벌인 카자흐스탄 소방관",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261210002200085",
-     "publishedAt": "Thu, 10 Dec 2026 01:19:04 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261210175300704",
+     "publishedAt": "Thu, 10 Dec 2026 17:31:47 +0900"
     }
    ],
    "importanceScore": 18,
@@ -1903,11 +1774,11 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소",
-    "whatHappened": "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소",
+    "headline": "[쇼츠] 방화복 불타는데도 사투 벌인 '현실판 슈퍼히어로'",
+    "whatHappened": "[쇼츠] 방화복 불타는데도 사투 벌인 '현실판 슈퍼히어로'",
     "confirmedFacts": [
-     "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소 (연합뉴스)",
-     "영국 외무부 직원들 염탐 혐의로 이란 복수국적자 기소 (연합뉴스)"
+     "[쇼츠] 방화복 불타는데도 사투 벌인 '현실판 슈퍼히어로' (연합뉴스)",
+     "[영상] 방화복 불타는데도…사투 벌인 카자흐스탄 소방관 (연합뉴스)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1916,20 +1787,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-world-zxy8sk",
+   "id": "evt-world-1x0uwke",
    "category": "world",
-   "headline": "아이젠코트, 초정통파 정당과 연정합의…네타냐후 축출 '청신호'",
+   "headline": "美국무, 트럼프 비판한 젤렌스키 향해 \"감사함 몰라\" 직격",
    "status": "new",
    "articles": [
     {
-     "title": "아이젠코트, 초정통파 정당과 연정합의…네타냐후 축출 '청신호'",
+     "title": "美국무, 트럼프 비판한 젤렌스키 향해 \"감사함 몰라\" 직격",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtTGlsdDA0aVI0bkQxVUVuLUFucUdCd2RwMTgtaF9pMkJscWwxWklyRFZ0Rm11ZVVyUkgyeUthcUtyXzdoT0Z0aWN1VHJjV3FJVHJMYjNUZG1zMXfSAWBBVV95cUxPd3Y2U3VOS0twRlAzc1lKVzhpQVNhYWh0OGhZdzZwQndhY2NlNVJ5a2h1dU5PRC1MZG92UHVkSWxJMVlnUGk5VXVYaEpYWV9aREpQOEdhN3B1WGYzbG9OcTE?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 13:28:20 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBeUtXRkFWRUg5WGZlRGViVjVQcUJIMk1EQVNlUG9YUTd4aE5OMHFrNWVIbnlocy04RU5sRG1HRjBUNVVPMGxkUEREbW0xQUhVS3JSZDl5WkNJSGfSAWBBVV95cUxPcEZvbWQtTjk3TmFTLWxTSFYtdDA5YW9DMS1sVlAwa3haUk5iX0w3ZGFkYVpLWWlEZ0lKb0xWcEhxNEZhZmVMMThSUml0bFg5QWFsejZodF9Na1I1SXdvT00?oc=5",
+     "publishedAt": "Wed, 09 Dec 2026 22:24:23 GMT"
     }
    ],
    "importanceScore": 18,
@@ -1941,10 +1812,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "아이젠코트, 초정통파 정당과 연정합의…네타냐후 축출 '청신호'",
-    "whatHappened": "아이젠코트, 초정통파 정당과 연정합의…네타냐후 축출 '청신호'",
+    "headline": "美국무, 트럼프 비판한 젤렌스키 향해 \"감사함 몰라\" 직격",
+    "whatHappened": "美국무, 트럼프 비판한 젤렌스키 향해 \"감사함 몰라\" 직격",
     "confirmedFacts": [
-     "아이젠코트, 초정통파 정당과 연정합의…네타냐후 축출 '청신호' (연합뉴스)"
+     "美국무, 트럼프 비판한 젤렌스키 향해 \"감사함 몰라\" 직격 (연합뉴스)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1953,27 +1824,258 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-world-1dcyifm",
+   "id": "evt-world-dtxvs8",
    "category": "world",
-   "headline": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
+   "headline": "트럼프, 이란戰 철군 민주당 요구 거부…\"이기는 중인데 나오라니\"",
    "status": "new",
    "articles": [
     {
-     "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
+     "title": "트럼프, 이란戰 철군 민주당 요구 거부…\"이기는 중인데 나오라니\"",
+     "source": "뉴스1",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpncDF3eE1OZjJYbjZudFhoQlQwc3F2cE04SEZKc0tmUUpwaC14S1NVU05xU015MGZfZ1Vma1VkZ3ItYzNlQkg3RG16TXlFWVVsVTgwbFY?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 05:24:18 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "트럼프, 이란戰 철군 민주당 요구 거부…\"이기는 중인데 나오라니\"",
+    "whatHappened": "트럼프, 이란戰 철군 민주당 요구 거부…\"이기는 중인데 나오라니\"",
+    "confirmedFacts": [
+     "트럼프, 이란戰 철군 민주당 요구 거부…\"이기는 중인데 나오라니\" (뉴스1)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-world-1ue8fvx",
+   "category": "world",
+   "headline": "[영상] \"작년과는 완전히 달랐다\" 김정은 방중 그날…베이징에선",
+   "status": "new",
+   "articles": [
+    {
+     "title": "[영상] \"작년과는 완전히 달랐다\" 김정은 방중 그날…베이징에선",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209152151009",
-     "publishedAt": "Thu, 10 Dec 2026 01:15:33 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261210174500797",
+     "publishedAt": "Thu, 10 Dec 2026 17:21:45 +0900"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "[영상] \"작년과는 완전히 달랐다\" 김정은 방중 그날…베이징에선",
+    "whatHappened": "[영상] \"작년과는 완전히 달랐다\" 김정은 방중 그날…베이징에선",
+    "confirmedFacts": [
+     "[영상] \"작년과는 완전히 달랐다\" 김정은 방중 그날…베이징에선 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-world-bha250",
+   "category": "world",
+   "headline": "채찍·죽도에 맞은 20대 장교...일본 자위대 '사적 훈련' 중 사망 [자막뉴스]",
+   "status": "new",
+   "articles": [
+    {
+     "title": "채찍·죽도에 맞은 20대 장교...일본 자위대 '사적 훈련' 중 사망 [자막뉴스]",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DZ3JLbDVuRFZhc1V0OGlySGY3SE92djdzVjFRTFpuRWxIREozdDktOF92dDhIQ0RPQWpkbWFaeUs0Rmd2bHhINnhuaEs5cW9FV0t1djJ2aEM5Vld5ZHc?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 02:01:00 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "채찍·죽도에 맞은 20대 장교...일본 자위대 '사적 훈련' 중 사망 [자막뉴스]",
+    "whatHappened": "채찍·죽도에 맞은 20대 장교...일본 자위대 '사적 훈련' 중 사망 [자막뉴스]",
+    "confirmedFacts": [
+     "채찍·죽도에 맞은 20대 장교...일본 자위대 '사적 훈련' 중 사망 [자막뉴스] (YTN)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-world-r9211l",
+   "category": "world",
+   "headline": "中음악플랫폼, 뉴욕 피살 中이민자 비하한 美래퍼 음원 삭제",
+   "status": "new",
+   "articles": [
+    {
+     "title": "中음악플랫폼, 뉴욕 피살 中이민자 비하한 美래퍼 음원 삭제",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261210172700083",
+     "publishedAt": "Thu, 10 Dec 2026 17:18:46 +0900"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "中음악플랫폼, 뉴욕 피살 中이민자 비하한 美래퍼 음원 삭제",
+    "whatHappened": "中음악플랫폼, 뉴욕 피살 中이민자 비하한 美래퍼 음원 삭제",
+    "confirmedFacts": [
+     "中음악플랫폼, 뉴욕 피살 中이민자 비하한 美래퍼 음원 삭제 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-tech-1hhmtkv",
+   "category": "tech",
+   "headline": "“AI ‘신경어’로 대화…인간 못 알아들어” MS 백서 발표 [지금뉴스]",
+   "status": "new",
+   "articles": [
+    {
+     "title": "“AI ‘신경어’로 대화…인간 못 알아들어” MS 백서 발표 [지금뉴스]",
+     "source": "KBS 뉴스",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03ZTR6bmt0ZE5IeTZTcE9oSVJHYlktemtkSW5kZlZsZllWVXhGRGNNT1NKS1R0MU1jQUNoWG1nc0k0WF9FbnBBZnlUV0sxUmh4MFU5NG5vNk95ZUE?oc=5",
+     "publishedAt": "Wed, 09 Dec 2026 03:43:00 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "기술 파급력"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "“AI ‘신경어’로 대화…인간 못 알아들어” MS 백서 발표 [지금뉴스]",
+    "whatHappened": "“AI ‘신경어’로 대화…인간 못 알아들어” MS 백서 발표 [지금뉴스]",
+    "confirmedFacts": [
+     "“AI ‘신경어’로 대화…인간 못 알아들어” MS 백서 발표 [지금뉴스] (KBS 뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-tech-1hu0om1",
+   "category": "tech",
+   "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "status": "developing",
+   "articles": [
+    {
+     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+     "source": "MIT Tech Review",
+     "sourceType": "specialist",
+     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+     "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000"
     },
     {
-     "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209152151009",
-     "publishedAt": "Thu, 10 Dec 2026 01:15:33 +0900"
+     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+     "source": "MIT Tech Review",
+     "sourceType": "specialist",
+     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+     "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "기술 파급력"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "whatHappened": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "confirmedFacts": [
+     "A landmark report forecast AI doom by 2030. We checked if it’s on track (MIT Tech Review)",
+     "A landmark report forecast AI doom by 2030. We checked if it’s on track (MIT Tech Review)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-tech-u44kf4",
+   "category": "tech",
+   "headline": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "status": "new",
+   "articles": [
+    {
+     "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+     "source": "BBC",
+     "sourceType": "public",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "Thu, 10 Dec 2026 08:18:07 GMT"
     }
    ],
    "importanceScore": 18,
@@ -1985,11 +2087,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
-    "whatHappened": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
+    "headline": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+    "whatHappened": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
     "confirmedFacts": [
-     "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합) (연합뉴스)",
-     "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합) (연합뉴스)"
+     "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban (BBC)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1998,65 +2099,106 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-world-mv1074",
-   "category": "world",
-   "headline": "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\"",
+   "id": "evt-tech-10fbwy5",
+   "category": "tech",
+   "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
    "status": "new",
    "articles": [
     {
-     "title": "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\"",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209119400009",
-     "publishedAt": "Thu, 10 Dec 2026 01:00:02 +0900"
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "source": "BBC",
+     "sourceType": "public",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "Thu, 10 Dec 2026 03:59:52 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "whatHappened": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "confirmedFacts": [
+     "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal (BBC)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-tech-1rau3ys",
+   "category": "tech",
+   "headline": "The Download: AI maps the world, and reverse game theory",
+   "status": "developing",
+   "articles": [
+    {
+     "title": "The Download: AI maps the world, and reverse game theory",
+     "source": "MIT Tech Review",
+     "sourceType": "specialist",
+     "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+     "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000"
     },
     {
-     "title": "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\"",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261209119400009",
-     "publishedAt": "Thu, 10 Dec 2026 01:00:02 +0900"
+     "title": "The Download: AI maps the world, and reverse game theory",
+     "source": "MIT Tech Review",
+     "sourceType": "specialist",
+     "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+     "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000"
     }
    ],
    "importanceScore": 18,
    "importanceReasons": [
-    "최신 보도"
+    "기술 파급력"
    ],
    "confidence": "low",
    "confidenceReasons": [
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\"",
-    "whatHappened": "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\"",
+    "headline": "The Download: AI maps the world, and reverse game theory",
+    "whatHappened": "The Download: AI maps the world, and reverse game theory",
     "confirmedFacts": [
-     "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\" (연합뉴스)",
-     "[사이테크+] \"260만년 전 초기 인류, 현장서 석기 만들어 코끼리 해체\" (연합뉴스)"
+     "The Download: AI maps the world, and reverse game theory (MIT Tech Review)",
+     "The Download: AI maps the world, and reverse game theory (MIT Tech Review)"
     ],
-    "whyItMatters": [],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
     "koreaImpact": [],
     "uncertainty": [
      "단일 출처 보도 단계 — 교차 확인 필요."
     ],
-    "whatToWatch": []
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
-   "id": "evt-world-1nkb36n",
-   "category": "world",
-   "headline": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\"",
+   "id": "evt-tech-158twq7",
+   "category": "tech",
+   "headline": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
    "status": "new",
    "articles": [
     {
-     "title": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\"",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261210000900071",
-     "publishedAt": "Thu, 10 Dec 2026 00:42:05 +0900"
+     "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+     "source": "BBC",
+     "sourceType": "public",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "Thu, 10 Dec 2026 03:04:24 GMT"
     }
    ],
    "importanceScore": 18,
@@ -2068,10 +2210,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\"",
-    "whatHappened": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\"",
+    "headline": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+    "whatHappened": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
     "confirmedFacts": [
-     "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\" (연합뉴스)"
+     "More kids on Instagram and TikTok than before Australia's social media ban, survey shows (BBC)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -2080,13 +2222,309 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-crypto-vmj98r",
+   "category": "crypto",
+   "headline": "피델리티 \"양자컴퓨터 위협 대비해 비트코인 새 주소로 옮겨야\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "피델리티 \"양자컴퓨터 위협 대비해 비트코인 새 주소로 옮겨야\"",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LUGdMNFVFRm5Kdm4tMTh2ajhzYVBPQm13VjFmQllzVVFkT2FRMno1MEdRcEFMQUFEZEFHN29WN196MWU0UHR0d2dkWG42MTRHcWh1RmdGd2pUSFXSAWBBVV95cUxQMUVEWnBpajBVcDZmMEZubU82d0gwMXRyRURfRXNEMmNvc1JnM2pYbTROVlh3cHYyWmstNnF1bGlpNFIxSUtyb3Z0Z2pUd0lBSVJ6N2hFMHAxTUlUbTZTU2Y?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 02:36:12 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "피델리티 \"양자컴퓨터 위협 대비해 비트코인 새 주소로 옮겨야\"",
+    "whatHappened": "피델리티 \"양자컴퓨터 위협 대비해 비트코인 새 주소로 옮겨야\"",
+    "confirmedFacts": [
+     "피델리티 \"양자컴퓨터 위협 대비해 비트코인 새 주소로 옮겨야\" (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-crypto-dcpxg5",
+   "category": "crypto",
+   "headline": "[월가 톡톡] 비트코인 고점서 5억달러 베팅한 게임스톱, 결국 손절",
+   "status": "new",
+   "articles": [
+    {
+     "title": "[월가 톡톡] 비트코인 고점서 5억달러 베팅한 게임스톱, 결국 손절",
+     "source": "연합인포맥스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10TERwOFVMdE5LalVmeDNMalNpMVdwdkRlQjRmLUdkakt2OU9MdGg1UE9fVDNQN2MtdVIwYXZYejI2bmk2Sk5ucmZFaUFJd2FTVlA3c0dPWm0yeGNkLXJfRVdqYjVZcHRPTVplRzBfNHM?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:33:14 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "[월가 톡톡] 비트코인 고점서 5억달러 베팅한 게임스톱, 결국 손절",
+    "whatHappened": "[월가 톡톡] 비트코인 고점서 5억달러 베팅한 게임스톱, 결국 손절",
+    "confirmedFacts": [
+     "[월가 톡톡] 비트코인 고점서 5억달러 베팅한 게임스톱, 결국 손절 (연합인포맥스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-crypto-i2yd05",
+   "category": "crypto",
+   "headline": "루미스 새 법안…비트코인 ETF, 양자 포크 후 코인 처분 금지",
+   "status": "new",
+   "articles": [
+    {
+     "title": "루미스 새 법안…비트코인 ETF, 양자 포크 후 코인 처분 금지",
+     "source": "CoinDesk",
+     "sourceType": "specialist",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQmtFX1JTc2NGOHpxVDlzNmtoeV8ySTV6WXhGRV84Zlc0Z0JMTkRSaV9aX1VDWmtCcnJYVzBZN2h0dnIwT1FucTY2eW5YYWZXdnJxWGpiQ2Q4ay1xTDJ2Tmd1cEc4a2hIS1gyT1hDeEtmWWRRQjNtckZFVDNZRzlZakdoNm8yVUhhV3F4a1E0UFNrdkgxeEF4X3p1Ym1tSXJJWUdKcW9sazVFSmhHUE9OalZ1VVAySUxZcndnNWx6VktQSEhH?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 05:55:04 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "루미스 새 법안…비트코인 ETF, 양자 포크 후 코인 처분 금지",
+    "whatHappened": "루미스 새 법안…비트코인 ETF, 양자 포크 후 코인 처분 금지",
+    "confirmedFacts": [
+     "루미스 새 법안…비트코인 ETF, 양자 포크 후 코인 처분 금지 (CoinDesk)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-crypto-x569ic",
+   "category": "crypto",
+   "headline": "비트코인 붕괴 대안 양자내성암호 지원 세계 최하위",
+   "status": "new",
+   "articles": [
+    {
+     "title": "비트코인 붕괴 대안 양자내성암호 지원 세계 최하위",
+     "source": "YTN 사이언스",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMmxCcHhwcWZaMjlhaVJ2NnhpUkZyYzBYXzNEZkRPdzBvcE56bWxST090SFF0SXJhZUM3TnZiallzd1NyNVlCUDZBWXFVOUZuWFVYYkFxSXJrTUJmektFMk44dnE2a3lXYzRTQWcyVGZSVlVOUjlJOEhlaFRselE?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 07:00:42 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "비트코인 붕괴 대안 양자내성암호 지원 세계 최하위",
+    "whatHappened": "비트코인 붕괴 대안 양자내성암호 지원 세계 최하위",
+    "confirmedFacts": [
+     "비트코인 붕괴 대안 양자내성암호 지원 세계 최하위 (YTN 사이언스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-crypto-16ycz8t",
+   "category": "crypto",
+   "headline": "비트코인 ETF, 41일 만에 사흘 연속 순유입…코인 투심 살아나나",
+   "status": "new",
+   "articles": [
+    {
+     "title": "비트코인 ETF, 41일 만에 사흘 연속 순유입…코인 투심 살아나나",
+     "source": "뉴스1",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HZ3ExSnRGTkV1eS10Tklsc3ZmellXTnZ4NmRQVlFZaEc5emZTc3FyUW9NSlJmeGJIZTJLblBLM2hHQmZ3Sm1qR1lqRVZNOGY0Y3QzWmFTbGJzX2k1VTBYOWZXSlhSdw?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 06:51:32 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "비트코인 ETF, 41일 만에 사흘 연속 순유입…코인 투심 살아나나",
+    "whatHappened": "비트코인 ETF, 41일 만에 사흘 연속 순유입…코인 투심 살아나나",
+    "confirmedFacts": [
+     "비트코인 ETF, 41일 만에 사흘 연속 순유입…코인 투심 살아나나 (뉴스1)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-crypto-10n5q2l",
+   "category": "crypto",
+   "headline": "양자암호 공포 완화에 비트코인 5만달러 복귀…\"당장 위협 아냐\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "양자암호 공포 완화에 비트코인 5만달러 복귀…\"당장 위협 아냐\"",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBldGxTZ0xKQ1c3M0NaWE9RTHV1NnNOQ2hNejRta1V1ODV4Yi1hblVnY2xRWVk0d05ROEg4TnRuZ1Z3bUt0dElYSGNvSHEyWlhpV2pSY1NmY2tkSE3SAWBBVV95cUxQZmtQMWR5dnd3ZHFTSGNaMlRtMm5Sb1ZUcmZ4NFJ0Z05FSDVTZ3o4RTZGZV9xSHRPSkFBdms2TlR3RU55N2FGb21qOUk4d3pENTBuRXEtUS1XbGVOSUtjb1c?oc=5",
+     "publishedAt": "Wed, 09 Dec 2026 22:30:24 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "양자암호 공포 완화에 비트코인 5만달러 복귀…\"당장 위협 아냐\"",
+    "whatHappened": "양자암호 공포 완화에 비트코인 5만달러 복귀…\"당장 위협 아냐\"",
+    "confirmedFacts": [
+     "양자암호 공포 완화에 비트코인 5만달러 복귀…\"당장 위협 아냐\" (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-crypto-m1pqsp",
+   "category": "crypto",
+   "headline": "코인베이스·페이팔 등 암호화폐업계, 양자컴퓨터 위협 공동 대응",
+   "status": "new",
+   "articles": [
+    {
+     "title": "코인베이스·페이팔 등 암호화폐업계, 양자컴퓨터 위협 공동 대응",
+     "source": "뉴스1",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VRk1xUjlIRlhweVAtYUt5U0tDOVRCYlVqME9pQV9ocmpuLUd3RXpHNEc3d0lSMGE1bmdEV1ZLNFphYzFyZWpXR2R5N1hOTUJBa0NTOUZ0TmM5RE8tMDROckJuWklmc1U?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 01:45:33 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "코인베이스·페이팔 등 암호화폐업계, 양자컴퓨터 위협 공동 대응",
+    "whatHappened": "코인베이스·페이팔 등 암호화폐업계, 양자컴퓨터 위협 공동 대응",
+    "confirmedFacts": [
+     "코인베이스·페이팔 등 암호화폐업계, 양자컴퓨터 위협 공동 대응 (뉴스1)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
+  },
+  {
+   "id": "evt-wealth-1cu1vw4",
+   "category": "wealth",
+   "headline": "60만원 알바비에 국민연금 9만원?…복지부·국민연금 \"허위정보\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "60만원 알바비에 국민연금 9만원?…복지부·국민연금 \"허위정보\"",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nQlN2ajNFNGtOYWdGdXJPX3hOR2ZCakFVdjdzTndndEEtalFzcElLbVVCM1d4S25vMDI0M0MydGZwejkzazdhaTNVTDhQX21VOUtheWpQRnNDVzjSAWBBVV95cUxPTzhhZFNNTkdjZ2JZVTBnMXpYOGl5RW1zS0xDaHlPek5MajdLSDdrU1F0enBEclRydjIwR0I0LWtnZHRpa09zZVBGSDZPS2hBVGFZNDVtYUFqem9GODhvMVI?oc=5",
+     "publishedAt": "Thu, 10 Dec 2026 08:59:25 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "60만원 알바비에 국민연금 9만원?…복지부·국민연금 \"허위정보\"",
+    "whatHappened": "60만원 알바비에 국민연금 9만원?…복지부·국민연금 \"허위정보\"",
+    "confirmedFacts": [
+     "60만원 알바비에 국민연금 9만원?…복지부·국민연금 \"허위정보\" (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
    "id": "evt-tech-yqbslz",
    "category": "tech",
    "headline": "Fraud prevention as a catalyst for growth",
-   "status": "new",
+   "status": "developing",
    "articles": [
     {
      "title": "Fraud prevention as a catalyst for growth",
@@ -2096,10 +2534,8 @@
      "publishedAt": "Wed, 09 Dec 2026 14:22:13 +0000"
     }
    ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
+   "importanceScore": 12,
+   "importanceReasons": [],
    "confidence": "low",
    "confidenceReasons": [
     "단일 출처 보도 — 교차 확인 필요"
@@ -2117,505 +2553,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-tech-1grl3wo",
-   "category": "tech",
-   "headline": "TikTok first company to be fined under Australia's social media ban",
-   "status": "new",
-   "articles": [
-    {
-     "title": "TikTok first company to be fined under Australia's social media ban",
-     "source": "BBC",
-     "sourceType": "public",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "Wed, 09 Dec 2026 11:01:36 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "TikTok first company to be fined under Australia's social media ban",
-    "whatHappened": "TikTok first company to be fined under Australia's social media ban",
-    "confirmedFacts": [
-     "TikTok first company to be fined under Australia's social media ban (BBC)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-science-16erqmn",
-   "category": "science",
-   "headline": "[인터뷰] ITER 사무총장 \"AI 도입해 핵융합 구현 앞당길 것\"",
-   "status": "new",
-   "articles": [
-    {
-     "title": "[인터뷰] ITER 사무총장 \"AI 도입해 핵융합 구현 앞당길 것\"",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QUtmNkZ1QTYweVBPaTBGc2p2QlQtTnlDNzU4RlpuNERabVhJSEZWaE5DQXFUREVVNTcwdHVjOFFVbmlIcmU2SS1ablVOSmREUkJSREk4dDZ2eXPSAWBBVV95cUxPdl9OaHpJTnBqMlk5NXpXLVFTb3drN21KTE5YclhiMndacTlWaVdJQVJIbVNONF9rOFRVVks0N004T21OYzNIVTAzVjg3R2lpMFd3Q280OGtIaE5YejV3NmY?oc=5",
-     "publishedAt": "Tue, 08 Dec 2026 22:00:04 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "기술 파급력"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "[인터뷰] ITER 사무총장 \"AI 도입해 핵융합 구현 앞당길 것\"",
-    "whatHappened": "[인터뷰] ITER 사무총장 \"AI 도입해 핵융합 구현 앞당길 것\"",
-    "confirmedFacts": [
-     "[인터뷰] ITER 사무총장 \"AI 도입해 핵융합 구현 앞당길 것\" (연합뉴스)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-ai-1rn8eem",
-   "category": "ai",
-   "headline": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
-   "status": "new",
-   "articles": [
-    {
-     "title": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
-     "source": "Reuters",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVVSakFGdHc5S2tFZEhnY3NyTXhGTi1nbExRSzcwZ2VDSXE4R3lJeUo4ZnVtWFpfblhZT2tkOGg3OVp6Y1NTcGVWcnoxSTVLRmRvbWE2WGF4UFVJdTQtMmpxc042VEZjWHJBRVR4cGtacC1fNVBLWU9yTTVLaXNHcWVJN3VCMDVwUHI5Z2I4QmRPWl9VRjdWRy1BUVpNTl96ZEtsM25icWlEeWFPaUNZdkpjV1JPUjdYRmJnX21RWDBUSDhLMzV2bQ?oc=5",
-     "publishedAt": "Tue, 08 Dec 2026 21:13:43 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "기술 파급력"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
-    "whatHappened": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
-    "confirmedFacts": [
-     "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet (Reuters)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-crypto-7axzsh",
-   "category": "crypto",
-   "headline": "비트코인 잠잠해지자 거래대금 '뚝'…업비트 20% 급감",
-   "status": "new",
-   "articles": [
-    {
-     "title": "비트코인 잠잠해지자 거래대금 '뚝'…업비트 20% 급감",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acGk0UmE1MXlkSG1lMUU0OU9wZ290VUhqZGVfdVFjaWtPZkwxUUhwTlVkUEFNaHJ2LUV4YzEwSFc1a1RyNHppNTZScTI5VzduMzhXc3JGRXF0bWvSAWBBVV95cUxOdldDZ044MGVGQlJBQ1g2SzdsanlHREJHaXExZnZCUWphR0c5S1d6Yi1WTUxuRklEc3pXeEZCdWdXTjJEUW1ieUYzcVZGQk0tSEZfNUdseF9vVHN3Sldhd28?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:55:44 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "비트코인 잠잠해지자 거래대금 '뚝'…업비트 20% 급감",
-    "whatHappened": "비트코인 잠잠해지자 거래대금 '뚝'…업비트 20% 급감",
-    "confirmedFacts": [
-     "비트코인 잠잠해지자 거래대금 '뚝'…업비트 20% 급감 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-crypto-10s0mel",
-   "category": "crypto",
-   "headline": "양자컴퓨터 위협에…취약 비트코인 동결 논쟁 재점화",
-   "status": "new",
-   "articles": [
-    {
-     "title": "양자컴퓨터 위협에…취약 비트코인 동결 논쟁 재점화",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUZQRmI4dmk5VnlQZ3pLQTZhV000R3NkcXQxU0RySnhTZXdVcU1HallQVm1GS25GTW1GRG1YVUY1NzFrSmFnVDc5T0hTV3V3WDk2aktpbTViblpUWFBUQnpXTVVZLTRVQVFSZC1pOVV2V3FnUHFTd2FpQ1JhdFpFb00xdjhTajIxRV83bTE5OUJyMjNVdXFFTElVMnV0bzhpNlYxX0NDZWpPSENWdkF1OXpIYTg0bUppclQ5TkRsNWNDRXZydmV1SnR2LWY?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 11:09:22 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "양자컴퓨터 위협에…취약 비트코인 동결 논쟁 재점화",
-    "whatHappened": "양자컴퓨터 위협에…취약 비트코인 동결 논쟁 재점화",
-    "confirmedFacts": [
-     "양자컴퓨터 위협에…취약 비트코인 동결 논쟁 재점화 (CoinDesk)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-crypto-1xbrfos",
-   "category": "crypto",
-   "headline": "구글 연구진, 아직 개발되지 않은 양자컴퓨터 가정…BTC 키 21초 만에 뚫는 공격 모델 제시",
-   "status": "new",
-   "articles": [
-    {
-     "title": "구글 연구진, 아직 개발되지 않은 양자컴퓨터 가정…BTC 키 21초 만에 뚫는 공격 모델 제시",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTGFzVkl3YjI3Zk91VFkxTUlWN0g3TFBKbGt1WXVXSnUxUlZRRFNabW1QQ2R1U1huektsTUlnMERKeUt3MmZFMDdEWVY3QWlpVXhLb1BZN0dlSUlLemVHa1ZYdUZwa2UwUVpjN1ZJNWR3UlIyeWRRc3gtRjYwU2pQQjJBX3A3QXVhRXY5RE9hdEluYUxZTWhOOGRUMUhxU3RCcGxpcTlsWWw2LUtudWtGSTFHNUJ3TERvNDNBRk1RQ2ZUdGhUaDF3LWdlLW9PeUFjVEkwb1M4MjM3T1NXenRjSQ?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 13:13:39 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "구글 연구진, 아직 개발되지 않은 양자컴퓨터 가정…BTC 키 21초 만에 뚫는 공격 모델 제시",
-    "whatHappened": "구글 연구진, 아직 개발되지 않은 양자컴퓨터 가정…BTC 키 21초 만에 뚫는 공격 모델 제시",
-    "confirmedFacts": [
-     "구글 연구진, 아직 개발되지 않은 양자컴퓨터 가정…BTC 키 21초 만에 뚫는 공격 모델 제시 (CoinDesk)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-crypto-134s4vc",
-   "category": "crypto",
-   "headline": "크립토 데일리",
-   "status": "developing",
-   "articles": [
-    {
-     "title": "크립토 데일리",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeU9iVDdDMUNHZzNFc05OeDlFQkROQVJXaVlkaG9ISjZzbXFOTDdLMlhkdGNMYlVTM3pQMUN4SEFzSGZkWHc1ckdLS2tQRDhveTVycnpfNkFPSWZWcU5pdWttc0ZYOUxQVnVQVEpGdk9mMjVrN0xLOEl4VmdiWnhOX2FXYWNvTjhGOWtiV3NQUHM2NnZaeGc0YkN1YV8zTmVPYkkwSTdvREV2V0xGODN6UG8wYw?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 12:28:16 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "크립토 데일리",
-    "whatHappened": "크립토 데일리",
-    "confirmedFacts": [
-     "크립토 데일리 (CoinDesk)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-crypto-1xlzji4",
-   "category": "crypto",
-   "headline": "비트코인 옵션시장…하락 우려 완화 조짐",
-   "status": "new",
-   "articles": [
-    {
-     "title": "비트코인 옵션시장…하락 우려 완화 조짐",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNnVGNm9tRUpmejRtSUlzZHFyS0VFaUUtTk9PdHpKc3VjTHRLaEhlYWJab1hvQWJjNWdxRHJuZlRvclRxWnd0OWU3SFFyWmp3NjBTeWtScmFOWnh5UGZZVjFvRTRUWC1HOVhvVXdDWmtSX3JnVmtMNzZwOWpRZW5nWmhCZDNmQWxRQUFFUGlOY0l5OGxEbGJJaW51VnA5ZGJpYzR0RHVrUmNmSDU5?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 10:21:15 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "비트코인 옵션시장…하락 우려 완화 조짐",
-    "whatHappened": "비트코인 옵션시장…하락 우려 완화 조짐",
-    "confirmedFacts": [
-     "비트코인 옵션시장…하락 우려 완화 조짐 (CoinDesk)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-crypto-11nmslc",
-   "category": "crypto",
-   "headline": "2009년 활동한 채굴자, 비트코인 1만9300개 이체…거래소 유입은 0개",
-   "status": "new",
-   "articles": [
-    {
-     "title": "2009년 활동한 채굴자, 비트코인 1만9300개 이체…거래소 유입은 0개",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeTMyRnUwb0p3T21hTjIxT204c0YwN014U3piZWF6SWtKOENwZFg2SHRUS0t3YlMwY0tidkFGNllOUy01akQ0TGNzdVpKRk8xV2hRRlkyS2tkSjBJcGhRM0VhcWZPX2VXclF3anhhbFJsRzlvQldnSnZ0cU9FdWltMUF3LXhaeW4teThNVkxUUnFvb01QcGl1WkRzdUxYN2lubWtOb1cxd1diRDJXU2ZvZF9XVXFzbmNiUnRUQUhMbw?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:09:51 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "2009년 활동한 채굴자, 비트코인 1만9300개 이체…거래소 유입은 0개",
-    "whatHappened": "2009년 활동한 채굴자, 비트코인 1만9300개 이체…거래소 유입은 0개",
-    "confirmedFacts": [
-     "2009년 활동한 채굴자, 비트코인 1만9300개 이체…거래소 유입은 0개 (CoinDesk)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-wealth-15pkw4t",
-   "category": "wealth",
-   "headline": "산업은행, KDB생명·IBK연금보험 합병 검토",
-   "status": "new",
-   "articles": [
-    {
-     "title": "산업은행, KDB생명·IBK연금보험 합병 검토",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsejZUbnJWZXU1WWplb0xlN2E2cVp0MTVpUkNtaWczdVhfN2QtbnRxVzhXTGhkZGdXLXU3MEtaUC1aTFZ0UHEtOXp3OEduV0U1R0xSb09wazJsU3PSAWBBVV95cUxQUXc1ckV2dFUyQjByRXNvUWx5ODNjX241RW96cTRrdXFwS0QzV3JmZ3Fnal9jdERzY0J3SEdMSDM3cTY3a2RDc2FST0tUWHAzMG81eFRncWEzNm1kNEdfUEw?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 10:53:16 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "산업은행, KDB생명·IBK연금보험 합병 검토",
-    "whatHappened": "산업은행, KDB생명·IBK연금보험 합병 검토",
-    "confirmedFacts": [
-     "산업은행, KDB생명·IBK연금보험 합병 검토 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-wealth-196soih",
-   "category": "wealth",
-   "headline": "美 퇴직연금에 사모시장 투자 대문이 열렸다",
-   "status": "new",
-   "articles": [
-    {
-     "title": "美 퇴직연금에 사모시장 투자 대문이 열렸다",
-     "source": "연합인포맥스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5saHhfeE1nMDNoZG8yTEhvdzdxZEh0d01XZjZPZEx1N3NrVmRLUDNSU2t5WlRWalhucHBkZm8xU0hrUEo5SGJwT1NQdm5XbXhHZzlwUnNldk1KaXlmVnVvR05nRDdQSVNjRkRLYTJzblo?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 07:24:15 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "美 퇴직연금에 사모시장 투자 대문이 열렸다",
-    "whatHappened": "美 퇴직연금에 사모시장 투자 대문이 열렸다",
-    "confirmedFacts": [
-     "美 퇴직연금에 사모시장 투자 대문이 열렸다 (연합인포맥스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-world-11jmm12",
-   "category": "world",
-   "headline": "챗GPT, 총기난사범에 시뮬레이션 제공…시나리오 그대로 범행",
-   "status": "new",
-   "articles": [
-    {
-     "title": "챗GPT, 총기난사범에 시뮬레이션 제공…시나리오 그대로 범행",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92RW1QTGhhMlZGU3Z6REdoYTlwM3BUa19TX0tRSXQ0alFaTlYtVkZqbzBReUFvVEk1SVJlbFRCdDZ1ME82Zmd6QVpZeU1LRjR5ZEpEeVZmbUtqWlHSAWBBVV95cUxPYV9SSUFXZVlZdHV0TFhURFRwVU9hSXR5Q2dPbjhZZlZuMzc0cXdZZnJZeTFHd0ZxNG1mT0tzeFZnVTZwQV9YanE2U2JzN1lWSTNfVzZNaGJOTk9BOFJ2WmQ?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 03:29:07 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "챗GPT, 총기난사범에 시뮬레이션 제공…시나리오 그대로 범행",
-    "whatHappened": "챗GPT, 총기난사범에 시뮬레이션 제공…시나리오 그대로 범행",
-    "confirmedFacts": [
-     "챗GPT, 총기난사범에 시뮬레이션 제공…시나리오 그대로 범행 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-science-1nhubk4",
-   "category": "science",
-   "headline": "껍데기 장식품 골라붙이는 '패셔니스타' 심해 달팽이",
-   "status": "new",
-   "articles": [
-    {
-     "title": "껍데기 장식품 골라붙이는 '패셔니스타' 심해 달팽이",
-     "source": "DongA Science",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GQWlGeFJmTVBpa3JBYVEtbXg2djZxVnUyMXRLTnFfZ01OTjVuS0gydFNEUkVmMHlxWFY5Z1kxdHdodC1JQmdXSGZKTEw2VGVnTHQzTw?oc=5",
-     "publishedAt": "Wed, 09 Dec 2026 00:05:00 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "껍데기 장식품 골라붙이는 '패셔니스타' 심해 달팽이",
-    "whatHappened": "껍데기 장식품 골라붙이는 '패셔니스타' 심해 달팽이",
-    "confirmedFacts": [
-     "껍데기 장식품 골라붙이는 '패셔니스타' 심해 달팽이 (DongA Science)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
    "id": "evt-science-1ssjabv",
    "category": "science",
    "headline": "'허블보다 100배 넓게'…NASA 차세대 우주망원경 첫 사진 공개",
-   "status": "new",
+   "status": "developing",
    "articles": [
     {
      "title": "'허블보다 100배 넓게'…NASA 차세대 우주망원경 첫 사진 공개",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsVmU1cDNGZDVwdFZ2X0Z0dWhjQ0FadlBZN0dMSXoxZGxHMlE0Q0ZyRFprcnc3UTBXUmpLdWVVTDF6MExvOWtCMHBkMk02cjBfdzBsY0dKVFN4RUk?oc=5",
-     "publishedAt": "Tue, 08 Dec 2026 22:23:01 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdmZmLWw3TEFiVjFnTTU4WjNUT2FzclgxSXRpbWE0Z0FzdTNNRWJMUERrSEhjcWZGYXN1Y0FFUGNaMk10QUs2Q0szZW5pcllCTE9aM3BfdVlBZWPSAWBBVV95cUxNNlFidmlVeG5ReUxqTDZpaDZ5MmJxX1VGWlNpdGpZdnI0cDJ4eGRoT1AySHluR3JzZm1xc0E1UWhGbkRacFVoM2gtck5XLUNnWnNDZERmWFdnUXhldWotVFQ?oc=5",
+     "publishedAt": "Tue, 08 Dec 2026 01:21:32 GMT"
     }
    ],
    "importanceScore": 12,
@@ -2637,42 +2588,7 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-science-14tub50",
-   "category": "science",
-   "headline": "美 NIH, 논문 '투고' 시 논문 사전공개 의무화 추진",
-   "status": "developing",
-   "articles": [
-    {
-     "title": "美 NIH, 논문 '투고' 시 논문 사전공개 의무화 추진",
-     "source": "DongA Science",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53czhHN3EySTZxTURKdHNDWE5EUWVMenNoS3pFRDJFR0JOcmgwSnFlNVZwRU05Y0p3WDJZSTZ1LU1nZ2dkRWo2WENRcXBzdU9fQW11UA?oc=5",
-     "publishedAt": "Fri, 04 Dec 2026 06:49:00 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "美 NIH, 논문 '투고' 시 논문 사전공개 의무화 추진",
-    "whatHappened": "美 NIH, 논문 '투고' 시 논문 사전공개 의무화 추진",
-    "confirmedFacts": [
-     "美 NIH, 논문 '투고' 시 논문 사전공개 의무화 추진 (DongA Science)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   },
   {
    "id": "evt-science-s85vtt",
@@ -2707,312 +2623,277 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
-  },
-  {
-   "id": "evt-wealth-jvppvp",
-   "category": "wealth",
-   "headline": "“내년에 국민연금 또 오른다”…보험료 폭탄 피하려면? [잇슈 머니]",
-   "status": "new",
-   "articles": [
-    {
-     "title": "“내년에 국민연금 또 오른다”…보험료 폭탄 피하려면? [잇슈 머니]",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zOXpwdTFpcUwxZFhTMkV3cXlhLW9iNjZQSVV1RURpVi1Ydmt1WHlwcnZFdEQ3aGNhWWdYQzFnZ21DTjRfb09rbDRhQnRmV1JKSV91V1NiU194eUJPUFF1S1FiSlJyUQ?oc=5",
-     "publishedAt": "Tue, 08 Dec 2026 21:58:00 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "“내년에 국민연금 또 오른다”…보험료 폭탄 피하려면? [잇슈 머니]",
-    "whatHappened": "“내년에 국민연금 또 오른다”…보험료 폭탄 피하려면? [잇슈 머니]",
-    "confirmedFacts": [
-     "“내년에 국민연금 또 오른다”…보험료 폭탄 피하려면? [잇슈 머니] (KBS 뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-09T16:29:16.705Z"
+   "updatedAt": "2026-12-10T09:30:23.516Z"
   }
  ],
  "top5": [
-  "evt-business-8wxlt",
-  "evt-business-1eqo527",
-  "evt-business-6muuiw",
-  "evt-business-f6u6ny",
-  "evt-korea-16rftu5"
+  "evt-korea-c3p1kr",
+  "evt-korea-4l1atz",
+  "evt-business-13x8om8",
+  "evt-ai-5oysr9",
+  "evt-korea-1tmyyln"
  ],
  "changedSinceYesterday": [
-  "evt-business-8wxlt",
-  "evt-business-1eqo527",
-  "evt-business-6muuiw",
-  "evt-business-f6u6ny",
-  "evt-korea-16rftu5",
-  "evt-business-14d90po"
+  "evt-korea-c3p1kr",
+  "evt-korea-4l1atz",
+  "evt-business-13x8om8",
+  "evt-ai-5oysr9",
+  "evt-korea-1tmyyln",
+  "evt-world-1qdc5dp"
  ],
  "developerSignal": [
   {
-   "title": "Theta. The first foundation model of neural networks",
+   "title": "Run iOS 27 as an App on Android",
+   "link": "https://github.com/tiann/iDroid",
+   "points": 228,
+   "comments": 84,
+   "hnLink": "https://news.ycombinator.com/item?id=50833569"
+  },
+  {
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "points": 1065,
+   "comments": 418,
+   "hnLink": "https://news.ycombinator.com/item?id=50826306"
+  },
+  {
+   "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+   "link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+   "points": 61,
+   "comments": 33,
+   "hnLink": "https://news.ycombinator.com/item?id=50817238"
+  },
+  {
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "link": "https://github.com/facebookresearch/universal-brain",
+   "points": 214,
+   "comments": 122,
+   "hnLink": "https://news.ycombinator.com/item?id=50832741"
+  },
+  {
+   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+   "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+   "points": 151,
+   "comments": 38,
+   "hnLink": "https://news.ycombinator.com/item?id=50807851"
+  },
+  {
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "points": 165,
+   "comments": 36,
+   "hnLink": "https://news.ycombinator.com/item?id=50831882"
+  },
+  {
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "link": "https://olo-desktop.com/",
+   "points": 420,
+   "comments": 202,
+   "hnLink": "https://news.ycombinator.com/item?id=50829167"
+  },
+  {
+   "title": "Toaster – Turns whatever’s playing into live Strudel code",
+   "link": "https://toaster.locust.lol",
+   "points": 85,
+   "comments": 15,
+   "hnLink": "https://news.ycombinator.com/item?id=50804005"
+  },
+  {
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "points": 328,
+   "comments": 218,
+   "hnLink": "https://news.ycombinator.com/item?id=50833479"
+  },
+  {
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "points": 175,
+   "comments": 72,
+   "hnLink": "https://news.ycombinator.com/item?id=50831338"
+  },
+  {
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "points": 236,
+   "comments": 97,
+   "hnLink": "https://news.ycombinator.com/item?id=50828804"
+  },
+  {
+   "title": "Theta – A foundation model trained on neural network weights directly",
    "link": "https://weightspacelabs.ai/theta/",
-   "points": 117,
-   "comments": 50,
+   "points": 550,
+   "comments": 177,
    "hnLink": "https://news.ycombinator.com/item?id=50823377"
-  },
-  {
-   "title": "Why are we taking AI executives seriously?",
-   "link": "https://news.ycombinator.com/item?id=50822944",
-   "points": 293,
-   "comments": 200,
-   "hnLink": "https://news.ycombinator.com/item?id=50822944"
-  },
-  {
-   "title": "Anneal – Formal verification for Rust programs in Lean 4",
-   "link": "https://github.com/google/anneal",
-   "points": 608,
-   "comments": 182,
-   "hnLink": "https://news.ycombinator.com/item?id=50818064"
-  },
-  {
-   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-   "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-   "points": 353,
-   "comments": 154,
-   "hnLink": "https://news.ycombinator.com/item?id=50818663"
-  },
-  {
-   "title": "Understanding the VP ≠ VNP Proof",
-   "link": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-   "points": 18,
-   "comments": 2,
-   "hnLink": "https://news.ycombinator.com/item?id=50774622"
-  },
-  {
-   "title": "Nano Banana 3",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "points": 1218,
-   "comments": 560,
-   "hnLink": "https://news.ycombinator.com/item?id=50810966"
-  },
-  {
-   "title": "The 10 Levels of Shader Math",
-   "link": "https://fragcoord.xyz/t/tf1bv2g5",
-   "points": 240,
-   "comments": 55,
-   "hnLink": "https://news.ycombinator.com/item?id=50780575"
-  },
-  {
-   "title": "How the Telephone Changed the World",
-   "link": "https://newrepublic.com/article/218036/telephone-changed-world",
-   "points": 8,
-   "comments": 1,
-   "hnLink": "https://news.ycombinator.com/item?id=50814786"
-  },
-  {
-   "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-   "link": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-   "points": 55,
-   "comments": 11,
-   "hnLink": "https://news.ycombinator.com/item?id=50783705"
-  },
-  {
-   "title": "Hetzner threatened to lock out BetterStack",
-   "link": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-   "points": 39,
-   "comments": 18,
-   "hnLink": "https://news.ycombinator.com/item?id=50823972"
-  },
-  {
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "points": 1001,
-   "comments": 647,
-   "hnLink": "https://news.ycombinator.com/item?id=50809071"
-  },
-  {
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "points": 443,
-   "comments": 179,
-   "hnLink": "https://news.ycombinator.com/item?id=50813672"
   }
  ],
  "publicAttentionSignal": [
   {
-   "title": "강정안",
-   "traffic": "1000+"
-  },
-  {
-   "title": "김사경",
+   "title": "거제경찰서",
    "traffic": "100+"
   },
   {
-   "title": "한국어린이집총연합회",
-   "traffic": "100+"
-  },
-  {
-   "title": "보안",
-   "traffic": "1000+"
-  },
-  {
-   "title": "김승혜",
-   "traffic": "100+"
-  },
-  {
-   "title": "논문",
-   "traffic": "5000+"
-  },
-  {
-   "title": "암호학",
+   "title": "스타 벅스 노동조합",
    "traffic": "200+"
   },
   {
-   "title": "오윤아",
+   "title": "김민석",
    "traffic": "2000+"
   },
   {
-   "title": "조승우",
-   "traffic": "500+"
+   "title": "10억",
+   "traffic": "1000+"
   },
   {
-   "title": "기소",
+   "title": "잠수함",
+   "traffic": "1000+"
+  },
+  {
+   "title": "서울윈터페스티벌",
+   "traffic": "200+"
+  },
+  {
+   "title": "롯데온",
+   "traffic": "2000+"
+  },
+  {
+   "title": "용혜인",
+   "traffic": "100+"
+  },
+  {
+   "title": "방사선사",
+   "traffic": "2000+"
+  },
+  {
+   "title": "이경원",
    "traffic": "500+"
   }
  ],
  "hackernews": [
   {
-   "title": "Theta. The first foundation model of neural networks",
+   "title": "Run iOS 27 as an App on Android",
+   "link": "https://github.com/tiann/iDroid",
+   "points": 228,
+   "comments": 84,
+   "hnLink": "https://news.ycombinator.com/item?id=50833569"
+  },
+  {
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "points": 1065,
+   "comments": 418,
+   "hnLink": "https://news.ycombinator.com/item?id=50826306"
+  },
+  {
+   "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+   "link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+   "points": 61,
+   "comments": 33,
+   "hnLink": "https://news.ycombinator.com/item?id=50817238"
+  },
+  {
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "link": "https://github.com/facebookresearch/universal-brain",
+   "points": 214,
+   "comments": 122,
+   "hnLink": "https://news.ycombinator.com/item?id=50832741"
+  },
+  {
+   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+   "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+   "points": 151,
+   "comments": 38,
+   "hnLink": "https://news.ycombinator.com/item?id=50807851"
+  },
+  {
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "points": 165,
+   "comments": 36,
+   "hnLink": "https://news.ycombinator.com/item?id=50831882"
+  },
+  {
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "link": "https://olo-desktop.com/",
+   "points": 420,
+   "comments": 202,
+   "hnLink": "https://news.ycombinator.com/item?id=50829167"
+  },
+  {
+   "title": "Toaster – Turns whatever’s playing into live Strudel code",
+   "link": "https://toaster.locust.lol",
+   "points": 85,
+   "comments": 15,
+   "hnLink": "https://news.ycombinator.com/item?id=50804005"
+  },
+  {
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "points": 328,
+   "comments": 218,
+   "hnLink": "https://news.ycombinator.com/item?id=50833479"
+  },
+  {
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "points": 175,
+   "comments": 72,
+   "hnLink": "https://news.ycombinator.com/item?id=50831338"
+  },
+  {
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "points": 236,
+   "comments": 97,
+   "hnLink": "https://news.ycombinator.com/item?id=50828804"
+  },
+  {
+   "title": "Theta – A foundation model trained on neural network weights directly",
    "link": "https://weightspacelabs.ai/theta/",
-   "points": 117,
-   "comments": 50,
+   "points": 550,
+   "comments": 177,
    "hnLink": "https://news.ycombinator.com/item?id=50823377"
-  },
-  {
-   "title": "Why are we taking AI executives seriously?",
-   "link": "https://news.ycombinator.com/item?id=50822944",
-   "points": 293,
-   "comments": 200,
-   "hnLink": "https://news.ycombinator.com/item?id=50822944"
-  },
-  {
-   "title": "Anneal – Formal verification for Rust programs in Lean 4",
-   "link": "https://github.com/google/anneal",
-   "points": 608,
-   "comments": 182,
-   "hnLink": "https://news.ycombinator.com/item?id=50818064"
-  },
-  {
-   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-   "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-   "points": 353,
-   "comments": 154,
-   "hnLink": "https://news.ycombinator.com/item?id=50818663"
-  },
-  {
-   "title": "Understanding the VP ≠ VNP Proof",
-   "link": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-   "points": 18,
-   "comments": 2,
-   "hnLink": "https://news.ycombinator.com/item?id=50774622"
-  },
-  {
-   "title": "Nano Banana 3",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "points": 1218,
-   "comments": 560,
-   "hnLink": "https://news.ycombinator.com/item?id=50810966"
-  },
-  {
-   "title": "The 10 Levels of Shader Math",
-   "link": "https://fragcoord.xyz/t/tf1bv2g5",
-   "points": 240,
-   "comments": 55,
-   "hnLink": "https://news.ycombinator.com/item?id=50780575"
-  },
-  {
-   "title": "How the Telephone Changed the World",
-   "link": "https://newrepublic.com/article/218036/telephone-changed-world",
-   "points": 8,
-   "comments": 1,
-   "hnLink": "https://news.ycombinator.com/item?id=50814786"
-  },
-  {
-   "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-   "link": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-   "points": 55,
-   "comments": 11,
-   "hnLink": "https://news.ycombinator.com/item?id=50783705"
-  },
-  {
-   "title": "Hetzner threatened to lock out BetterStack",
-   "link": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-   "points": 39,
-   "comments": 18,
-   "hnLink": "https://news.ycombinator.com/item?id=50823972"
-  },
-  {
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "points": 1001,
-   "comments": 647,
-   "hnLink": "https://news.ycombinator.com/item?id=50809071"
-  },
-  {
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "points": 443,
-   "comments": 179,
-   "hnLink": "https://news.ycombinator.com/item?id=50813672"
   }
  ],
  "trends": [
   {
-   "title": "강정안",
-   "traffic": "1000+"
-  },
-  {
-   "title": "김사경",
+   "title": "거제경찰서",
    "traffic": "100+"
   },
   {
-   "title": "한국어린이집총연합회",
-   "traffic": "100+"
-  },
-  {
-   "title": "보안",
-   "traffic": "1000+"
-  },
-  {
-   "title": "김승혜",
-   "traffic": "100+"
-  },
-  {
-   "title": "논문",
-   "traffic": "5000+"
-  },
-  {
-   "title": "암호학",
+   "title": "스타 벅스 노동조합",
    "traffic": "200+"
   },
   {
-   "title": "오윤아",
+   "title": "김민석",
    "traffic": "2000+"
   },
   {
-   "title": "조승우",
-   "traffic": "500+"
+   "title": "10억",
+   "traffic": "1000+"
   },
   {
-   "title": "기소",
+   "title": "잠수함",
+   "traffic": "1000+"
+  },
+  {
+   "title": "서울윈터페스티벌",
+   "traffic": "200+"
+  },
+  {
+   "title": "롯데온",
+   "traffic": "2000+"
+  },
+  {
+   "title": "용혜인",
+   "traffic": "100+"
+  },
+  {
+   "title": "방사선사",
+   "traffic": "2000+"
+  },
+  {
+   "title": "이경원",
    "traffic": "500+"
   }
  ],
@@ -3028,26 +2909,26 @@
   },
   "crypto": {
    "btc": {
-    "usd": 50712,
-    "change24h": 9.376063973803115
+    "usd": 47704,
+    "change24h": -1.1161410988687392
    },
    "eth": {
-    "usd": 1514.77,
-    "change24h": 7.206045993294078
+    "usd": 1458.4,
+    "change24h": 1.3451846344948706
    }
   },
   "indices": {
-   "nasdaq": {
-    "price": 24060.625,
-    "changePct": -2.545201285916278
+   "kospi": {
+    "price": 5351.09,
+    "changePct": -3.029572674044588
    },
    "sp500": {
-    "price": 7256.46,
-    "changePct": -1.9564236359754985
+    "price": 7258.07,
+    "changePct": -1.9346705831169355
    },
-   "kospi": {
-    "price": 5260.88,
-    "changePct": -1.6448364698272075
+   "nasdaq": {
+    "price": 24063.383,
+    "changePct": -2.534030323613611
    }
   }
  },
