@@ -1,8 +1,9 @@
 {
- "lastAttemptAt": "2026-12-10T09:30:23.516Z",
- "lastSuccessAt": "2026-12-10T09:30:23.516Z",
+ "lastAttemptAt": "2026-12-11T07:05:41.100Z",
+ "lastSuccessAt": "2026-12-11T07:05:41.100Z",
  "status": "partial",
  "errors": [
+  "GN토픽/headlines/section/topic/TECHNOLOGY: 429 Too Many Requests — https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=ko&gl=KR&ceid=KR:ko",
   "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
  "quality": {
