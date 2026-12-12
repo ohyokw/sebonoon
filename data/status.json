@@ -1,15 +1,15 @@
 {
- "lastAttemptAt": "2026-12-12T02:24:21.750Z",
- "lastSuccessAt": "2026-12-12T02:24:21.750Z",
+ "lastAttemptAt": "2026-12-12T18:00:42.120Z",
+ "lastSuccessAt": "2026-12-12T18:00:42.120Z",
  "status": "partial",
  "errors": [
   "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
  "quality": {
   "passed": true,
-  "score": 100,
+  "score": 90,
   "reasons": [
-   "모든 품질 기준 통과"
+   "-10 중복 제목 11건"
   ]
  }
 }
