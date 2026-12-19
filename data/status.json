@@ -1,9 +1,11 @@
 {
- "lastAttemptAt": "2026-12-19T14:57:41.890Z",
- "lastSuccessAt": "2026-12-19T14:57:41.890Z",
+ "lastAttemptAt": "2026-12-19T23:51:08.253Z",
+ "lastSuccessAt": "2026-12-19T23:51:08.253Z",
  "status": "partial",
  "errors": [
-  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "GN토픽/headlines/section/topic/TECHNOLOGY: 429 Too Many Requests — https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=ko&gl=KR&ceid=KR:ko",
+  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "GN토픽/headlines/section/topic/BUSINESS: 429 Too Many Requests — https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko"
  ],
  "quality": {
   "passed": true,
