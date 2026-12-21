@@ -1,15 +1,17 @@
 {
- "lastAttemptAt": "2026-12-21T10:25:43.258Z",
- "lastSuccessAt": "2026-12-21T10:25:43.258Z",
+ "lastAttemptAt": "2026-12-21T22:02:25.183Z",
+ "lastSuccessAt": "2026-12-21T22:02:25.183Z",
  "status": "partial",
  "errors": [
-  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "GN토픽/headlines/section/topic/TECHNOLOGY: 429 Too Many Requests — https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=ko&gl=KR&ceid=KR:ko",
+  "GN:Reuters: 429 Too Many Requests — https://news.google.com/rss/search?q=when%3A1d%20%22artificial%20intelligence%22%20source%3AReuters&hl=en-US&gl=US&ceid=US:en"
  ],
  "quality": {
   "passed": true,
-  "score": 100,
+  "score": 90,
   "reasons": [
-   "모든 품질 기준 통과"
+   "-10 중복 제목 9건"
   ]
  }
 }
