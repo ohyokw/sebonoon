@@ -1,6 +1,6 @@
 {
- "lastAttemptAt": "2026-12-25T19:47:03.329Z",
- "lastSuccessAt": "2026-12-25T19:47:03.329Z",
+ "lastAttemptAt": "2026-12-26T01:06:43.642Z",
+ "lastSuccessAt": "2026-12-26T01:06:43.642Z",
  "status": "partial",
  "errors": [
   "Nature: 503 Backend is unhealthy — https://www.nature.com/nature.rss",
@@ -8,9 +8,9 @@
  ],
  "quality": {
   "passed": true,
-  "score": 90,
+  "score": 100,
   "reasons": [
-   "-10 중복 제목 11건"
+   "모든 품질 기준 통과"
   ]
  }
 }
