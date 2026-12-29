@@ -1,16 +1,16 @@
 {
- "lastAttemptAt": "2026-12-28T23:47:30.415Z",
- "lastSuccessAt": "2026-12-28T23:47:30.415Z",
+ "lastAttemptAt": "2026-12-29T10:50:11.471Z",
+ "lastSuccessAt": "2026-12-29T10:50:11.471Z",
  "status": "partial",
  "errors": [
-  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/",
-  "Nature: 503 Backend is unhealthy — https://www.nature.com/nature.rss"
+  "Nature: 503 Backend is unhealthy — https://www.nature.com/nature.rss",
+  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
  "quality": {
   "passed": true,
-  "score": 90,
+  "score": 100,
   "reasons": [
-   "-10 중복 제목 9건"
+   "모든 품질 기준 통과"
   ]
  }
 }
