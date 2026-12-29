@@ -1,9 +1,8 @@
 {
- "lastAttemptAt": "2026-12-29T10:50:11.471Z",
- "lastSuccessAt": "2026-12-29T10:50:11.471Z",
+ "lastAttemptAt": "2026-12-29T21:10:16.654Z",
+ "lastSuccessAt": "2026-12-29T21:10:16.654Z",
  "status": "partial",
  "errors": [
-  "Nature: 503 Backend is unhealthy — https://www.nature.com/nature.rss",
   "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
  "quality": {
