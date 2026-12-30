@@ -1,20 +1,44 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T21:10:16.654Z",
+ "generatedAt": "2026-12-30T01:51:16.643Z",
  "date": "2026-12-30",
  "news": {
   "world": [
    {
-    "title": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aeEFjZ2xMRnFWdFp6TlVTZVJuSGN1M3lMUTF1UDJFWGpYVFFpOWRTUVhRZjBHQXI4aFdXYlFvcGQ0ZGlXcjd6bXppb0dvNWE0WWVmUGpvVTJVbkXSAWBBVV95cUxNUi12RTVrVWNud2tuRmN0UmRJYTItcm1KQzVnMGNRVlgyU3FZVEJUOXRtN1NXYTV2Rk5peERDNlB2dzlrYzd2aXZQd2lLYzZTdDBGMk1VVkNJVmxZZlhuSFo?oc=5",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 15:48:00 GMT"
+    "title": "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tU0ZJTVhsOVhBalQzdlg3cWQ0NXh5aUNaNVZnUFVjOUxQSWkyMGFKQVllRThMZlNiTWV6UnJpQlN3S0VxZTFzLXhxY3Y1cXQzdElN?oc=5",
+    "source": "뉴스1",
+    "pubDate": "Tue, 29 Dec 2026 13:15:31 GMT"
    },
    {
-    "title": "[美 쿠바 공격] 라울 카스트로 조카딸 \"독재 무너지려면 외부압력 필요\"",
-    "link": "https://www.yna.co.kr/view/AKR20261230007400071",
+    "title": "美 \"적 우주위협 '파괴' 준비\"…달 주변까지 군사임무 확대",
+    "link": "https://www.yna.co.kr/view/AKR20261230066900009",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 05:54:39 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:47:35 +0900"
+   },
+   {
+    "title": "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\"",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55NlppZDFnb3NKQzdfaG5oR1NIR3dldXZBRDFfOGk2cTB6ai0tbTJKZHNHek40cWxYakx2UlNQVGozZl9tQjliejRSX1prV1FkeUpnRXFGMVlEYUNGYVA4bk9naFBRZUk?oc=5",
+    "source": "연합뉴스TV",
+    "pubDate": "Tue, 29 Dec 2026 21:11:00 GMT"
+   },
+   {
+    "title": "일본차 판매량, 인도가 처음 中 추월 전망…중국서 26% 감소",
+    "link": "https://www.yna.co.kr/view/AKR20261230067600073",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 10:47:25 +0900"
+   },
+   {
+    "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 사망\"(종합)",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2cTdtNERucWhOREtFanJOcFVDd0xNQjJUSU5BRlp6dWM2cVBFY085MjUtTW56bTEwWnRoMFdocGZkQU5IU0VaU2hJZWtUTnRNcEFhdlEyMlRfRGfSAWBBVV95cUxPVFIxOG5LYjlaSWtBZE9qM1BNcVZTLTZuMTJJcjdYNGRhWEVyNjRPMHN6NjFwUXlUSENfY3BjcFBUamtzMWgtU1ZoU0pYREo3WHpreTd6cGpLdzBqemNQQng?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 29 Dec 2026 16:40:18 GMT"
+   },
+   {
+    "title": "\"멕시코, 쿠바지도부 망명수용 검토 가능…미 양해가 전제\"",
+    "link": "https://www.yna.co.kr/view/AKR20261230073300009",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 10:41:55 +0900"
    },
    {
     "title": "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어",
@@ -23,191 +47,161 @@
     "pubDate": "Tue, 29 Dec 2026 13:57:52 GMT"
    },
    {
-    "title": "[美 쿠바 공격] 쿠바 랠리?…\"투자 기회\" 홍보 나선 트럼프",
-    "link": "https://www.yna.co.kr/view/AKR20261230006900071",
+    "title": "트럼프, 쿠바·베네수 작전 설명 도중 \"화염과 분노\" 언급",
+    "link": "https://www.yna.co.kr/view/AKR20261230062500071",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 05:47:48 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:28:10 +0900"
    },
    {
-    "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 숨져\"",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90enpHZDlKWnhjaTNSaUQyZjJqYWs2M2cwY2VUbTVLUFVBWTl2UXhiVWVxNDhhODJmZTdmV2cwcEYxcXZuT2daa1lnb0JxSGQ4MnhXaWxIMGlvRkRKOUJtU181VDBmd2M?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Tue, 29 Dec 2026 20:41:00 GMT"
-   },
-   {
-    "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
-    "link": "https://www.yna.co.kr/view/AKR20261230006600091",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 05:43:54 +0900"
-   },
-   {
-    "title": "말뿐인 중·러, 거침없는 트럼프...한반도 파장은?",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Lb1ByQXg1S0VxUGFrdGRNLW94bzVmUWtXYjZVTmhtNnNGQlB1MVFQaDB5NUt3dFo1aXpXdWhvMnlNZzlnWHZTNmZ0d3VBRG5HSHE1WFBEcmhVa0NmclE?oc=5",
+    "title": "\"쿠바 작전에 폭탄값만 28억\"...공화당 압승에 조급한 트럼프? [Y녹취록]",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1U0R4VHRCWi0tZEY3cTlfS1ZOZVdXUXZ4b1ViRjYxRlVzNWtvWEd5c2RIYzNsODE1bkg3YnZjN1ZqbVZWZGVHQnVjNUlKZ19BS1NRRjM1RUE4ZTk3R3c?oc=5",
     "source": "YTN",
-    "pubDate": "Tue, 29 Dec 2026 16:11:00 GMT"
+    "pubDate": "Wed, 30 Dec 2026 00:36:00 GMT"
    },
    {
-    "title": "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서",
-    "link": "https://www.yna.co.kr/view/AKR20261230005800075",
+    "title": "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\"",
+    "link": "https://www.yna.co.kr/view/AKR20261230050200091",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 05:08:58 +0900"
-   },
-   {
-    "title": "美 동북부 겨울폭풍에 정전·항공대란…캘리포니아도 폭풍 대비",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44LTZhTWJ1c3dXRWxzY1JEUFl1X2dHZl9zbDVjUi1vUnBpOWptYnJGZk1mTGNyMzF3RmREcHpfX0xmeHlERTRpZkRMRUhkb1pXMnlid09kRnA?oc=5",
-    "source": "뉴스1",
-    "pubDate": "Tue, 29 Dec 2026 02:36:10 GMT"
-   },
-   {
-    "title": "[美 쿠바 공격] 中에 세력권 분할 메시지?…대만 침공 명분 주나",
-    "link": "https://www.yna.co.kr/view/AKR20261230004600091",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 05:04:39 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:11:57 +0900"
    }
   ],
   "korea": [
    {
-    "title": "[코스피·코스닥 전 거래일(29일) 주요공시]",
-    "link": "https://www.yna.co.kr/view/AKR20261229173000008",
+    "title": "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+    "link": "https://www.yna.co.kr/view/AKR20261230068900054",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:05:00 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:46:14 +0900"
    },
    {
-    "title": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UTBkd1Z0Q1o5MWJ6WnQ2bjRlQlBJa1J5RTI1UzhVcUxCeE1GMHphYzN1dzRwOW1KQXRpR0k4cnVMd2wwaVlNbWpKTjM0YVFtUjBtbER1QlNwRWPSAWBBVV95cUxPSTFRUWRxRTk0WmtyWWlZckE1T2NIeHJJcnlPVzdLMDNPa2UwakZNMEFxcXRtT2V6MHNuNXNnZDlmZDJsZjIwYkxlWjd2YzJnX2ZlZHJrUEVuSzJ6WmlIeks?oc=5",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 11:00:01 GMT"
+    "title": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KeWhjYnY2a0Y5QkxacWJsOWdCcWZ5STh4VEdDZ1NqNDROd3I5dUI0YTJndi1IcC1sQ0lneWcyWUxNRUtaWC1WVV83bk9maDJWdzFiQUtvellkZzZFVUY5dE9mN1cxOUU?oc=5",
+    "source": "연합뉴스TV",
+    "pubDate": "Tue, 29 Dec 2026 23:01:00 GMT"
    },
    {
-    "title": "제주 늦은 오후부터 비…새해 첫날 강추위에 많은 눈",
-    "link": "https://www.yna.co.kr/view/AKR20261230008500056",
+    "title": "불법촬영 피의자 잡는데 도움…서울 지하철경찰대, 시민 3명 표창",
+    "link": "https://www.yna.co.kr/view/AKR20261230073900004",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:03:48 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:46:05 +0900"
    },
    {
-    "title": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aeEFjZ2xMRnFWdFp6TlVTZVJuSGN1M3lMUTF1UDJFWGpYVFFpOWRTUVhRZjBHQXI4aFdXYlFvcGQ0ZGlXcjd6bXppb0dvNWE0WWVmUGpvVTJVbkXSAWBBVV95cUxNUi12RTVrVWNud2tuRmN0UmRJYTItcm1KQzVnMGNRVlgyU3FZVEJUOXRtN1NXYTV2Rk5peERDNlB2dzlrYzd2aXZQd2lLYzZTdDBGMk1VVkNJVmxZZlhuSFo?oc=5",
+    "title": "2030년까지 노인·장애인 113만명 통합돌봄…공공돌봄센터 도입",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53Q0tndDE1OXloVVczX1laNmt0N0JXcV9PRjVDSnoxVjZ6UVp1eVV6RERwYWUzZEpVT0MtZjR5Z2p5NnNIenhyVzhRZDlib29BdnN0SnRFT1hUQzjSAWBBVV95cUxQYlFVUFhiZFJ5T0hUdVBpLVV3VWNTUmJhaDNSZ2JDNS1iRXpiZEkxVWtJVWlDejBaWDVSMmwzbXo3VnRNUUwyYkcwVHAyM1ZWWlJBRG1HeUxNVmYtOGc0Nmo?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 15:48:00 GMT"
+    "pubDate": "Tue, 29 Dec 2026 05:00:09 GMT"
    },
    {
-    "title": "만성폐쇄성폐질환 진료비 1천600억원 돌파…10년 새 44%↑",
-    "link": "https://www.yna.co.kr/view/AKR20261229160200530",
+    "title": "고려아연, UNIST와 호주산 그린수소 국내 도입 최적화 기술개발",
+    "link": "https://www.yna.co.kr/view/AKR20261230068300003",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:01:03 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:45:57 +0900"
    },
    {
-    "title": "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DTk5fakNEOWxPcnVwQTV3SjhVazNfUW45R3d2U1ZLdDNZcnU4SlNRQ0NuS0ozZlJyZS1xc05ramJ3ZmVQUUpZWV9EdVV0bFg0dEE1SXNVcUZTWGkyWkE?oc=5",
+    "title": "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tU0ZJTVhsOVhBalQzdlg3cWQ0NXh5aUNaNVZnUFVjOUxQSWkyMGFKQVllRThMZlNiTWV6UnJpQlN3S0VxZTFzLXhxY3Y1cXQzdElN?oc=5",
     "source": "뉴스1",
-    "pubDate": "Tue, 29 Dec 2026 13:57:52 GMT"
+    "pubDate": "Tue, 29 Dec 2026 13:15:31 GMT"
    },
    {
-    "title": "'카드가 왔어요' 전화로 시작된 사기…전북서 작년 313억원 피해",
-    "link": "https://www.yna.co.kr/view/AKR20261229066300055",
+    "title": "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시",
+    "link": "https://www.yna.co.kr/view/AKR20261230061000030",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:01:00 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:45:35 +0900"
    },
    {
-    "title": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51TEs2c2tSZ1AxUjliTWFYTHV3VkRLbWpsQW5jeEJwQU9SWjJCU2RSMmtPRXFObnlfb3c4RnBaUjk3MVdnMWhRWER4ckRSSnc5Unpvcjg0SzI5YTZkZllvNk5DcUNYVDQ?oc=5",
+    "title": "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\"",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55NlppZDFnb3NKQzdfaG5oR1NIR3dldXZBRDFfOGk2cTB6ai0tbTJKZHNHek40cWxYakx2UlNQVGozZl9tQjliejRSX1prV1FkeUpnRXFGMVlEYUNGYVA4bk9naFBRZUk?oc=5",
     "source": "연합뉴스TV",
-    "pubDate": "Tue, 29 Dec 2026 10:51:00 GMT"
+    "pubDate": "Tue, 29 Dec 2026 21:11:00 GMT"
    },
    {
-    "title": "세계청년대회 특별전 개최 협력…서울시-천주교 서울대교구 맞손",
-    "link": "https://www.yna.co.kr/view/AKR20261229144000004",
+    "title": "[신년사] 김희수 경북도의회 의장 \"지역경제 회복·민생안정 최우선\"",
+    "link": "https://www.yna.co.kr/view/AKR20261230074700053",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:00:08 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:45:27 +0900"
    },
    {
-    "title": "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lWG4wUTlKWndlV2VTR1k4YVVUcjI4VzVyczNIMkNzTG5jRTNUOVd4VDNhRjkyRmpmR3U4cS1DRlE0NU14ZmpqQ3pOWkVtUGZkSDhPNHRnV3JMamtpbUE?oc=5",
-    "source": "YTN",
-    "pubDate": "Tue, 29 Dec 2026 19:14:00 GMT"
+    "title": "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\"",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZNU1uQ29mM1J6LXdaWjg0WDlyN3hxM2ttS3J0bVJFN0NjYVdCdWJyOHR0TjNDTHlVNG1mM0I3NUtZcGFudE9kazRsQ2NsVXp4b2t6SFQ2U0FYdzhFeVpGUWdremM0aXpIZ3AxZkNYbFA?oc=5",
+    "source": "연합인포맥스",
+    "pubDate": "Tue, 29 Dec 2026 23:19:22 GMT"
    },
    {
-    "title": "서울시 '외로움안녕120' 누적상담 10만건…94% \"덜 외로워\"",
-    "link": "https://www.yna.co.kr/view/AKR20261229147800004",
+    "title": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+    "link": "https://www.yna.co.kr/view/AKR20261230073700062",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:00:07 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:44:33 +0900"
    },
    {
-    "title": "내년에도 ’3대 별똥별 쇼’…새해 주목할 천문 현상은?",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUOFRyako4d0oxZkF3a3FpN2psUDBRejdKeHpqdzRPeDgwV0hjQTk5LW1yVEhDc1YzRXU0bXdlX2hKaXBwN2dKcTB2ZkV6aHBIOV9xRW1mMlhJcm9oUTZwMGE4OWdwcnM?oc=5",
+    "title": "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iQmZGVWxwWDJrRGhjOXZSZmJxbVExX0loamhCaE1icEhjQl84ZlhJcWNnSTJhZ0d2SUZtcUluWnQ3YnNYblN5US13VjN4VzY3TGpTWThWbEg1NlJ0YnFJV0hJbFE0Ums?oc=5",
     "source": "연합뉴스TV",
-    "pubDate": "Mon, 28 Dec 2026 23:40:00 GMT"
+    "pubDate": "Tue, 29 Dec 2026 21:18:00 GMT"
    }
   ],
   "business": [
    {
+    "title": "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\"",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZNU1uQ29mM1J6LXdaWjg0WDlyN3hxM2ttS3J0bVJFN0NjYVdCdWJyOHR0TjNDTHlVNG1mM0I3NUtZcGFudE9kazRsQ2NsVXp4b2t6SFQ2U0FYdzhFeVpGUWdremM0aXpIZ3AxZkNYbFA?oc=5",
+    "source": "연합인포맥스",
+    "pubDate": "Tue, 29 Dec 2026 23:19:22 GMT"
+   },
+   {
+    "title": "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+    "link": "https://www.yna.co.kr/view/AKR20261230068900054",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 10:46:14 +0900"
+   },
+   {
+    "title": "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iQmZGVWxwWDJrRGhjOXZSZmJxbVExX0loamhCaE1icEhjQl84ZlhJcWNnSTJhZ0d2SUZtcUluWnQ3YnNYblN5US13VjN4VzY3TGpTWThWbEg1NlJ0YnFJV0hJbFE0Ums?oc=5",
+    "source": "연합뉴스TV",
+    "pubDate": "Tue, 29 Dec 2026 21:18:00 GMT"
+   },
+   {
+    "title": "[경제스냅] 김밥·콤부차 HS코드는?…관세청 'K-푸드 품목분류 가이드북'",
+    "link": "https://www.yna.co.kr/view/AKR20261230073800002",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 10:44:19 +0900"
+   },
+   {
+    "title": "희토류 위력 약화?...중 \"의약품 원료·변압기가 더 강력한 보복 카드\"",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zb1dMWm50QUxvcXlaQ3h6MUs2S0ZOdUJXN3o3MzBORWJjUU43WERrSmIwcFM4Z1RiTk03OE5QdzdBN3BaQ1l5UnQ0SjhlblRIcjRDSWVSalA5TDZwbDhwbGp3YWJHSVNWbUZUcVl6cW1QMWNoQ1E?oc=5",
+    "source": "YTN",
+    "pubDate": "Wed, 30 Dec 2026 01:06:00 GMT"
+   },
+   {
+    "title": "\"누구나 금융서비스 이용할 권리\"…금융기본권 법제화 제언",
+    "link": "https://www.yna.co.kr/view/AKR20261230069100002",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 10:44:03 +0900"
+   },
+   {
     "title": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51TEs2c2tSZ1AxUjliTWFYTHV3VkRLbWpsQW5jeEJwQU9SWjJCU2RSMmtPRXFObnlfb3c4RnBaUjk3MVdnMWhRWER4ckRSSnc5Unpvcjg0SzI5YTZkZllvNk5DcUNYVDQ?oc=5",
     "source": "연합뉴스TV",
     "pubDate": "Tue, 29 Dec 2026 10:51:00 GMT"
    },
    {
-    "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
-    "link": "https://www.yna.co.kr/view/AKR20261229163400004",
+    "title": "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 증가",
+    "link": "https://www.yna.co.kr/view/AKR20261230039600030",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:00:05 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:41:51 +0900"
    },
    {
-    "title": "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lWG4wUTlKWndlV2VTR1k4YVVUcjI4VzVyczNIMkNzTG5jRTNUOVd4VDNhRjkyRmpmR3U4cS1DRlE0NU14ZmpqQ3pOWkVtUGZkSDhPNHRnV3JMamtpbUE?oc=5",
+    "title": "빙판길 사륜구동 차량 사고 최다...\"과신은 금물\"",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yS0R2R0lCa2JVOTR6UUk1NUNkSmRpSkNNUml2ejRPNjdqMEtCUzRYNFVELWtudDRBU0EzUEJBNC1vNjJnSzFWem5RdWgxWS1Dd0tsa0h2cGtraUV1X1E?oc=5",
     "source": "YTN",
-    "pubDate": "Tue, 29 Dec 2026 19:14:00 GMT"
+    "pubDate": "Tue, 29 Dec 2026 13:43:00 GMT"
    },
    {
-    "title": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
-    "link": "https://www.yna.co.kr/view/AKR20261229111000530",
+    "title": "[인사] 보험개발원",
+    "link": "https://www.yna.co.kr/view/AKR20261230072800002",
     "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:00:04 +0900"
-   },
-   {
-    "title": "눈·빙판길에 차 미끄러지며 ‘쾅’…사륜구동도 ‘속수무책’",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lM3R2b0FJVDVDbjJYamVaUHJXMUI3ZVp0eHhBOW1ZUHdNLUZjRW9hNFhmUVVHMGVXUjR4UGIza3RCa25lS3l6TTk3U2dMX2hpUGFnTHhxbmlnMkk?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Tue, 29 Dec 2026 09:18:00 GMT"
-   },
-   {
-    "title": "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승",
-    "link": "https://www.yna.co.kr/view/AKR20261229158100002",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 06:00:00 +0900"
-   },
-   {
-    "title": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CU05qSlc0V3hXWHNKZ0N6Q2JvYklSNDVablhmczMwMUNIUVNYQUtkTm9LLUdZYVNlOXdXUjBvN2ExcVA4Y243eXlfOWZRRFIwbWFGSENjdVJsQzViTlZXWXlZYmdjZmF0VFBmRE5WUQ?oc=5",
-    "source": "YTN",
-    "pubDate": "Tue, 29 Dec 2026 00:02:00 GMT"
-   },
-   {
-    "title": "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들",
-    "link": "https://www.yna.co.kr/view/AKR20261229089200505",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 05:50:00 +0900"
-   },
-   {
-    "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5",
-    "source": "연합뉴스",
-    "pubDate": "Sun, 27 Dec 2026 23:39:54 GMT"
-   },
-   {
-    "title": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
-    "link": "https://www.yna.co.kr/view/AKR20261229178300030",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 20:09:03 +0900"
+    "pubDate": "Wed, 30 Dec 2026 10:41:16 +0900"
    }
   ],
   "tech": [
-   {
-    "title": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3YWdYT3lxQlU2ZEVEQW1NcWFNSnY5d0xhQ1I3NWpicWZqdlc3aHJjUWtKQm1EY01wU1NDbnpOY1dtOUlYSmFRZWYxbFRCQzEzQ3hDR2xERlZnSnM?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Mon, 28 Dec 2026 12:28:00 GMT"
-   },
    {
     "title": "네이버, AI로 매일 글 100만건 분석…저품질 블로그 노출 96%↓",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByeXlBUEtDbkFkOFpKS3dRXzYwcmdBWnhNZ3lxRVU2cWJsX214cHU5SW4zNUdhVTM3aWNhS1gtbDhMZl9lS1p4OFJQNTlNSm9QeUNWZlpzS3RSSGg0WW5Ea2dGNmjSAXhBVV95cUxNNkpQRWNzdTZYNFlXR2szVzFycW80TFprV1JJQW9zVmdqRXNfUzVXMDNLUjRrVXVtV25hZ1psd0VmeDlVaEZHbVhNeWE2WXNaWG9jdnM5andiY29LWFhPU1JITjUzUUhGc054TmRiN0g0dmtzbTVNSTg?oc=5",
@@ -215,8 +209,26 @@
     "pubDate": "Mon, 28 Dec 2026 23:30:00 GMT"
    },
    {
+    "title": "美 전문가 \"中 대만 침공 시 글로벌 증시 충격…엔비디아·애플 직격탄\"",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXMwbGVxaHFXTm52ZHBtOEN6UWNJNkd3ZnNjZU4wbjFQczVCYzQwUjVrMWhHTHFtX1ZyUmpqZEhEeXpmMXNRZ1B4RF9LQ1VEcENjY0RrTUJFRWpiVEE4a1dkMWRFcXFGQW5UV0loSkXSAXRBVV95cUxQZ1lGZ2s3RV80eW1qUHU0UTNzTFpmdjNDY1dGaFlQanJYa0VTTlA5ZlUxdExVRGtsOUpkUjBUOU5IanhiVEhwcVJlc0duOWNiLU5sTG4yYm9BNER6SkpnZ1ZZOFl2NXJZOWZobE1wbU4yWjBzTw?oc=5",
+    "source": "연합인포맥스",
+    "pubDate": "Tue, 29 Dec 2026 23:10:53 GMT"
+   },
+   {
     "title": "How will we know when we’ve found life beyond Earth?",
     "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "source": "MIT Tech Review",
+    "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000"
+   },
+   {
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "pubDate": "Wed, 30 Dec 2026 01:21:01 GMT"
+   },
+   {
+    "title": "Four predictions for cybersecurity in 2027",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
     "source": "MIT Tech Review",
     "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000"
    },
@@ -227,75 +239,87 @@
     "pubDate": "Tue, 29 Dec 2026 01:44:59 GMT"
    },
    {
-    "title": "Four predictions for cybersecurity in 2027",
-    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-    "source": "MIT Tech Review",
-    "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000"
-   },
-   {
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "pubDate": "Mon, 28 Dec 2026 03:37:58 GMT"
-   },
-   {
     "title": "This invisible light could make indoor air safer",
     "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
     "source": "MIT Tech Review",
     "pubDate": "Mon, 28 Dec 2026 10:00:00 +0000"
    },
    {
-    "title": "Indian courts have more than 50 million pending cases",
-    "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
-    "pubDate": "Mon, 28 Dec 2026 00:20:31 GMT"
+    "pubDate": "Mon, 28 Dec 2026 03:37:58 GMT"
    }
   ],
   "science": [],
   "ai": [
    {
-    "title": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCb2Y3ZkNqOHNxWG82RnNRR2JsWWJ5T3lZMW90WXREeUlja1NWRGIwaWd2Ymh1emU3TkNTWEstbVlTNU5GT2N5S2lpTEo5c0wzQmRXYzFUSUhEQVJOOVZhd2tnaHpwYjJkZndWSWptMzE?oc=5",
-    "source": "연합인포맥스",
-    "pubDate": "Tue, 29 Dec 2026 19:08:38 GMT"
+    "title": "호반그룹, 아파트 단지내 'AI 조리 로봇' 시범 운영",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DOWhIR3I2S1JRSVZqU0tyeWJzN0ZTWkxtanFLaUdyUTZEVHJBak5qZVVVSW1KNFR6aVV2NkRuRENXM0VZSU9XZHdHSFNYZW5zWTN1bWxkTmFLOW_SAWBBVV95cUxPaU5fazVZeE9OU0gtMFBLZ3lORmFYZWhaSXJuVThGTk94QlNnc1JvNHp3VllnY0xGY05rN0o1clJUbjNEU3pReS1XT3JkSHp6eGNubEhaUnN5bjY0MHJQcjk?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 00:22:48 GMT"
    },
    {
-    "title": "[AI 내일] 조선소에서 데이터센터로",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LeEJERms0dVIzdkU3US1PaGx2eGg2ck5fN1JfaVJkX0FpWFIyS3hCZ3hpQ092QU5LS0JnSWhGdzYyRWJBbWxpM00xMnY2MUhib29ZQzhlSzcxTXVER01TVlZ0R0I4QQ?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Tue, 29 Dec 2026 11:21:00 GMT"
+    "title": "CES 2027 혁신상 과학학습 AI ‘에어노바’ 1월 6일 출시…\"AI의 답변, 출처·근거도 확인\"",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBETFJpbDQ1ZzlDbWJFSlZQVk82aklQcVg1U0pUdzdYQktwS2pCMGt4c05HTVdDbHZqLW01MkFTRjdsV3VCV1Bub0R3alhhZ2RlN1RoQw?oc=5",
+    "source": "DongA Science",
+    "pubDate": "Wed, 30 Dec 2026 00:00:00 GMT"
    },
    {
-    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-    "source": "Reuters",
-    "pubDate": "Tue, 29 Dec 2026 19:41:19 GMT"
+    "title": "동해시 '스마트 AI 당직시스템' 도입…평일 야간·휴일 운영",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wckp2NDhaR1Jqem1FSEhRN254cFRnSmEwRC16RHhqTC1HYUQzejdWVzVYU2VhYU9yaEhfSmhzYnQ1YUcwQTh6Mkc2aTJuLXhTOXRXQzFxVno2emvSAWBBVV95cUxPUmVGN0tjNkZWSmExamxOckF1RVREQUVDVXFYbXc0WnJBUVZGMEpSQ0NZUXRoeFRrWk9SekpQcHBDRDNIMHRvSEl4dmd2M0NwR1hQejZvVW14b3ZfX2x2ejI?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 01:30:15 GMT"
    },
    {
-    "title": "Google says hacker stole code of two Gemini AI models in data breach",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-    "source": "Reuters",
-    "pubDate": "Tue, 29 Dec 2026 18:53:10 GMT"
+    "title": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPclEwc1h6VGVXRlRsTXFDTjVpaFQ0bXZSTTFxVkZfZlpEUzBBeHpPNUZGcEtQZXdQM3dkb0xoS0hrUExhMzFQM3pnbHNHTFN6bjJLUVpwMXBCckHSAWBBVV95cUxOQjJhZWtUMUtTZVpKLTBKLXhMN0RjcWxEZHA1MVlMM3BnR1QzRjM4dHRZdU5ReU51ZkkySVU1amlEQXlHN1Y0WENWQllMUUF0RDgzZWxCV2p2c25nbUlKajg?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 29 Dec 2026 23:20:56 GMT"
    },
    {
-    "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
-    "source": "Reuters",
-    "pubDate": "Tue, 29 Dec 2026 16:03:54 GMT"
+    "title": "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqZVJ3eDVmb2ZYTHBicDNleGM4TnE3ay15MXM3YUttUmphSnhZUWVTZklvUEFkdkR3emRFVlFBR2ZuejNkNEJnbUlOcmJqTFBaTHIwNTVkZUxzcEHSAWBBVV95cUxPYWVEREN6dE56TFptVWtRYmxXTWtVVExfQ2VnRU5na3hXNkZWYlN6b1N6dW05WmVLWnhZcEhWNUNZZDF2QTVuNWhHQjU3dkxHbjR5Z3RMMkd6ZjQtYmluTUI?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 01:11:57 GMT"
+   },
+   {
+    "title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLQWF4NWZmNThZaXBXN3poWTVveXgzdmdiOG41bldFMm5LM3VPRnhpMFBjbW5mOW5zSXdVOF9jOUZZTVROWW1uaU1XVV9keWE0VS1pZnB3SEtKWEXSAWBBVV95cUxNZlRFSlFPY1d0cWtmT2xrRHZER3I1cG5sVGdUYzlzblh5Ujl2dVRJd1N5VW8tX3llSWlJSE1jX0tkTWVLdVZkdGNBdFV2R3EwUzRyWnZiNUdYbWgxMVFOY2Q?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 00:40:17 GMT"
+   },
+   {
+    "title": "동원그룹, 사내 AI 경진대회…AI 직원 협업 우수사례 발굴",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ibGkzckx6QTV3YjdHY2I4R3NnVEZiWXZka05FNXVxMGxQZU41aDhabHR3NWpiQk0yUUZ5aHFRbHRvcTR1U1NUMnJmN3F5Y0RWcWhOVnZHUDdwam_SAWBBVV95cUxPYlRXaHREdlBwRTYwTjBNMDBsMzFuVFRqOEtpX2pyYnVwbkoxcjR1eTJfdHd1d2I0VjBlUUNSdHlpYjZtVXRqUUZ2aUt2TnNSQlU1UWd5TTlwaE5kM08xVjM?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 00:03:44 GMT"
+   },
+   {
+    "title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LVmEwVnpEb0l5S0JZVFZ2QzFpUkEyWjRfcnM1ZDJ5VmRqRUdkeVdVUjVUREU0SFA3OVVyb2IwWTg3NFg5MGF6SVpXbUozU1JqVTgtYTZfdmR4TUnSAWBBVV95cUxPdUVlRkZIeWQ0YzBCazR3UXd4aUlSRVB5MkdLQnU3UEtmZ2xKR0xucDA4ZlI5YWQ3WXNrTnhCZS1mc1NvRVB6dzFERVBuTEZBMmpOdWkwWndFa014S0V4MWY?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 00:55:05 GMT"
+   },
+   {
+    "title": "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BdlNuVmpoT0hWMmJkWDc3TnJKTzJhLVdVMDJfV1I2SHhCTF9pRjdVV0Q1NzQtZEhBcjAya1BYenZGUnNxMzhqSnRmNGFrdmZPRVY2X0lQOVcyUDTSAWBBVV95cUxORU8wNUtQaGhzTkc0Zk9SbzRSWl92Q2V4VnoyMmJGQkRSRzU2OGdLcnZhZGs0VEdFZzc4bmNpanlJRUFfSDdyb2g0TXIxeTM0YWZVLVpZeHlWYmEtUDBaQnc?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 01:00:01 GMT"
+   },
+   {
+    "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OMUkwNmd3X3NfTldNOGdrNV9LZ29xOHJEQTBrUjFQN3lNNl9SU0hENXNVZG5jc2RsZEFWdUtXek10a0gwSVQyY053Zk1RUGVQYUYxaTNOZVJUVVHSAWBBVV95cUxPajl6TlBQbVpZOFZfOHNhUzJmMWZHN29rdmhzcDBYOEo0bEx3S2YyTjk3ZnJzZXdOZG81Ul9XR3dRM0NxZnpFOFJKaG9QZTN3WXJZWkhnNjlSTzZ3b3hMYWI?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 01:00:00 GMT"
    }
   ],
   "crypto": [
    {
-    "title": "미국 쿠바 공습에 떨어진 비트코인, 낙폭 만회",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QajJQWVREZHZxb2E0Zmt1c3NxUXRXeVZFT3Zhc0N4aWxJMGZKZWtQWEJHSFFRZEtFaHpVbmt5U0xyd1FlSFlXX3VXTzlIVm45SXU5N2xjbjRsMUhTcGU5MGRWaVI1bEE?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Tue, 29 Dec 2026 04:15:00 GMT"
-   },
-   {
-    "title": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEwyRERZMlBURV9SV1ZJTlRPT2ktYTZ3eUpDb1pMSHIyeDJFZkZ5bkVLRUFwc0FjdXpZbDJGX25BOU9aZDZUODAtY2dqeHJ5bThUdy1fZDFIRHJTd0lFXy1XdENRX0Y1eDdxanlLT0lIV0t5a3hNdVFJbWpwMG9oSG1TZnAzZ20wWnJ3UFlPS0N1SXhWYW1GY0pmQTUzRFZnSG9wUVNkS3hweURaWk84SjJaSVlKUy1S?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Tue, 29 Dec 2026 12:58:52 GMT"
+    "title": "비트코인, FOMC 의사록 공개 앞두고 하락…국채금리 상승에 흔들[코인브리핑]",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ekc4ekVQTUprMzY5ODZQRk85eVVSazdxSjduLWVwMWlvMzNYSmlhNFpjbEk4ak8tUndwbmNKUWV5Rnp6UFVnMGw2WktWbUZaWnV0MUVXLXNZc2E1b25CTW9PQk1CZw?oc=5",
+    "source": "뉴스1",
+    "pubDate": "Wed, 30 Dec 2026 01:35:15 GMT"
    },
    {
     "title": "주말에도 해외송금·24시간 금융거래…블록체인 빗장 풀면 달라지는 것들",
@@ -304,84 +328,72 @@
     "pubDate": "Tue, 29 Dec 2026 20:30:00 GMT"
    },
    {
-    "title": "금융사 송금·결제에 블록체인 활용한다…망분리 규제 예외 추진",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CRVNoMTI4TDRMMEFDV0h1Rm4yal96SzBQR01pYk1CQm1oSmpiZUtZVDFqdndKQmxLdXF3TUFqblFkaklKRFdsWkhKNVRub3QwTXRfaGc5NGdWb1XSAWBBVV95cUxPa1IzT2E0TEZmYUF2T2pCajFrSEZPYlg2RE1KY19Fb3NLaUU4dlk3VkVpQlhNNElYbUtPNkFUa0hOVWM0NVo1TG5oR2lWSTROYzBqUVAtazFFdUtWY2xYQTg?oc=5",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 03:00:03 GMT"
+    "title": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEwyRERZMlBURV9SV1ZJTlRPT2ktYTZ3eUpDb1pMSHIyeDJFZkZ5bkVLRUFwc0FjdXpZbDJGX25BOU9aZDZUODAtY2dqeHJ5bThUdy1fZDFIRHJTd0lFXy1XdENRX0Y1eDdxanlLT0lIV0t5a3hNdVFJbWpwMG9oSG1TZnAzZ20wWnJ3UFlPS0N1SXhWYW1GY0pmQTUzRFZnSG9wUVNkS3hweURaWk84SjJaSVlKUy1S?oc=5",
+    "source": "CoinDesk",
+    "pubDate": "Tue, 29 Dec 2026 12:58:52 GMT"
+   },
+   {
+    "title": "비트코인, 美 국채금리 상승·규제 불안에 약세…6400만원대 등락",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NM2xHc1NCOGwxZGk4Wk9oQVY3M3dEZHhHQ0dVaGUzNVlESTB5UkpoMEZHQ1BxLTh3dDF2RVN4OXZvZTJyd0dTdkZ4Tk9lZzcwNzNaSjhWVFBYMlZsWTc2N9IBeEFVX3lxTE9qaklpdjNvREVwTExxV29tQ0dUdEZLUlZFdnY4cmMyNWhFTzdkaXZfZWdwMkFnVWVFcU95b3RiX3drQUlHdWtFQWlTZGVjYlBKMkxDNDA5OWtfOWZNTmFtR1N4RmxUbndndzM1X2R3RUxSNjZxSm5zcQ?oc=5",
+    "source": "뉴시스",
+    "pubDate": "Tue, 29 Dec 2026 23:43:03 GMT"
    },
    {
     "title": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0c2VXQtdXh0T0VrYml6M3d1UHhxUGZldWpPRmRlbnpEa181aTlYbUNCMFYtN3hzZ3M3Z0NrMm40cWtEaU9lSWdxS3pLdWtqUmF2SDU4SjhuTkRTVGJvZzktc2hYQkxpWExfTzJRQm1CTDhjRXRUcHBOZF9hZXl6TVNVWXY0eHk1ODNWUF9yY2ZoVHptVEFqWlhnUTBULXExcHA5UlVoblJ0V1pLckhtRTRMQTliNnpZM1l6Y1U1d3A1TDlqOG9vU21vekF5aWo4?oc=5",
     "source": "CoinDesk",
     "pubDate": "Tue, 29 Dec 2026 11:15:28 GMT"
-   },
-   {
-    "title": "챗GPT 속인 암호화폐 채굴 캠페인…이젠 클로드 코드·커서 로그인 노려",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWpTa3RIYWZhWFJRTHJ1ZlJCc2t6SWlQOXo4XzlOOU5mb2o5RXVOUGd4V19sNzFnaTdleFVpNWNNSWJJYWZ0b1hkZUVseDVmcEYtVGZPWjRsaWdacnBhUHNUdVdzWTdhVllpcUhRZzNjNERjS3dyb3EtYjVzUGRlNjBkd1llaG1ReGhWYUxhLUJJVlhvMnlrZmVXdXZVVWpCQUtlMXRxRHc0UklVcUtFMWhNSHBIVVpUd19waHI5S29FVUxVc25j?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Tue, 29 Dec 2026 07:05:23 GMT"
-   },
-   {
-    "title": "비트코인 양자내성 업그레이드에 지갑 규칙 필요…초안 나왔다",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9WUUxlT25pSThPZk1yTUtjOFN2c0p5U0NJTTdaREx0R1FMbHpCZDBvWklpZHRhcXZQdXcydV9CRFlkN3liWHYxbTdnUEVVdkVXUXc1UEw2Z291UFFqY2tVZm51VG9lWlRubmVfd0JDZ0JkRS1SQkdqd2YtNjlZc2xQY2ZPQ0otSUotWmIycV9GdkJqaGxQM0dTUGpaZVhIRFpEWE9wbjZTQ1Bndm5fNw?oc=5",
-    "source": "CoinDesk",
-    "pubDate": "Tue, 29 Dec 2026 07:30:33 GMT"
-   },
-   {
-    "title": "금융권 블록체인 규제 풀어도 스테이블코인은 안 된다…왜?",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tdXlxNGJOWG1wU0VOSnFMcEt5bjl6Z19WOUt3bm9xYVM1a1lmUTVXZVZzUEFmQnFyRFlqX3FTUUgydEVKMXBmWnltV0lGX281ZXhPNkJKcWFnQWJCdjhfYlM2dGFSUQ?oc=5",
-    "source": "뉴스1",
-    "pubDate": "Tue, 29 Dec 2026 20:15:00 GMT"
    }
   ],
   "wealth": [
    {
-    "title": "이 대통령, 부동산 투자·중소기업 등 생산적 대출 차등 지시",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Hanp2dG1ZN0hPdUh3MWlEbXZPaW5sUlRmSV9SR1N2WHRFYnFvMlFDbk1aN3VMcjNDemJWTHpSamxmZWdWMVlITFJOVjJPZHdTeHJZcDVGbFJLUFlzbWhVM01YdXZ4bTA?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Tue, 29 Dec 2026 20:35:00 GMT"
-   },
-   {
-    "title": "시장 정상화 모색 1년…준공후 미분양·금리가 변수",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sV3BsZXMxc0dzazJqZDRtWDg3TDlSSUNzdS1MNkdzLVllTWVMelY4czRyT09NRmZ4NWVEVVdXM3lhMVNBWDBta180SkJQMnhlaWk5cHF3U3NfRXlwOUxVWDcyZnB6QQ?oc=5",
-    "source": "KBS 뉴스",
-    "pubDate": "Tue, 29 Dec 2026 10:23:00 GMT"
-   },
-   {
-    "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZcFd2VHE3T3o1cnFFOWtqZnc2VF84cWl3Q3JRVFk2QXdHaVViTGlYSHlwczJQZTNxcWo0RjBVcmhCVGVwNENvckJPYl9VLW41THJZdWlhcUR6RknSAWBBVV95cUxNX3NPUVg0a0RrN1Q0bS1Ed1VaWk5MU0lSQnNDU1R5Zl94UTliLXcwMWxwWkpYOTVtZWt3RlpsNVNFSkFoQXFvcHdsLXM2SHV4YWRhWWJIYTI1SUJnZ243RjA?oc=5",
+    "title": "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합)",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX1liQmh3dGplSWhXdFByMUFic1lrcXlMVjEzZnBqNmU4aVIyVTdzOVdGVWRSUG5wMmpyRVgxdllOWFE1eVI5bnZBVThWaUpHUzJnRFhyRmFrelHSAWBBVV95cUxQTVZIb3k3VlUySVQ2LUlFa0d0TzRCQndJdFlleGNiQnB2MFdTc2JQM1Z0bjZwQzh4N0kwbUY5alFSNmE0ekh2a2pJMjBxQ1dKdi1KQmxJQ0hDTTZqZ3ZOYlQ?oc=5",
     "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 08:48:13 GMT"
+    "pubDate": "Tue, 29 Dec 2026 23:19:18 GMT"
    },
    {
-    "title": "이 대통령, 부동산 정상화 강조…한준호에 가짜뉴스 대응 주문",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wOHNGTXY0QlBuZ1l3RWxtTFBJMGVMSmY4N0MxRGEwT1ZiTlNaX1BYUXZYdUhyZWRfQU03MUVaNzA3SjJkX2s1c3A5akRfaXZhQ2YtQTF3WlVqbTNqV2pVOG84TXpsZ00?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Tue, 29 Dec 2026 12:06:00 GMT"
-   },
-   {
-    "title": "국민연금, 전주에 '햇빛발전소' 설립…지역사회 상생형",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IT1dHMEpqTXBTV2xUNVNnR2xJMFh4T0VlSmxOcG01MkZTM2xPcTBBZnBlU1J2dlNTR05zYTh1TVcyZUFBZkVsV1h4V2hVOHNNN1J1M2V5WjNoR1HSAWBBVV95cUxQRXZlUXNSV3ZQdTVwTERPcG5tZ2ZYWXVaMFllSXlyb2wtbkx4RXNUSk9uQnhGaWZzdlhIOHdPUFNKMmVDRVZ2WlhwZHVRMjQ3blJPLVdUQkZvajRlNzdBM2k?oc=5",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 06:00:02 GMT"
-   },
-   {
-    "title": "이 대통령 \"부동산 투기 핵심은 금융\"…부동산·생산적 대출 차등 지시",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGY2ZxVlBQeXluSHRBY2VTNzREVWJFc3JjUnJZWWFuYXh0Y2RjTHRUUnhmaE8wU0ZlQTl6LXdBSk5aaEJCWFl3LUhPN0pwUjdqaDJjZ0JfUjRmcnBway02cFBSNkhkU28?oc=5",
-    "source": "연합뉴스TV",
-    "pubDate": "Tue, 29 Dec 2026 02:43:00 GMT"
-   },
-   {
-    "title": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlYjJyMExhaldBdTI5UnpsNWEzX0xFdV95cmQzZ0I5cW5CNmlyNk1HZGJMZEJyYzh4eVhOV1dBU2xMWHBHS2VybEZUQ2NxcHRVMGVLMUFwZkVza3gzdHpsNEFBLVJkaThBMjdJMUp2djg?oc=5",
+    "title": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\"",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVzZEc0QySHFwdDdoblpGMC01UTR5Q2I1UmU2YV9LSWhseWxadFpyclFIeFljajBocXlWVE9hY0xuY2FUa0tOT1pUbHBaN3Z3eVJCR25qdDdNSWk3R0h2M0ExU0NBNFhsVWJMWUdoWTU?oc=5",
     "source": "연합인포맥스",
-    "pubDate": "Tue, 29 Dec 2026 03:02:41 GMT"
+    "pubDate": "Wed, 30 Dec 2026 01:00:25 GMT"
    },
    {
-    "title": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZNFBTOTExeFhLWmVrSnh6T2prakVTWHVhYV9KdVV5SEY4NjRZa3VzSzl2SVkySzZ5eEwxMWFiSF94TWIxUF9PNU5qRDVaNFhSSDBoRmFpNHJnWXpqeHlNazdlNmNTRFk?oc=5",
-    "source": "뉴스1",
-    "pubDate": "Tue, 29 Dec 2026 20:37:39 GMT"
+    "title": "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제]",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QTm80cmJRVmJ1TU5FZXdvbWVuV0N2OTA3b25KVFl1LW1yTHA3SkhieDctX3ZkOFZhM1NPdlYzcG1hdnB0LU4xZzJSQjFoVUI4MWhsaS1ka2FJcmY0VFNUNjVyb1lSNklYYUNBcVFnWVRvLXFQWFE?oc=5",
+    "source": "YTN",
+    "pubDate": "Tue, 29 Dec 2026 22:27:00 GMT"
+   },
+   {
+    "title": "美국채 10년물 금리 5.1% 터치…국채입찰도 부진",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsWmliU2w4alMtSmtOcjBtemhWZFhQbG84UkFtS1I1NVNiY284aVZqcjAzV2tyQlZ2MXNnNEY0V0dqME9XTUtSc05mQldpM1pIZHRsV2xpc2lmVGPSAWBBVV95cUxOMnh1R192ZldYRDJ5SERreGpSWlctRTBzVW1qRjNLUVBpeEpzZFgzbEdueVNieF9yd1JEa0cyb2wxd3JiVTlNMFp1NHM0eEtmbHBhV0puUERjYnAxZGtYbDc?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 29 Dec 2026 23:33:29 GMT"
+   },
+   {
+    "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnNIVHU5MktselY4YUhULXlrUVdhbk9OYy04WWNySXFmdFVROV8tSlVyQm5uNnNUZnFPS1ZHZHhWeC1JMTBjZHRPZFVCUHZKWWZvMmZsQTZZXzk0LUR5ZVFxYmNFQjQ0LXQzQThhdEU?oc=5",
+    "source": "연합인포맥스",
+    "pubDate": "Tue, 29 Dec 2026 21:38:58 GMT"
+   },
+   {
+    "title": "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZVkc1R0RQQjFRNkdjZ21rNmJkbUJ3YVNVeVlBVUgxdUJocEl4aWd5Q1pqa1o3NURhRHBqWndqS0Z2ZVZiQ1ZsR3lWLVF4V3dwWEJtQ2VCeC0tUlXSAWBBVV95cUxPcFVrWVY2UERhc25XX3IxSEd3NUNRdDJIdnVoTWluelQ3dzhqR0xkaFZiM2ZiWlZMa1RXQVo5Mk9NcldrNEMxYXM5alp6UXJHX2lTMmUxWFFZNjNqN29FTTY?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 01:28:50 GMT"
+   },
+   {
+    "title": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5",
+    "source": "연합인포맥스",
+    "pubDate": "Wed, 30 Dec 2026 01:20:58 GMT"
+   },
+   {
+    "title": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpRUgxU1FubWVrV3Y2LThFdTdELUxGdEl4ZjZtdzlMenFqR1U3dml0bWpOZEcwWFF2MkFnVDRNWjFHbEwza1pIUGVYNV9vSURxaW1JekV1R0JIQ1HSAWBBVV95cUxOVFdaeWJ1TkZXc2UyYzRRNG5DZW10MHBwM3h4VE9WdTZQRl9rNzE5bm9USWZYYXl1UG92QUpfcTFSX2xPaDF2bWRMWmdKOXNxYzNLS1pMZE93MUtlVnIzekM?oc=5",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 29 Dec 2026 21:18:42 GMT"
    }
   ]
  },
@@ -412,12 +424,12 @@
    "shortage": true
   },
   "ai": {
-   "count": 5,
+   "count": 10,
    "target": 10,
    "shortage": false
   },
   "crypto": {
-   "count": 8,
+   "count": 5,
    "target": 8,
    "shortage": false
   },
@@ -429,257 +441,23 @@
  },
  "events": [
   {
-   "id": "evt-world-gxnm7w",
-   "category": "world",
-   "headline": "말뿐인 중·러, 거침없는 트럼프...한반도 파장은?",
+   "id": "evt-korea-1d0hc9m",
+   "category": "korea",
+   "headline": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
    "status": "new",
    "articles": [
     {
-     "title": "말뿐인 중·러, 거침없는 트럼프...한반도 파장은?",
-     "source": "YTN",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Lb1ByQXg1S0VxUGFrdGRNLW94bzVmUWtXYjZVTmhtNnNGQlB1MVFQaDB5NUt3dFo1aXpXdWhvMnlNZzlnWHZTNmZ0d3VBRG5HSHE1WFBEcmhVa0NmclE?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 16:11:00 GMT"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "말뿐인 중·러, 거침없는 트럼프...한반도 파장은?",
-    "whatHappened": "말뿐인 중·러, 거침없는 트럼프...한반도 파장은?",
-    "confirmedFacts": [
-     "말뿐인 중·러, 거침없는 트럼프...한반도 파장은? (YTN)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-45h",
-   "category": "korea",
-   "headline": "[코스피·코스닥 전 거래일(29일) 주요공시]",
-   "status": "developing",
-   "articles": [
-    {
-     "title": "[코스피·코스닥 전 거래일(29일) 주요공시]",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229173000008",
-     "publishedAt": "Wed, 30 Dec 2026 06:05:00 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "[코스피·코스닥 전 거래일(29일) 주요공시]",
-    "whatHappened": "[코스피·코스닥 전 거래일(29일) 주요공시]",
-    "confirmedFacts": [
-     "[코스피·코스닥 전 거래일(29일) 주요공시] (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-r4err1",
-   "category": "korea",
-   "headline": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
-   "status": "new",
-   "articles": [
-    {
-     "title": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UTBkd1Z0Q1o5MWJ6WnQ2bjRlQlBJa1J5RTI1UzhVcUxCeE1GMHphYzN1dzRwOW1KQXRpR0k4cnVMd2wwaVlNbWpKTjM0YVFtUjBtbER1QlNwRWPSAWBBVV95cUxPSTFRUWRxRTk0WmtyWWlZckE1T2NIeHJJcnlPVzdLMDNPa2UwakZNMEFxcXRtT2V6MHNuNXNnZDlmZDJsZjIwYkxlWjd2YzJnX2ZlZHJrUEVuSzJ6WmlIeks?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 11:00:01 GMT"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
-    "whatHappened": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
-    "confirmedFacts": [
-     "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-hipk",
-   "category": "korea",
-   "headline": "제주 늦은 오후부터 비…새해 첫날 강추위에 많은 눈",
-   "status": "new",
-   "articles": [
-    {
-     "title": "제주 늦은 오후부터 비…새해 첫날 강추위에 많은 눈",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261230008500056",
-     "publishedAt": "Wed, 30 Dec 2026 06:03:48 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "제주 늦은 오후부터 비…새해 첫날 강추위에 많은 눈",
-    "whatHappened": "제주 늦은 오후부터 비…새해 첫날 강추위에 많은 눈",
-    "confirmedFacts": [
-     "제주 늦은 오후부터 비…새해 첫날 강추위에 많은 눈 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-16ufguo",
-   "category": "korea",
-   "headline": "만성폐쇄성폐질환 진료비 1천600억원 돌파…10년 새 44%↑",
-   "status": "new",
-   "articles": [
-    {
-     "title": "만성폐쇄성폐질환 진료비 1천600억원 돌파…10년 새 44%↑",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229160200530",
-     "publishedAt": "Wed, 30 Dec 2026 06:01:03 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "만성폐쇄성폐질환 진료비 1천600억원 돌파…10년 새 44%↑",
-    "whatHappened": "만성폐쇄성폐질환 진료비 1천600억원 돌파…10년 새 44%↑",
-    "confirmedFacts": [
-     "만성폐쇄성폐질환 진료비 1천600억원 돌파…10년 새 44%↑ (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-hrpq39",
-   "category": "korea",
-   "headline": "'카드가 왔어요' 전화로 시작된 사기…전북서 작년 313억원 피해",
-   "status": "new",
-   "articles": [
-    {
-     "title": "'카드가 왔어요' 전화로 시작된 사기…전북서 작년 313억원 피해",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229066300055",
-     "publishedAt": "Wed, 30 Dec 2026 06:01:00 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "'카드가 왔어요' 전화로 시작된 사기…전북서 작년 313억원 피해",
-    "whatHappened": "'카드가 왔어요' 전화로 시작된 사기…전북서 작년 313억원 피해",
-    "confirmedFacts": [
-     "'카드가 왔어요' 전화로 시작된 사기…전북서 작년 313억원 피해 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-2p9uz1",
-   "category": "korea",
-   "headline": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
-   "status": "new",
-   "articles": [
-    {
-     "title": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
+     "title": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
      "source": "연합뉴스TV",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51TEs2c2tSZ1AxUjliTWFYTHV3VkRLbWpsQW5jeEJwQU9SWjJCU2RSMmtPRXFObnlfb3c4RnBaUjk3MVdnMWhRWER4ckRSSnc5Unpvcjg0SzI5YTZkZllvNk5DcUNYVDQ?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 10:51:00 GMT"
-    },
-    {
-     "title": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
-     "source": "연합뉴스TV",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51TEs2c2tSZ1AxUjliTWFYTHV3VkRLbWpsQW5jeEJwQU9SWjJCU2RSMmtPRXFObnlfb3c4RnBaUjk3MVdnMWhRWER4ckRSSnc5Unpvcjg0SzI5YTZkZllvNk5DcUNYVDQ?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 10:51:00 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KeWhjYnY2a0Y5QkxacWJsOWdCcWZ5STh4VEdDZ1NqNDROd3I5dUI0YTJndi1IcC1sQ0lneWcyWUxNRUtaWC1WVV83bk9maDJWdzFiQUtvellkZzZFVUY5dE9mN1cxOUU?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 23:01:00 GMT"
     }
    ],
-   "importanceScore": 28,
+   "importanceScore": 38,
    "importanceReasons": [
     "한국 관련",
+    "안보 관련",
     "최신 보도"
    ],
    "confidence": "low",
@@ -687,11 +465,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
-    "whatHappened": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
+    "headline": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
+    "whatHappened": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
     "confirmedFacts": [
-     "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹 (연합뉴스TV)",
-     "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹 (연합뉴스TV)"
+     "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\" (연합뉴스TV)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -700,374 +477,25 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-korea-qsdula",
-   "category": "korea",
-   "headline": "세계청년대회 특별전 개최 협력…서울시-천주교 서울대교구 맞손",
-   "status": "new",
-   "articles": [
-    {
-     "title": "세계청년대회 특별전 개최 협력…서울시-천주교 서울대교구 맞손",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229144000004",
-     "publishedAt": "Wed, 30 Dec 2026 06:00:08 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "세계청년대회 특별전 개최 협력…서울시-천주교 서울대교구 맞손",
-    "whatHappened": "세계청년대회 특별전 개최 협력…서울시-천주교 서울대교구 맞손",
-    "confirmedFacts": [
-     "세계청년대회 특별전 개최 협력…서울시-천주교 서울대교구 맞손 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-1nkcvfv",
-   "category": "korea",
-   "headline": "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓",
-   "status": "new",
-   "articles": [
-    {
-     "title": "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓",
-     "source": "YTN",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lWG4wUTlKWndlV2VTR1k4YVVUcjI4VzVyczNIMkNzTG5jRTNUOVd4VDNhRjkyRmpmR3U4cS1DRlE0NU14ZmpqQ3pOWkVtUGZkSDhPNHRnV3JMamtpbUE?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 19:14:00 GMT"
-    },
-    {
-     "title": "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓",
-     "source": "YTN",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lWG4wUTlKWndlV2VTR1k4YVVUcjI4VzVyczNIMkNzTG5jRTNUOVd4VDNhRjkyRmpmR3U4cS1DRlE0NU14ZmpqQ3pOWkVtUGZkSDhPNHRnV3JMamtpbUE?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 19:14:00 GMT"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓",
-    "whatHappened": "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓",
-    "confirmedFacts": [
-     "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓ (YTN)",
-     "뉴욕 증시 동반 하락세...쿠바 사태로 항공주 ↓ (YTN)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-125wzc4",
-   "category": "korea",
-   "headline": "서울시 '외로움안녕120' 누적상담 10만건…94% \"덜 외로워\"",
-   "status": "new",
-   "articles": [
-    {
-     "title": "서울시 '외로움안녕120' 누적상담 10만건…94% \"덜 외로워\"",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229147800004",
-     "publishedAt": "Wed, 30 Dec 2026 06:00:07 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "서울시 '외로움안녕120' 누적상담 10만건…94% \"덜 외로워\"",
-    "whatHappened": "서울시 '외로움안녕120' 누적상담 10만건…94% \"덜 외로워\"",
-    "confirmedFacts": [
-     "서울시 '외로움안녕120' 누적상담 10만건…94% \"덜 외로워\" (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-business-1j7xw1x",
+   "id": "evt-business-1yybnqz",
    "category": "business",
-   "headline": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
+   "headline": "[경제스냅] 김밥·콤부차 HS코드는?…관세청 'K-푸드 품목분류 가이드북'",
    "status": "new",
    "articles": [
     {
-     "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
+     "title": "[경제스냅] 김밥·콤부차 HS코드는?…관세청 'K-푸드 품목분류 가이드북'",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229163400004",
-     "publishedAt": "Wed, 30 Dec 2026 06:00:05 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261230073800002",
+     "publishedAt": "Wed, 30 Dec 2026 10:44:19 +0900"
     }
    ],
-   "importanceScore": 28,
+   "importanceScore": 36,
    "importanceReasons": [
     "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
-    "whatHappened": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
-    "confirmedFacts": [
-     "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-business-ulchvo",
-   "category": "business",
-   "headline": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
-   "status": "new",
-   "articles": [
-    {
-     "title": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229111000530",
-     "publishedAt": "Wed, 30 Dec 2026 06:00:04 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
-    "whatHappened": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
-    "confirmedFacts": [
-     "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-business-1x6cy5l",
-   "category": "business",
-   "headline": "눈·빙판길에 차 미끄러지며 ‘쾅’…사륜구동도 ‘속수무책’",
-   "status": "new",
-   "articles": [
-    {
-     "title": "눈·빙판길에 차 미끄러지며 ‘쾅’…사륜구동도 ‘속수무책’",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lM3R2b0FJVDVDbjJYamVaUHJXMUI3ZVp0eHhBOW1ZUHdNLUZjRW9hNFhmUVVHMGVXUjR4UGIza3RCa25lS3l6TTk3U2dMX2hpUGFnTHhxbmlnMkk?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 09:18:00 GMT"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "눈·빙판길에 차 미끄러지며 ‘쾅’…사륜구동도 ‘속수무책’",
-    "whatHappened": "눈·빙판길에 차 미끄러지며 ‘쾅’…사륜구동도 ‘속수무책’",
-    "confirmedFacts": [
-     "눈·빙판길에 차 미끄러지며 ‘쾅’…사륜구동도 ‘속수무책’ (KBS 뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-business-pv3mk8",
-   "category": "business",
-   "headline": "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승",
-   "status": "new",
-   "articles": [
-    {
-     "title": "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229158100002",
-     "publishedAt": "Wed, 30 Dec 2026 06:00:00 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승",
-    "whatHappened": "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승",
-    "confirmedFacts": [
-     "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-business-hcsxic",
-   "category": "business",
-   "headline": "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들",
-   "status": "new",
-   "articles": [
-    {
-     "title": "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229089200505",
-     "publishedAt": "Wed, 30 Dec 2026 05:50:00 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들",
-    "whatHappened": "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들",
-    "confirmedFacts": [
-     "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-business-12akh4g",
-   "category": "business",
-   "headline": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
-   "status": "new",
-   "articles": [
-    {
-     "title": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261229178300030",
-     "publishedAt": "Tue, 29 Dec 2026 20:09:03 +0900"
-    }
-   ],
-   "importanceScore": 28,
-   "importanceReasons": [
-    "한국 관련",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
-    "whatHappened": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
-    "confirmedFacts": [
-     "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-wealth-1mdv6iw",
-   "category": "wealth",
-   "headline": "시장 정상화 모색 1년…준공후 미분양·금리가 변수",
-   "status": "new",
-   "articles": [
-    {
-     "title": "시장 정상화 모색 1년…준공후 미분양·금리가 변수",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sV3BsZXMxc0dzazJqZDRtWDg3TDlSSUNzdS1MNkdzLVllTWVMelY4czRyT09NRmZ4NWVEVVdXM3lhMVNBWDBta180SkJQMnhlaWk5cHF3U3NfRXlwOUxVWDcyZnB6QQ?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 10:23:00 GMT"
-    }
-   ],
-   "importanceScore": 26,
-   "importanceReasons": [
     "경제 파급력",
     "최신 보도"
    ],
@@ -1076,87 +504,44 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "시장 정상화 모색 1년…준공후 미분양·금리가 변수",
-    "whatHappened": "시장 정상화 모색 1년…준공후 미분양·금리가 변수",
+    "headline": "[경제스냅] 김밥·콤부차 HS코드는?…관세청 'K-푸드 품목분류 가이드북'",
+    "whatHappened": "[경제스냅] 김밥·콤부차 HS코드는?…관세청 'K-푸드 품목분류 가이드북'",
     "confirmedFacts": [
-     "시장 정상화 모색 1년…준공후 미분양·금리가 변수 (KBS 뉴스)"
+     "[경제스냅] 김밥·콤부차 HS코드는?…관세청 'K-푸드 품목분류 가이드북' (연합뉴스)"
     ],
     "whyItMatters": [
-     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
+     "무역·제재 조치는 공급망과 기업 실적에 영향을 줄 가능성이 있습니다."
     ],
     "koreaImpact": [
-     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
+     "한국 수출 기업(반도체·자동차 등)의 판로·비용에 영향 가능성."
     ],
     "uncertainty": [
      "단일 출처 보도 단계 — 교차 확인 필요."
     ],
     "whatToWatch": [
-     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
+     "적용 시점·품목 범위·상대국 보복 조치 발표 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-wealth-wpc33u",
+   "id": "evt-wealth-tvk7q9",
    "category": "wealth",
-   "headline": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파",
+   "headline": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\"",
    "status": "new",
    "articles": [
     {
-     "title": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파",
-     "source": "뉴스1",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZNFBTOTExeFhLWmVrSnh6T2prakVTWHVhYV9KdVV5SEY4NjRZa3VzSzl2SVkySzZ5eEwxMWFiSF94TWIxUF9PNU5qRDVaNFhSSDBoRmFpNHJnWXpqeHlNazdlNmNTRFk?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 20:37:39 GMT"
-    }
-   ],
-   "importanceScore": 26,
-   "importanceReasons": [
-    "경제 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파",
-    "whatHappened": "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파",
-    "confirmedFacts": [
-     "미 국채금리 상승…연준 의사록 앞두고 10년물 5.06% 돌파 (뉴스1)"
-    ],
-    "whyItMatters": [
-     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [
-     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
-    ],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-ai-odysf7",
-   "category": "ai",
-   "headline": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
-   "status": "new",
-   "articles": [
-    {
-     "title": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
+     "title": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\"",
      "source": "연합인포맥스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCb2Y3ZkNqOHNxWG82RnNRR2JsWWJ5T3lZMW90WXREeUlja1NWRGIwaWd2Ymh1emU3TkNTWEstbVlTNU5GT2N5S2lpTEo5c0wzQmRXYzFUSUhEQVJOOVZhd2tnaHpwYjJkZndWSWptMzE?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 19:08:38 GMT"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVzZEc0QySHFwdDdoblpGMC01UTR5Q2I1UmU2YV9LSWhseWxadFpyclFIeFljajBocXlWVE9hY0xuY2FUa0tOT1pUbHBaN3Z3eVJCR25qdDdNSWk3R0h2M0ExU0NBNFhsVWJMWUdoWTU?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:00:25 GMT"
     }
    ],
-   "importanceScore": 24,
+   "importanceScore": 36,
    "importanceReasons": [
-    "기술 파급력",
+    "안보 관련",
+    "경제 파급력",
     "최신 보도"
    ],
    "confidence": "low",
@@ -1164,293 +549,204 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
-    "whatHappened": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
+    "headline": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\"",
+    "whatHappened": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\"",
     "confirmedFacts": [
-     "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출 (연합인포맥스)"
+     "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\" (연합인포맥스)"
     ],
     "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다.",
+     "군사적 긴장은 에너지 가격과 국제 정세 전반에 영향을 줄 가능성이 있습니다."
     ],
-    "koreaImpact": [],
+    "koreaImpact": [
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성.",
+     "유가·환율 경로로 한국 물가에 영향 가능성."
+    ],
     "uncertainty": [
      "단일 출처 보도 단계 — 교차 확인 필요."
     ],
     "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요.",
+     "휴전·협상 관련 후속 발표와 주변국 반응 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-ai-6xn7e9",
-   "category": "ai",
-   "headline": "[AI 내일] 조선소에서 데이터센터로",
-   "status": "new",
-   "articles": [
-    {
-     "title": "[AI 내일] 조선소에서 데이터센터로",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LeEJERms0dVIzdkU3US1PaGx2eGg2ck5fN1JfaVJkX0FpWFIyS3hCZ3hpQ092QU5LS0JnSWhGdzYyRWJBbWxpM00xMnY2MUhib29ZQzhlSzcxTXVER01TVlZ0R0I4QQ?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 11:21:00 GMT"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "[AI 내일] 조선소에서 데이터센터로",
-    "whatHappened": "[AI 내일] 조선소에서 데이터센터로",
-    "confirmedFacts": [
-     "[AI 내일] 조선소에서 데이터센터로 (KBS 뉴스)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-ai-1pt8i66",
-   "category": "ai",
-   "headline": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "status": "new",
-   "articles": [
-    {
-     "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-     "source": "Reuters",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 19:41:19 GMT"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-    "whatHappened": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-    "confirmedFacts": [
-     "Nvidia's grip on AI market loosens as Huang's troubles persist (Reuters)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-ai-kncewj",
-   "category": "ai",
-   "headline": "Google says hacker stole code of two Gemini AI models in data breach",
-   "status": "new",
-   "articles": [
-    {
-     "title": "Google says hacker stole code of two Gemini AI models in data breach",
-     "source": "Reuters",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 18:53:10 GMT"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "Google says hacker stole code of two Gemini AI models in data breach",
-    "whatHappened": "Google says hacker stole code of two Gemini AI models in data breach",
-    "confirmedFacts": [
-     "Google says hacker stole code of two Gemini AI models in data breach (Reuters)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-ai-uzahdt",
-   "category": "ai",
-   "headline": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-   "status": "new",
-   "articles": [
-    {
-     "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-     "source": "Reuters",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 16:03:54 GMT"
-    }
-   ],
-   "importanceScore": 24,
-   "importanceReasons": [
-    "기술 파급력",
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-    "whatHappened": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-    "confirmedFacts": [
-     "AI trade faces tougher test as investors seek winners beyond tech in 2027 (Reuters)"
-    ],
-    "whyItMatters": [
-     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-korea-ijkzv1",
+   "id": "evt-korea-16vty7u",
    "category": "korea",
-   "headline": "내년에도 ’3대 별똥별 쇼’…새해 주목할 천문 현상은?",
+   "headline": "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\"",
    "status": "new",
    "articles": [
     {
-     "title": "내년에도 ’3대 별똥별 쇼’…새해 주목할 천문 현상은?",
-     "source": "연합뉴스TV",
+     "title": "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\"",
+     "source": "연합인포맥스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUOFRyako4d0oxZkF3a3FpN2psUDBRejdKeHpqdzRPeDgwV0hjQTk5LW1yVEhDc1YzRXU0bXdlX2hKaXBwN2dKcTB2ZkV6aHBIOV9xRW1mMlhJcm9oUTZwMGE4OWdwcnM?oc=5",
-     "publishedAt": "Mon, 28 Dec 2026 23:40:00 GMT"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZNU1uQ29mM1J6LXdaWjg0WDlyN3hxM2ttS3J0bVJFN0NjYVdCdWJyOHR0TjNDTHlVNG1mM0I3NUtZcGFudE9kazRsQ2NsVXp4b2t6SFQ2U0FYdzhFeVpGUWdremM0aXpIZ3AxZkNYbFA?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 23:19:22 GMT"
+    },
+    {
+     "title": "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\"",
+     "source": "연합인포맥스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZNU1uQ29mM1J6LXdaWjg0WDlyN3hxM2ttS3J0bVJFN0NjYVdCdWJyOHR0TjNDTHlVNG1mM0I3NUtZcGFudE9kazRsQ2NsVXp4b2t6SFQ2U0FYdzhFeVpGUWdremM0aXpIZ3AxZkNYbFA?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 23:19:22 GMT"
     }
    ],
-   "importanceScore": 22,
+   "importanceScore": 34,
    "importanceReasons": [
-    "한국 관련"
+    "한국 관련",
+    "기술 파급력",
+    "최신 보도"
    ],
    "confidence": "low",
    "confidenceReasons": [
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "내년에도 ’3대 별똥별 쇼’…새해 주목할 천문 현상은?",
-    "whatHappened": "내년에도 ’3대 별똥별 쇼’…새해 주목할 천문 현상은?",
+    "headline": "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\"",
+    "whatHappened": "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\"",
     "confirmedFacts": [
-     "내년에도 ’3대 별똥별 쇼’…새해 주목할 천문 현상은? (연합뉴스TV)"
+     "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\" (연합인포맥스)",
+     "키움證 \"변동성 부담 줄어든 韓증시…반도체 비중 축소 지양\" (연합인포맥스)"
     ],
-    "whyItMatters": [],
-    "koreaImpact": [],
+    "whyItMatters": [
+     "반도체 산업 변화는 글로벌 기술 공급망의 핵심 변수입니다."
+    ],
+    "koreaImpact": [
+     "한국 반도체 기업 실적·수출 비중에 직접 영향 가능성."
+    ],
     "uncertainty": [
      "단일 출처 보도 단계 — 교차 확인 필요."
     ],
-    "whatToWatch": []
+    "whatToWatch": [
+     "주요 기업 실적 발표와 각국 보조금·규제 정책 확인 필요."
+    ]
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-business-uphkcx",
-   "category": "business",
-   "headline": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
+   "id": "evt-wealth-1i6jaj",
+   "category": "wealth",
+   "headline": "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합)",
    "status": "new",
    "articles": [
     {
-     "title": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
-     "source": "YTN",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CU05qSlc0V3hXWHNKZ0N6Q2JvYklSNDVablhmczMwMUNIUVNYQUtkTm9LLUdZYVNlOXdXUjBvN2ExcVA4Y243eXlfOWZRRFIwbWFGSENjdVJsQzViTlZXWXlZYmdjZmF0VFBmRE5WUQ?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 00:02:00 GMT"
-    }
-   ],
-   "importanceScore": 22,
-   "importanceReasons": [
-    "한국 관련"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
-    "whatHappened": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
-    "confirmedFacts": [
-     "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\" (YTN)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-business-bzm7xi",
-   "category": "business",
-   "headline": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
-   "status": "new",
-   "articles": [
-    {
-     "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+     "title": "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합)",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5",
-     "publishedAt": "Sun, 27 Dec 2026 23:39:54 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX1liQmh3dGplSWhXdFByMUFic1lrcXlMVjEzZnBqNmU4aVIyVTdzOVdGVWRSUG5wMmpyRVgxdllOWFE1eVI5bnZBVThWaUpHUzJnRFhyRmFrelHSAWBBVV95cUxQTVZIb3k3VlUySVQ2LUlFa0d0TzRCQndJdFlleGNiQnB2MFdTc2JQM1Z0bjZwQzh4N0kwbUY5alFSNmE0ekh2a2pJMjBxQ1dKdi1KQmxJQ0hDTTZqZ3ZOYlQ?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 23:19:18 GMT"
     }
    ],
-   "importanceScore": 22,
+   "importanceScore": 32,
    "importanceReasons": [
-    "한국 관련"
+    "경제 파급력",
+    "기술 파급력",
+    "최신 보도"
    ],
    "confidence": "low",
    "confidenceReasons": [
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
-    "whatHappened": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+    "headline": "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합)",
+    "whatHappened": "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합)",
     "confirmedFacts": [
-     "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상 (연합뉴스)"
+     "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합) (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다.",
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
+    ],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요.",
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-wealth-mjd55l",
+   "category": "wealth",
+   "headline": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락",
+   "status": "new",
+   "articles": [
+    {
+     "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락",
+     "source": "연합인포맥스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnNIVHU5MktselY4YUhULXlrUVdhbk9OYy04WWNySXFmdFVROV8tSlVyQm5uNnNUZnFPS1ZHZHhWeC1JMTBjZHRPZFVCUHZKWWZvMmZsQTZZXzk0LUR5ZVFxYmNFQjQ0LXQzQThhdEU?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 21:38:58 GMT"
+    }
+   ],
+   "importanceScore": 32,
+   "importanceReasons": [
+    "경제 파급력",
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락",
+    "whatHappened": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락",
+    "confirmedFacts": [
+     "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 (연합인포맥스)"
+    ],
+    "whyItMatters": [
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다.",
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
+    ],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요.",
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-world-1ly4qxh",
+   "category": "world",
+   "headline": "美 \"적 우주위협 '파괴' 준비\"…달 주변까지 군사임무 확대",
+   "status": "new",
+   "articles": [
+    {
+     "title": "美 \"적 우주위협 '파괴' 준비\"…달 주변까지 군사임무 확대",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230066900009",
+     "publishedAt": "Wed, 30 Dec 2026 10:47:35 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "안보 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "美 \"적 우주위협 '파괴' 준비\"…달 주변까지 군사임무 확대",
+    "whatHappened": "美 \"적 우주위협 '파괴' 준비\"…달 주변까지 군사임무 확대",
+    "confirmedFacts": [
+     "美 \"적 우주위협 '파괴' 준비\"…달 주변까지 군사임무 확대 (연합뉴스)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1459,20 +755,1189 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-crypto-1tula0p",
-   "category": "crypto",
-   "headline": "미국 쿠바 공습에 떨어진 비트코인, 낙폭 만회",
-   "status": "developing",
+   "id": "evt-korea-yzrmz5",
+   "category": "korea",
+   "headline": "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+   "status": "new",
    "articles": [
     {
-     "title": "미국 쿠바 공습에 떨어진 비트코인, 낙폭 만회",
+     "title": "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230068900054",
+     "publishedAt": "Wed, 30 Dec 2026 10:46:14 +0900"
+    },
+    {
+     "title": "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230068900054",
+     "publishedAt": "Wed, 30 Dec 2026 10:46:14 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+    "whatHappened": "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+    "confirmedFacts": [
+     "한전KPS 사장, 취임 당일 고위직 인사 번복 논란 (연합뉴스)",
+     "한전KPS 사장, 취임 당일 고위직 인사 번복 논란 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-korea-wdhdit",
+   "category": "korea",
+   "headline": "불법촬영 피의자 잡는데 도움…서울 지하철경찰대, 시민 3명 표창",
+   "status": "new",
+   "articles": [
+    {
+     "title": "불법촬영 피의자 잡는데 도움…서울 지하철경찰대, 시민 3명 표창",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230073900004",
+     "publishedAt": "Wed, 30 Dec 2026 10:46:05 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "불법촬영 피의자 잡는데 도움…서울 지하철경찰대, 시민 3명 표창",
+    "whatHappened": "불법촬영 피의자 잡는데 도움…서울 지하철경찰대, 시민 3명 표창",
+    "confirmedFacts": [
+     "불법촬영 피의자 잡는데 도움…서울 지하철경찰대, 시민 3명 표창 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-korea-2uocbl",
+   "category": "korea",
+   "headline": "고려아연, UNIST와 호주산 그린수소 국내 도입 최적화 기술개발",
+   "status": "new",
+   "articles": [
+    {
+     "title": "고려아연, UNIST와 호주산 그린수소 국내 도입 최적화 기술개발",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230068300003",
+     "publishedAt": "Wed, 30 Dec 2026 10:45:57 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "고려아연, UNIST와 호주산 그린수소 국내 도입 최적화 기술개발",
+    "whatHappened": "고려아연, UNIST와 호주산 그린수소 국내 도입 최적화 기술개발",
+    "confirmedFacts": [
+     "고려아연, UNIST와 호주산 그린수소 국내 도입 최적화 기술개발 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-korea-19wnsr4",
+   "category": "korea",
+   "headline": "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시",
+   "status": "new",
+   "articles": [
+    {
+     "title": "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230061000030",
+     "publishedAt": "Wed, 30 Dec 2026 10:45:35 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시",
+    "whatHappened": "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시",
+    "confirmedFacts": [
+     "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-korea-fyhpts",
+   "category": "korea",
+   "headline": "[신년사] 김희수 경북도의회 의장 \"지역경제 회복·민생안정 최우선\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "[신년사] 김희수 경북도의회 의장 \"지역경제 회복·민생안정 최우선\"",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230074700053",
+     "publishedAt": "Wed, 30 Dec 2026 10:45:27 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "[신년사] 김희수 경북도의회 의장 \"지역경제 회복·민생안정 최우선\"",
+    "whatHappened": "[신년사] 김희수 경북도의회 의장 \"지역경제 회복·민생안정 최우선\"",
+    "confirmedFacts": [
+     "[신년사] 김희수 경북도의회 의장 \"지역경제 회복·민생안정 최우선\" (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-korea-1qgbsn1",
+   "category": "korea",
+   "headline": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+   "status": "new",
+   "articles": [
+    {
+     "title": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230073700062",
+     "publishedAt": "Wed, 30 Dec 2026 10:44:33 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+    "whatHappened": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+    "confirmedFacts": [
+     "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-korea-1d2uzzc",
+   "category": "korea",
+   "headline": "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수",
+   "status": "new",
+   "articles": [
+    {
+     "title": "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수",
      "source": "연합뉴스TV",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QajJQWVREZHZxb2E0Zmt1c3NxUXRXeVZFT3Zhc0N4aWxJMGZKZWtQWEJHSFFRZEtFaHpVbmt5U0xyd1FlSFlXX3VXTzlIVm45SXU5N2xjbjRsMUhTcGU5MGRWaVI1bEE?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 04:15:00 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iQmZGVWxwWDJrRGhjOXZSZmJxbVExX0loamhCaE1icEhjQl84ZlhJcWNnSTJhZ0d2SUZtcUluWnQ3YnNYblN5US13VjN4VzY3TGpTWThWbEg1NlJ0YnFJV0hJbFE0Ums?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 21:18:00 GMT"
+    },
+    {
+     "title": "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수",
+     "source": "연합뉴스TV",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iQmZGVWxwWDJrRGhjOXZSZmJxbVExX0loamhCaE1icEhjQl84ZlhJcWNnSTJhZ0d2SUZtcUluWnQ3YnNYblN5US13VjN4VzY3TGpTWThWbEg1NlJ0YnFJV0hJbFE0Ums?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 21:18:00 GMT"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수",
+    "whatHappened": "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수",
+    "confirmedFacts": [
+     "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수 (연합뉴스TV)",
+     "구글, 성탄절 해킹에 ’제미나이 4’ 코드 유출…FBI 수사 착수 (연합뉴스TV)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-business-q77hi3",
+   "category": "business",
+   "headline": "희토류 위력 약화?...중 \"의약품 원료·변압기가 더 강력한 보복 카드\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "희토류 위력 약화?...중 \"의약품 원료·변압기가 더 강력한 보복 카드\"",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zb1dMWm50QUxvcXlaQ3h6MUs2S0ZOdUJXN3o3MzBORWJjUU43WERrSmIwcFM4Z1RiTk03OE5QdzdBN3BaQ1l5UnQ0SjhlblRIcjRDSWVSalA5TDZwbDhwbGp3YWJHSVNWbUZUcVl6cW1QMWNoQ1E?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:06:00 GMT"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "희토류 위력 약화?...중 \"의약품 원료·변압기가 더 강력한 보복 카드\"",
+    "whatHappened": "희토류 위력 약화?...중 \"의약품 원료·변압기가 더 강력한 보복 카드\"",
+    "confirmedFacts": [
+     "희토류 위력 약화?...중 \"의약품 원료·변압기가 더 강력한 보복 카드\" (YTN)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-business-1ufjzkh",
+   "category": "business",
+   "headline": "\"누구나 금융서비스 이용할 권리\"…금융기본권 법제화 제언",
+   "status": "new",
+   "articles": [
+    {
+     "title": "\"누구나 금융서비스 이용할 권리\"…금융기본권 법제화 제언",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230069100002",
+     "publishedAt": "Wed, 30 Dec 2026 10:44:03 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "\"누구나 금융서비스 이용할 권리\"…금융기본권 법제화 제언",
+    "whatHappened": "\"누구나 금융서비스 이용할 권리\"…금융기본권 법제화 제언",
+    "confirmedFacts": [
+     "\"누구나 금융서비스 이용할 권리\"…금융기본권 법제화 제언 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-business-j48lb8",
+   "category": "business",
+   "headline": "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 증가",
+   "status": "new",
+   "articles": [
+    {
+     "title": "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 증가",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230039600030",
+     "publishedAt": "Wed, 30 Dec 2026 10:41:51 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 증가",
+    "whatHappened": "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 증가",
+    "confirmedFacts": [
+     "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 증가 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-business-fvlyl5",
+   "category": "business",
+   "headline": "[인사] 보험개발원",
+   "status": "new",
+   "articles": [
+    {
+     "title": "[인사] 보험개발원",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230072800002",
+     "publishedAt": "Wed, 30 Dec 2026 10:41:16 +0900"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "[인사] 보험개발원",
+    "whatHappened": "[인사] 보험개발원",
+    "confirmedFacts": [
+     "[인사] 보험개발원 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-wealth-svs2jc",
+   "category": "wealth",
+   "headline": "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유",
+   "status": "new",
+   "articles": [
+    {
+     "title": "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZVkc1R0RQQjFRNkdjZ21rNmJkbUJ3YVNVeVlBVUgxdUJocEl4aWd5Q1pqa1o3NURhRHBqWndqS0Z2ZVZiQ1ZsR3lWLVF4V3dwWEJtQ2VCeC0tUlXSAWBBVV95cUxPcFVrWVY2UERhc25XX3IxSEd3NUNRdDJIdnVoTWluelQ3dzhqR0xkaFZiM2ZiWlZMa1RXQVo5Mk9NcldrNEMxYXM5alp6UXJHX2lTMmUxWFFZNjNqN29FTTY?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:28:50 GMT"
+    }
+   ],
+   "importanceScore": 28,
+   "importanceReasons": [
+    "한국 관련",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유",
+    "whatHappened": "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유",
+    "confirmedFacts": [
+     "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-crypto-1cli6xz",
+   "category": "crypto",
+   "headline": "비트코인, FOMC 의사록 공개 앞두고 하락…국채금리 상승에 흔들[코인브리핑]",
+   "status": "new",
+   "articles": [
+    {
+     "title": "비트코인, FOMC 의사록 공개 앞두고 하락…국채금리 상승에 흔들[코인브리핑]",
+     "source": "뉴스1",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ekc4ekVQTUprMzY5ODZQRk85eVVSazdxSjduLWVwMWlvMzNYSmlhNFpjbEk4ak8tUndwbmNKUWV5Rnp6UFVnMGw2WktWbUZaWnV0MUVXLXNZc2E1b25CTW9PQk1CZw?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:35:15 GMT"
+    }
+   ],
+   "importanceScore": 26,
+   "importanceReasons": [
+    "경제 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "비트코인, FOMC 의사록 공개 앞두고 하락…국채금리 상승에 흔들[코인브리핑]",
+    "whatHappened": "비트코인, FOMC 의사록 공개 앞두고 하락…국채금리 상승에 흔들[코인브리핑]",
+    "confirmedFacts": [
+     "비트코인, FOMC 의사록 공개 앞두고 하락…국채금리 상승에 흔들[코인브리핑] (뉴스1)"
+    ],
+    "whyItMatters": [
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
+    ],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-crypto-1svcdk8",
+   "category": "crypto",
+   "headline": "비트코인, 美 국채금리 상승·규제 불안에 약세…6400만원대 등락",
+   "status": "new",
+   "articles": [
+    {
+     "title": "비트코인, 美 국채금리 상승·규제 불안에 약세…6400만원대 등락",
+     "source": "뉴시스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NM2xHc1NCOGwxZGk4Wk9oQVY3M3dEZHhHQ0dVaGUzNVlESTB5UkpoMEZHQ1BxLTh3dDF2RVN4OXZvZTJyd0dTdkZ4Tk9lZzcwNzNaSjhWVFBYMlZsWTc2N9IBeEFVX3lxTE9qaklpdjNvREVwTExxV29tQ0dUdEZLUlZFdnY4cmMyNWhFTzdkaXZfZWdwMkFnVWVFcU95b3RiX3drQUlHdWtFQWlTZGVjYlBKMkxDNDA5OWtfOWZNTmFtR1N4RmxUbndndzM1X2R3RUxSNjZxSm5zcQ?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 23:43:03 GMT"
+    }
+   ],
+   "importanceScore": 26,
+   "importanceReasons": [
+    "경제 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "비트코인, 美 국채금리 상승·규제 불안에 약세…6400만원대 등락",
+    "whatHappened": "비트코인, 美 국채금리 상승·규제 불안에 약세…6400만원대 등락",
+    "confirmedFacts": [
+     "비트코인, 美 국채금리 상승·규제 불안에 약세…6400만원대 등락 (뉴시스)"
+    ],
+    "whyItMatters": [
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
+    ],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-wealth-1r4yjve",
+   "category": "wealth",
+   "headline": "美국채 10년물 금리 5.1% 터치…국채입찰도 부진",
+   "status": "new",
+   "articles": [
+    {
+     "title": "美국채 10년물 금리 5.1% 터치…국채입찰도 부진",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsWmliU2w4alMtSmtOcjBtemhWZFhQbG84UkFtS1I1NVNiY284aVZqcjAzV2tyQlZ2MXNnNEY0V0dqME9XTUtSc05mQldpM1pIZHRsV2xpc2lmVGPSAWBBVV95cUxOMnh1R192ZldYRDJ5SERreGpSWlctRTBzVW1qRjNLUVBpeEpzZFgzbEdueVNieF9yd1JEa0cyb2wxd3JiVTlNMFp1NHM0eEtmbHBhV0puUERjYnAxZGtYbDc?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 23:33:29 GMT"
+    }
+   ],
+   "importanceScore": 26,
+   "importanceReasons": [
+    "경제 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "美국채 10년물 금리 5.1% 터치…국채입찰도 부진",
+    "whatHappened": "美국채 10년물 금리 5.1% 터치…국채입찰도 부진",
+    "confirmedFacts": [
+     "美국채 10년물 금리 5.1% 터치…국채입찰도 부진 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
+    ],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-wealth-w5n4xy",
+   "category": "wealth",
+   "headline": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
+     "source": "연합인포맥스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:20:58 GMT"
+    }
+   ],
+   "importanceScore": 26,
+   "importanceReasons": [
+    "경제 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
+    "whatHappened": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
+    "confirmedFacts": [
+     "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\" (연합인포맥스)"
+    ],
+    "whyItMatters": [
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
+    ],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-wealth-twjgg",
+   "category": "wealth",
+   "headline": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+   "status": "new",
+   "articles": [
+    {
+     "title": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpRUgxU1FubWVrV3Y2LThFdTdELUxGdEl4ZjZtdzlMenFqR1U3dml0bWpOZEcwWFF2MkFnVDRNWjFHbEwza1pIUGVYNV9vSURxaW1JekV1R0JIQ1HSAWBBVV95cUxOVFdaeWJ1TkZXc2UyYzRRNG5DZW10MHBwM3h4VE9WdTZQRl9rNzE5bm9USWZYYXl1UG92QUpfcTFSX2xPaDF2bWRMWmdKOXNxYzNLS1pMZE93MUtlVnIzekM?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 21:18:42 GMT"
+    }
+   ],
+   "importanceScore": 26,
+   "importanceReasons": [
+    "경제 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+    "whatHappened": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+    "confirmedFacts": [
+     "美 국채금리 상승·기술주 약세…나스닥 0.6%↓ (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [
+     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
+    ],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-world-1tk29ad",
+   "category": "world",
+   "headline": "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\"",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230050200091",
+     "publishedAt": "Wed, 30 Dec 2026 10:11:57 +0900"
+    },
+    {
+     "title": "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\"",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqZVJ3eDVmb2ZYTHBicDNleGM4TnE3ay15MXM3YUttUmphSnhZUWVTZklvUEFkdkR3emRFVlFBR2ZuejNkNEJnbUlOcmJqTFBaTHIwNTVkZUxzcEHSAWBBVV95cUxPYWVEREN6dE56TFptVWtRYmxXTWtVVExfQ2VnRU5na3hXNkZWYlN6b1N6dW05WmVLWnhZcEhWNUNZZDF2QTVuNWhHQjU3dkxHbjR5Z3RMMkd6ZjQtYmluTUI?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:11:57 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\"",
+    "whatHappened": "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\"",
+    "confirmedFacts": [
+     "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\" (연합뉴스)",
+     "메타 AI 수장 \"인간은 저능…빅테크는 인류 골수 흡입하는 빨대\" (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-tech-16202ax",
+   "category": "tech",
+   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+   "status": "new",
+   "articles": [
+    {
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "source": "BBC",
+     "sourceType": "public",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "Wed, 30 Dec 2026 01:21:01 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+    "whatHappened": "Google says cutting-edge AI code stolen in Christmas hack",
+    "confirmedFacts": [
+     "Google says cutting-edge AI code stolen in Christmas hack (BBC)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-l2u857",
+   "category": "ai",
+   "headline": "호반그룹, 아파트 단지내 'AI 조리 로봇' 시범 운영",
+   "status": "new",
+   "articles": [
+    {
+     "title": "호반그룹, 아파트 단지내 'AI 조리 로봇' 시범 운영",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DOWhIR3I2S1JRSVZqU0tyeWJzN0ZTWkxtanFLaUdyUTZEVHJBak5qZVVVSW1KNFR6aVV2NkRuRENXM0VZSU9XZHdHSFNYZW5zWTN1bWxkTmFLOW_SAWBBVV95cUxPaU5fazVZeE9OU0gtMFBLZ3lORmFYZWhaSXJuVThGTk94QlNnc1JvNHp3VllnY0xGY05rN0o1clJUbjNEU3pReS1XT3JkSHp6eGNubEhaUnN5bjY0MHJQcjk?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 00:22:48 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "호반그룹, 아파트 단지내 'AI 조리 로봇' 시범 운영",
+    "whatHappened": "호반그룹, 아파트 단지내 'AI 조리 로봇' 시범 운영",
+    "confirmedFacts": [
+     "호반그룹, 아파트 단지내 'AI 조리 로봇' 시범 운영 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-1c6uvkg",
+   "category": "ai",
+   "headline": "CES 2027 혁신상 과학학습 AI ‘에어노바’ 1월 6일 출시…\"AI의 답변, 출처·근거도 확인\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "CES 2027 혁신상 과학학습 AI ‘에어노바’ 1월 6일 출시…\"AI의 답변, 출처·근거도 확인\"",
+     "source": "DongA Science",
+     "sourceType": "specialist",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBETFJpbDQ1ZzlDbWJFSlZQVk82aklQcVg1U0pUdzdYQktwS2pCMGt4c05HTVdDbHZqLW01MkFTRjdsV3VCV1Bub0R3alhhZ2RlN1RoQw?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "CES 2027 혁신상 과학학습 AI ‘에어노바’ 1월 6일 출시…\"AI의 답변, 출처·근거도 확인\"",
+    "whatHappened": "CES 2027 혁신상 과학학습 AI ‘에어노바’ 1월 6일 출시…\"AI의 답변, 출처·근거도 확인\"",
+    "confirmedFacts": [
+     "CES 2027 혁신상 과학학습 AI ‘에어노바’ 1월 6일 출시…\"AI의 답변, 출처·근거도 확인\" (DongA Science)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-c8w8kx",
+   "category": "ai",
+   "headline": "동해시 '스마트 AI 당직시스템' 도입…평일 야간·휴일 운영",
+   "status": "new",
+   "articles": [
+    {
+     "title": "동해시 '스마트 AI 당직시스템' 도입…평일 야간·휴일 운영",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wckp2NDhaR1Jqem1FSEhRN254cFRnSmEwRC16RHhqTC1HYUQzejdWVzVYU2VhYU9yaEhfSmhzYnQ1YUcwQTh6Mkc2aTJuLXhTOXRXQzFxVno2emvSAWBBVV95cUxPUmVGN0tjNkZWSmExamxOckF1RVREQUVDVXFYbXc0WnJBUVZGMEpSQ0NZUXRoeFRrWk9SekpQcHBDRDNIMHRvSEl4dmd2M0NwR1hQejZvVW14b3ZfX2x2ejI?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:30:15 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "동해시 '스마트 AI 당직시스템' 도입…평일 야간·휴일 운영",
+    "whatHappened": "동해시 '스마트 AI 당직시스템' 도입…평일 야간·휴일 운영",
+    "confirmedFacts": [
+     "동해시 '스마트 AI 당직시스템' 도입…평일 야간·휴일 운영 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-10on6bl",
+   "category": "ai",
+   "headline": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
+   "status": "new",
+   "articles": [
+    {
+     "title": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPclEwc1h6VGVXRlRsTXFDTjVpaFQ0bXZSTTFxVkZfZlpEUzBBeHpPNUZGcEtQZXdQM3dkb0xoS0hrUExhMzFQM3pnbHNHTFN6bjJLUVpwMXBCckHSAWBBVV95cUxOQjJhZWtUMUtTZVpKLTBKLXhMN0RjcWxEZHA1MVlMM3BnR1QzRjM4dHRZdU5ReU51ZkkySVU1amlEQXlHN1Y0WENWQllMUUF0RDgzZWxCV2p2c25nbUlKajg?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 23:20:56 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
+    "whatHappened": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
+    "confirmedFacts": [
+     "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-oh1wtx",
+   "category": "ai",
+   "headline": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLQWF4NWZmNThZaXBXN3poWTVveXgzdmdiOG41bldFMm5LM3VPRnhpMFBjbW5mOW5zSXdVOF9jOUZZTVROWW1uaU1XVV9keWE0VS1pZnB3SEtKWEXSAWBBVV95cUxNZlRFSlFPY1d0cWtmT2xrRHZER3I1cG5sVGdUYzlzblh5Ujl2dVRJd1N5VW8tX3llSWlJSE1jX0tkTWVLdVZkdGNBdFV2R3EwUzRyWnZiNUdYbWgxMVFOY2Q?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 00:40:17 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
+    "whatHappened": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
+    "confirmedFacts": [
+     "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\" (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-1p1sr3s",
+   "category": "ai",
+   "headline": "동원그룹, 사내 AI 경진대회…AI 직원 협업 우수사례 발굴",
+   "status": "new",
+   "articles": [
+    {
+     "title": "동원그룹, 사내 AI 경진대회…AI 직원 협업 우수사례 발굴",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ibGkzckx6QTV3YjdHY2I4R3NnVEZiWXZka05FNXVxMGxQZU41aDhabHR3NWpiQk0yUUZ5aHFRbHRvcTR1U1NUMnJmN3F5Y0RWcWhOVnZHUDdwam_SAWBBVV95cUxPYlRXaHREdlBwRTYwTjBNMDBsMzFuVFRqOEtpX2pyYnVwbkoxcjR1eTJfdHd1d2I0VjBlUUNSdHlpYjZtVXRqUUZ2aUt2TnNSQlU1UWd5TTlwaE5kM08xVjM?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 00:03:44 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "동원그룹, 사내 AI 경진대회…AI 직원 협업 우수사례 발굴",
+    "whatHappened": "동원그룹, 사내 AI 경진대회…AI 직원 협업 우수사례 발굴",
+    "confirmedFacts": [
+     "동원그룹, 사내 AI 경진대회…AI 직원 협업 우수사례 발굴 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-1gh7glc",
+   "category": "ai",
+   "headline": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리",
+   "status": "new",
+   "articles": [
+    {
+     "title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LVmEwVnpEb0l5S0JZVFZ2QzFpUkEyWjRfcnM1ZDJ5VmRqRUdkeVdVUjVUREU0SFA3OVVyb2IwWTg3NFg5MGF6SVpXbUozU1JqVTgtYTZfdmR4TUnSAWBBVV95cUxPdUVlRkZIeWQ0YzBCazR3UXd4aUlSRVB5MkdLQnU3UEtmZ2xKR0xucDA4ZlI5YWQ3WXNrTnhCZS1mc1NvRVB6dzFERVBuTEZBMmpOdWkwWndFa014S0V4MWY?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 00:55:05 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리",
+    "whatHappened": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리",
+    "confirmedFacts": [
+     "우리금융, AI로 내부통제 강화…142개 항목 통합 관리 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-8gflt7",
+   "category": "ai",
+   "headline": "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전",
+   "status": "new",
+   "articles": [
+    {
+     "title": "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BdlNuVmpoT0hWMmJkWDc3TnJKTzJhLVdVMDJfV1I2SHhCTF9pRjdVV0Q1NzQtZEhBcjAya1BYenZGUnNxMzhqSnRmNGFrdmZPRVY2X0lQOVcyUDTSAWBBVV95cUxORU8wNUtQaGhzTkc0Zk9SbzRSWl92Q2V4VnoyMmJGQkRSRzU2OGdLcnZhZGs0VEdFZzc4bmNpanlJRUFfSDdyb2g0TXIxeTM0YWZVLVpZeHlWYmEtUDBaQnc?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:00:01 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전",
+    "whatHappened": "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전",
+    "confirmedFacts": [
+     "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-ai-13qm8lp",
+   "category": "ai",
+   "headline": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+   "status": "new",
+   "articles": [
+    {
+     "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OMUkwNmd3X3NfTldNOGdrNV9LZ29xOHJEQTBrUjFQN3lNNl9SU0hENXNVZG5jc2RsZEFWdUtXek10a0gwSVQyY053Zk1RUGVQYUYxaTNOZVJUVVHSAWBBVV95cUxPajl6TlBQbVpZOFZfOHNhUzJmMWZHN29rdmhzcDBYOEo0bEx3S2YyTjk3ZnJzZXdOZG81Ul9XR3dRM0NxZnpFOFJKaG9QZTN3WXJZWkhnNjlSTzZ3b3hMYWI?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 01:00:00 GMT"
+    }
+   ],
+   "importanceScore": 24,
+   "importanceReasons": [
+    "기술 파급력",
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+    "whatHappened": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+    "confirmedFacts": [
+     "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동 (연합뉴스)"
+    ],
+    "whyItMatters": [
+     "AI 기술·정책 변화는 산업 구조와 일자리에 영향을 줄 가능성이 있습니다."
+    ],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": [
+     "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
+    ]
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-world-ivx1nz",
+   "category": "world",
+   "headline": "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망",
+   "status": "new",
+   "articles": [
+    {
+     "title": "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망",
+     "source": "뉴스1",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tU0ZJTVhsOVhBalQzdlg3cWQ0NXh5aUNaNVZnUFVjOUxQSWkyMGFKQVllRThMZlNiTWV6UnJpQlN3S0VxZTFzLXhxY3Y1cXQzdElN?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 13:15:31 GMT"
+    },
+    {
+     "title": "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망",
+     "source": "뉴스1",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tU0ZJTVhsOVhBalQzdlg3cWQ0NXh5aUNaNVZnUFVjOUxQSWkyMGFKQVllRThMZlNiTWV6UnJpQlN3S0VxZTFzLXhxY3Y1cXQzdElN?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 13:15:31 GMT"
     }
    ],
    "importanceScore": 22,
@@ -1484,10 +1949,11 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "미국 쿠바 공습에 떨어진 비트코인, 낙폭 만회",
-    "whatHappened": "미국 쿠바 공습에 떨어진 비트코인, 낙폭 만회",
+    "headline": "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망",
+    "whatHappened": "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망",
     "confirmedFacts": [
-     "미국 쿠바 공습에 떨어진 비트코인, 낙폭 만회 (연합뉴스TV)"
+     "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망 (뉴스1)",
+     "러, 새해 휴전 앞두고 우크라 공세 강화…최소 9명 사망 (뉴스1)"
     ],
     "whyItMatters": [
      "군사적 긴장은 에너지 가격과 국제 정세 전반에 영향을 줄 가능성이 있습니다."
@@ -1502,70 +1968,177 @@
      "휴전·협상 관련 후속 발표와 주변국 반응 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-wealth-mvzpjo",
-   "category": "wealth",
-   "headline": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
-   "status": "developing",
+   "id": "evt-korea-23pgbk",
+   "category": "korea",
+   "headline": "2030년까지 노인·장애인 113만명 통합돌봄…공공돌봄센터 도입",
+   "status": "new",
    "articles": [
     {
-     "title": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
+     "title": "2030년까지 노인·장애인 113만명 통합돌봄…공공돌봄센터 도입",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53Q0tndDE1OXloVVczX1laNmt0N0JXcV9PRjVDSnoxVjZ6UVp1eVV6RERwYWUzZEpVT0MtZjR5Z2p5NnNIenhyVzhRZDlib29BdnN0SnRFT1hUQzjSAWBBVV95cUxQYlFVUFhiZFJ5T0hUdVBpLVV3VWNTUmJhaDNSZ2JDNS1iRXpiZEkxVWtJVWlDejBaWDVSMmwzbXo3VnRNUUwyYkcwVHAyM1ZWWlJBRG1HeUxNVmYtOGc0Nmo?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 05:00:09 GMT"
+    }
+   ],
+   "importanceScore": 22,
+   "importanceReasons": [
+    "한국 관련"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "2030년까지 노인·장애인 113만명 통합돌봄…공공돌봄센터 도입",
+    "whatHappened": "2030년까지 노인·장애인 113만명 통합돌봄…공공돌봄센터 도입",
+    "confirmedFacts": [
+     "2030년까지 노인·장애인 113만명 통합돌봄…공공돌봄센터 도입 (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-business-2p9uz1",
+   "category": "business",
+   "headline": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
+   "status": "new",
+   "articles": [
+    {
+     "title": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
+     "source": "연합뉴스TV",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51TEs2c2tSZ1AxUjliTWFYTHV3VkRLbWpsQW5jeEJwQU9SWjJCU2RSMmtPRXFObnlfb3c4RnBaUjk3MVdnMWhRWER4ckRSSnc5Unpvcjg0SzI5YTZkZllvNk5DcUNYVDQ?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 10:51:00 GMT"
+    }
+   ],
+   "importanceScore": 22,
+   "importanceReasons": [
+    "한국 관련"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
+    "whatHappened": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
+    "confirmedFacts": [
+     "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹 (연합뉴스TV)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-business-1ec4mo8",
+   "category": "business",
+   "headline": "빙판길 사륜구동 차량 사고 최다...\"과신은 금물\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "빙판길 사륜구동 차량 사고 최다...\"과신은 금물\"",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yS0R2R0lCa2JVOTR6UUk1NUNkSmRpSkNNUml2ejRPNjdqMEtCUzRYNFVELWtudDRBU0EzUEJBNC1vNjJnSzFWem5RdWgxWS1Dd0tsa0h2cGtraUV1X1E?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 13:43:00 GMT"
+    }
+   ],
+   "importanceScore": 22,
+   "importanceReasons": [
+    "한국 관련"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "빙판길 사륜구동 차량 사고 최다...\"과신은 금물\"",
+    "whatHappened": "빙판길 사륜구동 차량 사고 최다...\"과신은 금물\"",
+    "confirmedFacts": [
+     "빙판길 사륜구동 차량 사고 최다...\"과신은 금물\" (YTN)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-tech-5oqb0k",
+   "category": "tech",
+   "headline": "美 전문가 \"中 대만 침공 시 글로벌 증시 충격…엔비디아·애플 직격탄\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "美 전문가 \"中 대만 침공 시 글로벌 증시 충격…엔비디아·애플 직격탄\"",
      "source": "연합인포맥스",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlYjJyMExhaldBdTI5UnpsNWEzX0xFdV95cmQzZ0I5cW5CNmlyNk1HZGJMZEJyYzh4eVhOV1dBU2xMWHBHS2VybEZUQ2NxcHRVMGVLMUFwZkVza3gzdHpsNEFBLVJkaThBMjdJMUp2djg?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 03:02:41 GMT"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXMwbGVxaHFXTm52ZHBtOEN6UWNJNkd3ZnNjZU4wbjFQczVCYzQwUjVrMWhHTHFtX1ZyUmpqZEhEeXpmMXNRZ1B4RF9LQ1VEcENjY0RrTUJFRWpiVEE4a1dkMWRFcXFGQW5UV0loSkXSAXRBVV95cUxQZ1lGZ2s3RV80eW1qUHU0UTNzTFpmdjNDY1dGaFlQanJYa0VTTlA5ZlUxdExVRGtsOUpkUjBUOU5IanhiVEhwcVJlc0duOWNiLU5sTG4yYm9BNER6SkpnZ1ZZOFl2NXJZOWZobE1wbU4yWjBzTw?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 23:10:53 GMT"
     }
    ],
    "importanceScore": 20,
    "importanceReasons": [
-    "경제 파급력"
+    "국제적 파급",
+    "최신 보도",
+    "클릭 유도성 표현 감점"
    ],
    "confidence": "low",
    "confidenceReasons": [
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
-    "whatHappened": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
+    "headline": "美 전문가 \"中 대만 침공 시 글로벌 증시 충격…엔비디아·애플 직격탄\"",
+    "whatHappened": "美 전문가 \"中 대만 침공 시 글로벌 증시 충격…엔비디아·애플 직격탄\"",
     "confirmedFacts": [
-     "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대 (연합인포맥스)"
+     "美 전문가 \"中 대만 침공 시 글로벌 증시 충격…엔비디아·애플 직격탄\" (연합인포맥스)"
     ],
-    "whyItMatters": [
-     "금리 변화는 대출·소비·투자 전반에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [
-     "한국 가계부채 이자 부담과 부동산 금융 비용에 영향 가능성."
-    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
     "uncertainty": [
      "단일 출처 보도 단계 — 교차 확인 필요."
     ],
-    "whatToWatch": [
-     "다음 한국은행 금융통화위원회·미 연준(FOMC) 발표 확인 필요."
-    ]
+    "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-world-18xbu8s",
+   "id": "evt-world-r6vaq0",
    "category": "world",
-   "headline": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
+   "headline": "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\"",
    "status": "new",
    "articles": [
     {
-     "title": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
-     "source": "연합뉴스",
+     "title": "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\"",
+     "source": "연합뉴스TV",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aeEFjZ2xMRnFWdFp6TlVTZVJuSGN1M3lMUTF1UDJFWGpYVFFpOWRTUVhRZjBHQXI4aFdXYlFvcGQ0ZGlXcjd6bXppb0dvNWE0WWVmUGpvVTJVbkXSAWBBVV95cUxNUi12RTVrVWNud2tuRmN0UmRJYTItcm1KQzVnMGNRVlgyU3FZVEJUOXRtN1NXYTV2Rk5peERDNlB2dzlrYzd2aXZQd2lLYzZTdDBGMk1VVkNJVmxZZlhuSFo?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 15:48:00 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55NlppZDFnb3NKQzdfaG5oR1NIR3dldXZBRDFfOGk2cTB6ai0tbTJKZHNHek40cWxYakx2UlNQVGozZl9tQjliejRSX1prV1FkeUpnRXFGMVlEYUNGYVA4bk9naFBRZUk?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 21:11:00 GMT"
     },
     {
-     "title": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
-     "source": "연합뉴스",
+     "title": "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\"",
+     "source": "연합뉴스TV",
      "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aeEFjZ2xMRnFWdFp6TlVTZVJuSGN1M3lMUTF1UDJFWGpYVFFpOWRTUVhRZjBHQXI4aFdXYlFvcGQ0ZGlXcjd6bXppb0dvNWE0WWVmUGpvVTJVbkXSAWBBVV95cUxNUi12RTVrVWNud2tuRmN0UmRJYTItcm1KQzVnMGNRVlgyU3FZVEJUOXRtN1NXYTV2Rk5peERDNlB2dzlrYzd2aXZQd2lLYzZTdDBGMk1VVkNJVmxZZlhuSFo?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 15:48:00 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55NlppZDFnb3NKQzdfaG5oR1NIR3dldXZBRDFfOGk2cTB6ai0tbTJKZHNHek40cWxYakx2UlNQVGozZl9tQjliejRSX1prV1FkeUpnRXFGMVlEYUNGYVA4bk9naFBRZUk?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 21:11:00 GMT"
     }
    ],
    "importanceScore": 18,
@@ -1577,11 +2150,11 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
-    "whatHappened": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
+    "headline": "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\"",
+    "whatHappened": "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\"",
     "confirmedFacts": [
-     "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\" (연합뉴스)",
-     "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\" (연합뉴스)"
+     "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\" (연합뉴스TV)",
+     "푸틴, 핀란드 영공침범은 인정·폴란드는 부정…\"서방 갈라치기\" (연합뉴스TV)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1590,20 +2163,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-world-r27w84",
+   "id": "evt-world-ri1ua0",
    "category": "world",
-   "headline": "[美 쿠바 공격] 라울 카스트로 조카딸 \"독재 무너지려면 외부압력 필요\"",
+   "headline": "일본차 판매량, 인도가 처음 中 추월 전망…중국서 26% 감소",
    "status": "new",
    "articles": [
     {
-     "title": "[美 쿠바 공격] 라울 카스트로 조카딸 \"독재 무너지려면 외부압력 필요\"",
+     "title": "일본차 판매량, 인도가 처음 中 추월 전망…중국서 26% 감소",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261230007400071",
-     "publishedAt": "Wed, 30 Dec 2026 05:54:39 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261230067600073",
+     "publishedAt": "Wed, 30 Dec 2026 10:47:25 +0900"
     }
    ],
    "importanceScore": 18,
@@ -1615,10 +2188,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "[美 쿠바 공격] 라울 카스트로 조카딸 \"독재 무너지려면 외부압력 필요\"",
-    "whatHappened": "[美 쿠바 공격] 라울 카스트로 조카딸 \"독재 무너지려면 외부압력 필요\"",
+    "headline": "일본차 판매량, 인도가 처음 中 추월 전망…중국서 26% 감소",
+    "whatHappened": "일본차 판매량, 인도가 처음 中 추월 전망…중국서 26% 감소",
     "confirmedFacts": [
-     "[美 쿠바 공격] 라울 카스트로 조카딸 \"독재 무너지려면 외부압력 필요\" (연합뉴스)"
+     "일본차 판매량, 인도가 처음 中 추월 전망…중국서 26% 감소 (연합뉴스)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1627,21 +2200,88 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-world-1m88i4g",
+   "category": "world",
+   "headline": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 사망\"(종합)",
+   "status": "new",
+   "articles": [
+    {
+     "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 사망\"(종합)",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2cTdtNERucWhOREtFanJOcFVDd0xNQjJUSU5BRlp6dWM2cVBFY085MjUtTW56bTEwWnRoMFdocGZkQU5IU0VaU2hJZWtUTnRNcEFhdlEyMlRfRGfSAWBBVV95cUxPVFIxOG5LYjlaSWtBZE9qM1BNcVZTLTZuMTJJcjdYNGRhWEVyNjRPMHN6NjFwUXlUSENfY3BjcFBUamtzMWgtU1ZoU0pYREo3WHpreTd6cGpLdzBqemNQQng?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 16:40:18 GMT"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 사망\"(종합)",
+    "whatHappened": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 사망\"(종합)",
+    "confirmedFacts": [
+     "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 사망\"(종합) (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-world-1hctak4",
+   "category": "world",
+   "headline": "\"멕시코, 쿠바지도부 망명수용 검토 가능…미 양해가 전제\"",
+   "status": "new",
+   "articles": [
+    {
+     "title": "\"멕시코, 쿠바지도부 망명수용 검토 가능…미 양해가 전제\"",
+     "source": "연합뉴스",
+     "sourceType": "wire",
+     "url": "https://www.yna.co.kr/view/AKR20261230073300009",
+     "publishedAt": "Wed, 30 Dec 2026 10:41:55 +0900"
+    }
+   ],
+   "importanceScore": 18,
+   "importanceReasons": [
+    "최신 보도"
+   ],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "\"멕시코, 쿠바지도부 망명수용 검토 가능…미 양해가 전제\"",
+    "whatHappened": "\"멕시코, 쿠바지도부 망명수용 검토 가능…미 양해가 전제\"",
+    "confirmedFacts": [
+     "\"멕시코, 쿠바지도부 망명수용 검토 가능…미 양해가 전제\" (연합뉴스)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
    "id": "evt-world-vy9bjl",
    "category": "world",
    "headline": "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어",
-   "status": "new",
+   "status": "developing",
    "articles": [
-    {
-     "title": "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어",
-     "source": "뉴스1",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DTk5fakNEOWxPcnVwQTV3SjhVazNfUW45R3d2U1ZLdDNZcnU4SlNRQ0NuS0ozZlJyZS1xc05ramJ3ZmVQUUpZWV9EdVV0bFg0dEE1SXNVcUZTWGkyWkE?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 13:57:52 GMT"
-    },
     {
      "title": "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어",
      "source": "뉴스1",
@@ -1662,7 +2302,6 @@
     "headline": "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어",
     "whatHappened": "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어",
     "confirmedFacts": [
-     "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어 (뉴스1)",
      "'하시나 귀국 불발' 방글라데시 유혈 충돌 사망자 17명으로 늘어 (뉴스1)"
     ],
     "whyItMatters": [],
@@ -1672,20 +2311,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-world-ef9igp",
+   "id": "evt-world-1rv1x1l",
    "category": "world",
-   "headline": "[美 쿠바 공격] 쿠바 랠리?…\"투자 기회\" 홍보 나선 트럼프",
+   "headline": "트럼프, 쿠바·베네수 작전 설명 도중 \"화염과 분노\" 언급",
    "status": "new",
    "articles": [
     {
-     "title": "[美 쿠바 공격] 쿠바 랠리?…\"투자 기회\" 홍보 나선 트럼프",
+     "title": "트럼프, 쿠바·베네수 작전 설명 도중 \"화염과 분노\" 언급",
      "source": "연합뉴스",
      "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261230006900071",
-     "publishedAt": "Wed, 30 Dec 2026 05:47:48 +0900"
+     "url": "https://www.yna.co.kr/view/AKR20261230062500071",
+     "publishedAt": "Wed, 30 Dec 2026 10:28:10 +0900"
     }
    ],
    "importanceScore": 18,
@@ -1697,10 +2336,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "[美 쿠바 공격] 쿠바 랠리?…\"투자 기회\" 홍보 나선 트럼프",
-    "whatHappened": "[美 쿠바 공격] 쿠바 랠리?…\"투자 기회\" 홍보 나선 트럼프",
+    "headline": "트럼프, 쿠바·베네수 작전 설명 도중 \"화염과 분노\" 언급",
+    "whatHappened": "트럼프, 쿠바·베네수 작전 설명 도중 \"화염과 분노\" 언급",
     "confirmedFacts": [
-     "[美 쿠바 공격] 쿠바 랠리?…\"투자 기회\" 홍보 나선 트럼프 (연합뉴스)"
+     "트럼프, 쿠바·베네수 작전 설명 도중 \"화염과 분노\" 언급 (연합뉴스)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1709,20 +2348,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-world-1ht9449",
+   "id": "evt-world-13r8ypa",
    "category": "world",
-   "headline": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 숨져\"",
+   "headline": "\"쿠바 작전에 폭탄값만 28억\"...공화당 압승에 조급한 트럼프? [Y녹취록]",
    "status": "new",
    "articles": [
     {
-     "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 숨져\"",
-     "source": "연합뉴스TV",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90enpHZDlKWnhjaTNSaUQyZjJqYWs2M2cwY2VUbTVLUFVBWTl2UXhiVWVxNDhhODJmZTdmV2cwcEYxcXZuT2daa1lnb0JxSGQ4MnhXaWxIMGlvRkRKOUJtU181VDBmd2M?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 20:41:00 GMT"
+     "title": "\"쿠바 작전에 폭탄값만 28억\"...공화당 압승에 조급한 트럼프? [Y녹취록]",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1U0R4VHRCWi0tZEY3cTlfS1ZOZVdXUXZ4b1ViRjYxRlVzNWtvWEd5c2RIYzNsODE1bkg3YnZjN1ZqbVZWZGVHQnVjNUlKZ19BS1NRRjM1RUE4ZTk3R3c?oc=5",
+     "publishedAt": "Wed, 30 Dec 2026 00:36:00 GMT"
     }
    ],
    "importanceScore": 18,
@@ -1734,10 +2373,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 숨져\"",
-    "whatHappened": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 숨져\"",
+    "headline": "\"쿠바 작전에 폭탄값만 28억\"...공화당 압승에 조급한 트럼프? [Y녹취록]",
+    "whatHappened": "\"쿠바 작전에 폭탄값만 28억\"...공화당 압승에 조급한 트럼프? [Y녹취록]",
     "confirmedFacts": [
-     "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 숨져\" (연합뉴스TV)"
+     "\"쿠바 작전에 폭탄값만 28억\"...공화당 압승에 조급한 트럼프? [Y녹취록] (YTN)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -1746,124 +2385,13 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-world-1d2uzzc",
-   "category": "world",
-   "headline": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
-   "status": "new",
-   "articles": [
-    {
-     "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261230006600091",
-     "publishedAt": "Wed, 30 Dec 2026 05:43:54 +0900"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
-    "whatHappened": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
-    "confirmedFacts": [
-     "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-world-18iirw1",
-   "category": "world",
-   "headline": "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서",
-   "status": "new",
-   "articles": [
-    {
-     "title": "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261230005800075",
-     "publishedAt": "Wed, 30 Dec 2026 05:08:58 +0900"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서",
-    "whatHappened": "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서",
-    "confirmedFacts": [
-     "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-world-1t51i2s",
-   "category": "world",
-   "headline": "[美 쿠바 공격] 中에 세력권 분할 메시지?…대만 침공 명분 주나",
-   "status": "new",
-   "articles": [
-    {
-     "title": "[美 쿠바 공격] 中에 세력권 분할 메시지?…대만 침공 명분 주나",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://www.yna.co.kr/view/AKR20261230004600091",
-     "publishedAt": "Wed, 30 Dec 2026 05:04:39 +0900"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "[美 쿠바 공격] 中에 세력권 분할 메시지?…대만 침공 명분 주나",
-    "whatHappened": "[美 쿠바 공격] 中에 세력권 분할 메시지?…대만 침공 명분 주나",
-    "confirmedFacts": [
-     "[美 쿠바 공격] 中에 세력권 분할 메시지?…대만 침공 명분 주나 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
    "id": "evt-tech-3ijxz5",
    "category": "tech",
    "headline": "네이버, AI로 매일 글 100만건 분석…저품질 블로그 노출 96%↓",
-   "status": "new",
+   "status": "developing",
    "articles": [
     {
      "title": "네이버, AI로 매일 글 100만건 분석…저품질 블로그 노출 96%↓",
@@ -1898,124 +2426,13 @@
      "실제 제품 출시·규제 입법의 구체 내용 확인 필요."
     ]
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-tech-jmoqjz",
-   "category": "tech",
-   "headline": "How will we know when we’ve found life beyond Earth?",
-   "status": "developing",
-   "articles": [
-    {
-     "title": "How will we know when we’ve found life beyond Earth?",
-     "source": "MIT Tech Review",
-     "sourceType": "specialist",
-     "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-     "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "How will we know when we’ve found life beyond Earth?",
-    "whatHappened": "How will we know when we’ve found life beyond Earth?",
-    "confirmedFacts": [
-     "How will we know when we’ve found life beyond Earth? (MIT Tech Review)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-tech-4sohpi",
-   "category": "tech",
-   "headline": "Four predictions for cybersecurity in 2027",
-   "status": "developing",
-   "articles": [
-    {
-     "title": "Four predictions for cybersecurity in 2027",
-     "source": "MIT Tech Review",
-     "sourceType": "specialist",
-     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-     "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "Four predictions for cybersecurity in 2027",
-    "whatHappened": "Four predictions for cybersecurity in 2027",
-    "confirmedFacts": [
-     "Four predictions for cybersecurity in 2027 (MIT Tech Review)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-crypto-1k01ek5",
-   "category": "crypto",
-   "headline": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
-   "status": "new",
-   "articles": [
-    {
-     "title": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEwyRERZMlBURV9SV1ZJTlRPT2ktYTZ3eUpDb1pMSHIyeDJFZkZ5bkVLRUFwc0FjdXpZbDJGX25BOU9aZDZUODAtY2dqeHJ5bThUdy1fZDFIRHJTd0lFXy1XdENRX0Y1eDdxanlLT0lIV0t5a3hNdVFJbWpwMG9oSG1TZnAzZ20wWnJ3UFlPS0N1SXhWYW1GY0pmQTUzRFZnSG9wUVNkS3hweURaWk84SjJaSVlKUy1S?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 12:58:52 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
-    "whatHappened": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
-    "confirmedFacts": [
-     "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작 (CoinDesk)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
    "id": "evt-crypto-rf773c",
    "category": "crypto",
    "headline": "주말에도 해외송금·24시간 금융거래…블록체인 빗장 풀면 달라지는 것들",
-   "status": "new",
+   "status": "developing",
    "articles": [
     {
      "title": "주말에도 해외송금·24시간 금융거래…블록체인 빗장 풀면 달라지는 것들",
@@ -2046,101 +2463,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-crypto-1j8d8jr",
-   "category": "crypto",
-   "headline": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
-   "status": "new",
-   "articles": [
-    {
-     "title": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0c2VXQtdXh0T0VrYml6M3d1UHhxUGZldWpPRmRlbnpEa181aTlYbUNCMFYtN3hzZ3M3Z0NrMm40cWtEaU9lSWdxS3pLdWtqUmF2SDU4SjhuTkRTVGJvZzktc2hYQkxpWExfTzJRQm1CTDhjRXRUcHBOZF9hZXl6TVNVWXY0eHk1ODNWUF9yY2ZoVHptVEFqWlhnUTBULXExcHA5UlVoblJ0V1pLckhtRTRMQTliNnpZM1l6Y1U1d3A1TDlqOG9vU21vekF5aWo4?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 11:15:28 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
-    "whatHappened": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
-    "confirmedFacts": [
-     "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재 (CoinDesk)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-crypto-l9yj5t",
-   "category": "crypto",
-   "headline": "금융권 블록체인 규제 풀어도 스테이블코인은 안 된다…왜?",
-   "status": "new",
-   "articles": [
-    {
-     "title": "금융권 블록체인 규제 풀어도 스테이블코인은 안 된다…왜?",
-     "source": "뉴스1",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tdXlxNGJOWG1wU0VOSnFMcEt5bjl6Z19WOUt3bm9xYVM1a1lmUTVXZVZzUEFmQnFyRFlqX3FTUUgydEVKMXBmWnltV0lGX281ZXhPNkJKcWFnQWJCdjhfYlM2dGFSUQ?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 20:15:00 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "금융권 블록체인 규제 풀어도 스테이블코인은 안 된다…왜?",
-    "whatHappened": "금융권 블록체인 규제 풀어도 스테이블코인은 안 된다…왜?",
-    "confirmedFacts": [
-     "금융권 블록체인 규제 풀어도 스테이블코인은 안 된다…왜? (뉴스1)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-wealth-1etc06w",
+   "id": "evt-wealth-be671z",
    "category": "wealth",
-   "headline": "이 대통령, 부동산 투자·중소기업 등 생산적 대출 차등 지시",
+   "headline": "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제]",
    "status": "new",
    "articles": [
     {
-     "title": "이 대통령, 부동산 투자·중소기업 등 생산적 대출 차등 지시",
-     "source": "연합뉴스TV",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Hanp2dG1ZN0hPdUh3MWlEbXZPaW5sUlRmSV9SR1N2WHRFYnFvMlFDbk1aN3VMcjNDemJWTHpSamxmZWdWMVlITFJOVjJPZHdTeHJZcDVGbFJLUFlzbWhVM01YdXZ4bTA?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 20:35:00 GMT"
-    },
-    {
-     "title": "이 대통령 \"부동산 투기 핵심은 금융\"…부동산·생산적 대출 차등 지시",
-     "source": "연합뉴스TV",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGY2ZxVlBQeXluSHRBY2VTNzREVWJFc3JjUnJZWWFuYXh0Y2RjTHRUUnhmaE8wU0ZlQTl6LXdBSk5aaEJCWFl3LUhPN0pwUjdqaDJjZ0JfUjRmcnBway02cFBSNkhkU28?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 02:43:00 GMT"
+     "title": "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제]",
+     "source": "YTN",
+     "sourceType": "public",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QTm80cmJRVmJ1TU5FZXdvbWVuV0N2OTA3b25KVFl1LW1yTHA3SkhieDctX3ZkOFZhM1NPdlYzcG1hdnB0LU4xZzJSQjFoVUI4MWhsaS1ka2FJcmY0VFNUNjVyb1lSNklYYUNBcVFnWVRvLXFQWFE?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 22:27:00 GMT"
     }
    ],
    "importanceScore": 18,
@@ -2152,11 +2488,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "이 대통령, 부동산 투자·중소기업 등 생산적 대출 차등 지시",
-    "whatHappened": "이 대통령, 부동산 투자·중소기업 등 생산적 대출 차등 지시",
+    "headline": "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제]",
+    "whatHappened": "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제]",
     "confirmedFacts": [
-     "이 대통령, 부동산 투자·중소기업 등 생산적 대출 차등 지시 (연합뉴스TV)",
-     "이 대통령 \"부동산 투기 핵심은 금융\"…부동산·생산적 대출 차등 지시 (연합뉴스TV)"
+     "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제] (YTN)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -2165,98 +2500,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-wealth-9u8glg",
-   "category": "wealth",
-   "headline": "이 대통령, 부동산 정상화 강조…한준호에 가짜뉴스 대응 주문",
-   "status": "new",
-   "articles": [
-    {
-     "title": "이 대통령, 부동산 정상화 강조…한준호에 가짜뉴스 대응 주문",
-     "source": "연합뉴스TV",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wOHNGTXY0QlBuZ1l3RWxtTFBJMGVMSmY4N0MxRGEwT1ZiTlNaX1BYUXZYdUhyZWRfQU03MUVaNzA3SjJkX2s1c3A5akRfaXZhQ2YtQTF3WlVqbTNqV2pVOG84TXpsZ00?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 12:06:00 GMT"
-    }
-   ],
-   "importanceScore": 18,
-   "importanceReasons": [
-    "최신 보도"
-   ],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "이 대통령, 부동산 정상화 강조…한준호에 가짜뉴스 대응 주문",
-    "whatHappened": "이 대통령, 부동산 정상화 강조…한준호에 가짜뉴스 대응 주문",
-    "confirmedFacts": [
-     "이 대통령, 부동산 정상화 강조…한준호에 가짜뉴스 대응 주문 (연합뉴스TV)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-world-1vravn4",
-   "category": "world",
-   "headline": "美 동북부 겨울폭풍에 정전·항공대란…캘리포니아도 폭풍 대비",
-   "status": "new",
-   "articles": [
-    {
-     "title": "美 동북부 겨울폭풍에 정전·항공대란…캘리포니아도 폭풍 대비",
-     "source": "뉴스1",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44LTZhTWJ1c3dXRWxzY1JEUFl1X2dHZl9zbDVjUi1vUnBpOWptYnJGZk1mTGNyMzF3RmREcHpfX0xmeHlERTRpZkRMRUhkb1pXMnlid09kRnA?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 02:36:10 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "美 동북부 겨울폭풍에 정전·항공대란…캘리포니아도 폭풍 대비",
-    "whatHappened": "美 동북부 겨울폭풍에 정전·항공대란…캘리포니아도 폭풍 대비",
-    "confirmedFacts": [
-     "美 동북부 겨울폭풍에 정전·항공대란…캘리포니아도 폭풍 대비 (뉴스1)"
-    ],
-    "whyItMatters": [
-     "군사적 긴장은 에너지 가격과 국제 정세 전반에 영향을 줄 가능성이 있습니다."
-    ],
-    "koreaImpact": [
-     "유가·환율 경로로 한국 물가에 영향 가능성."
-    ],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": [
-     "휴전·협상 관련 후속 발표와 주변국 반응 확인 필요."
-    ]
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-tech-1e186ww",
+   "id": "evt-tech-jmoqjz",
    "category": "tech",
-   "headline": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
+   "headline": "How will we know when we’ve found life beyond Earth?",
    "status": "developing",
    "articles": [
     {
-     "title": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
-     "source": "KBS 뉴스",
-     "sourceType": "public",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3YWdYT3lxQlU2ZEVEQW1NcWFNSnY5d0xhQ1I3NWpicWZqdlc3aHJjUWtKQm1EY01wU1NDbnpOY1dtOUlYSmFRZWYxbFRCQzEzQ3hDR2xERlZnSnM?oc=5",
-     "publishedAt": "Mon, 28 Dec 2026 12:28:00 GMT"
+     "title": "How will we know when we’ve found life beyond Earth?",
+     "source": "MIT Tech Review",
+     "sourceType": "specialist",
+     "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+     "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
     }
    ],
    "importanceScore": 12,
@@ -2266,10 +2523,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
-    "whatHappened": "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커",
+    "headline": "How will we know when we’ve found life beyond Earth?",
+    "whatHappened": "How will we know when we’ve found life beyond Earth?",
     "confirmedFacts": [
-     "권고 9일 만에 당한 삼성전자…‘맡긴 열쇠’ 훔치는 해커 (KBS 뉴스)"
+     "How will we know when we’ve found life beyond Earth? (MIT Tech Review)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -2278,7 +2535,42 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
+  },
+  {
+   "id": "evt-tech-4sohpi",
+   "category": "tech",
+   "headline": "Four predictions for cybersecurity in 2027",
+   "status": "developing",
+   "articles": [
+    {
+     "title": "Four predictions for cybersecurity in 2027",
+     "source": "MIT Tech Review",
+     "sourceType": "specialist",
+     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+     "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
+    }
+   ],
+   "importanceScore": 12,
+   "importanceReasons": [],
+   "confidence": "low",
+   "confidenceReasons": [
+    "단일 출처 보도 — 교차 확인 필요"
+   ],
+   "briefing": {
+    "headline": "Four predictions for cybersecurity in 2027",
+    "whatHappened": "Four predictions for cybersecurity in 2027",
+    "confirmedFacts": [
+     "Four predictions for cybersecurity in 2027 (MIT Tech Review)"
+    ],
+    "whyItMatters": [],
+    "koreaImpact": [],
+    "uncertainty": [
+     "단일 출처 보도 단계 — 교차 확인 필요."
+    ],
+    "whatToWatch": []
+   },
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
    "id": "evt-tech-1ahewxs",
@@ -2313,42 +2605,7 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-tech-9scqaw",
-   "category": "tech",
-   "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "status": "developing",
-   "articles": [
-    {
-     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "source": "BBC",
-     "sourceType": "public",
-     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "Mon, 28 Dec 2026 03:37:58 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "whatHappened": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "confirmedFacts": [
-     "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
    "id": "evt-tech-18ctfqk",
@@ -2383,20 +2640,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-tech-1nua7lw",
+   "id": "evt-tech-9scqaw",
    "category": "tech",
-   "headline": "Indian courts have more than 50 million pending cases",
+   "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "status": "developing",
    "articles": [
     {
-     "title": "Indian courts have more than 50 million pending cases",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
      "source": "BBC",
      "sourceType": "public",
-     "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-     "publishedAt": "Mon, 28 Dec 2026 00:20:31 GMT"
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "publishedAt": "Mon, 28 Dec 2026 03:37:58 GMT"
     }
    ],
    "importanceScore": 12,
@@ -2406,10 +2663,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "Indian courts have more than 50 million pending cases",
-    "whatHappened": "Indian courts have more than 50 million pending cases",
+    "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "whatHappened": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
     "confirmedFacts": [
-     "Indian courts have more than 50 million pending cases (BBC)"
+     "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -2418,55 +2675,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-crypto-1efcfa5",
+   "id": "evt-crypto-1k01ek5",
    "category": "crypto",
-   "headline": "금융사 송금·결제에 블록체인 활용한다…망분리 규제 예외 추진",
+   "headline": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
    "status": "developing",
    "articles": [
     {
-     "title": "금융사 송금·결제에 블록체인 활용한다…망분리 규제 예외 추진",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CRVNoMTI4TDRMMEFDV0h1Rm4yal96SzBQR01pYk1CQm1oSmpiZUtZVDFqdndKQmxLdXF3TUFqblFkaklKRFdsWkhKNVRub3QwTXRfaGc5NGdWb1XSAWBBVV95cUxPa1IzT2E0TEZmYUF2T2pCajFrSEZPYlg2RE1KY19Fb3NLaUU4dlk3VkVpQlhNNElYbUtPNkFUa0hOVWM0NVo1TG5oR2lWSTROYzBqUVAtazFFdUtWY2xYQTg?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 03:00:03 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "금융사 송금·결제에 블록체인 활용한다…망분리 규제 예외 추진",
-    "whatHappened": "금융사 송금·결제에 블록체인 활용한다…망분리 규제 예외 추진",
-    "confirmedFacts": [
-     "금융사 송금·결제에 블록체인 활용한다…망분리 규제 예외 추진 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-crypto-54p2kf",
-   "category": "crypto",
-   "headline": "챗GPT 속인 암호화폐 채굴 캠페인…이젠 클로드 코드·커서 로그인 노려",
-   "status": "developing",
-   "articles": [
-    {
-     "title": "챗GPT 속인 암호화폐 채굴 캠페인…이젠 클로드 코드·커서 로그인 노려",
+     "title": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
      "source": "CoinDesk",
      "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWpTa3RIYWZhWFJRTHJ1ZlJCc2t6SWlQOXo4XzlOOU5mb2o5RXVOUGd4V19sNzFnaTdleFVpNWNNSWJJYWZ0b1hkZUVseDVmcEYtVGZPWjRsaWdacnBhUHNUdVdzWTdhVllpcUhRZzNjNERjS3dyb3EtYjVzUGRlNjBkd1llaG1ReGhWYUxhLUJJVlhvMnlrZmVXdXZVVWpCQUtlMXRxRHc0UklVcUtFMWhNSHBIVVpUd19waHI5S29FVUxVc25j?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 07:05:23 GMT"
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEwyRERZMlBURV9SV1ZJTlRPT2ktYTZ3eUpDb1pMSHIyeDJFZkZ5bkVLRUFwc0FjdXpZbDJGX25BOU9aZDZUODAtY2dqeHJ5bThUdy1fZDFIRHJTd0lFXy1XdENRX0Y1eDdxanlLT0lIV0t5a3hNdVFJbWpwMG9oSG1TZnAzZ20wWnJ3UFlPS0N1SXhWYW1GY0pmQTUzRFZnSG9wUVNkS3hweURaWk84SjJaSVlKUy1S?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 12:58:52 GMT"
     }
    ],
    "importanceScore": 12,
@@ -2476,10 +2698,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "챗GPT 속인 암호화폐 채굴 캠페인…이젠 클로드 코드·커서 로그인 노려",
-    "whatHappened": "챗GPT 속인 암호화폐 채굴 캠페인…이젠 클로드 코드·커서 로그인 노려",
+    "headline": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
+    "whatHappened": "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작",
     "confirmedFacts": [
-     "챗GPT 속인 암호화폐 채굴 캠페인…이젠 클로드 코드·커서 로그인 노려 (CoinDesk)"
+     "카자흐스탄, 자국서 채굴한 비트코인 국가 암호화폐 비축분에 편입 시작 (CoinDesk)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -2488,90 +2710,20 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   },
   {
-   "id": "evt-crypto-lu5mj0",
+   "id": "evt-crypto-1j8d8jr",
    "category": "crypto",
-   "headline": "비트코인 양자내성 업그레이드에 지갑 규칙 필요…초안 나왔다",
-   "status": "new",
-   "articles": [
-    {
-     "title": "비트코인 양자내성 업그레이드에 지갑 규칙 필요…초안 나왔다",
-     "source": "CoinDesk",
-     "sourceType": "specialist",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9WUUxlT25pSThPZk1yTUtjOFN2c0p5U0NJTTdaREx0R1FMbHpCZDBvWklpZHRhcXZQdXcydV9CRFlkN3liWHYxbTdnUEVVdkVXUXc1UEw2Z291UFFqY2tVZm51VG9lWlRubmVfd0JDZ0JkRS1SQkdqd2YtNjlZc2xQY2ZPQ0otSUotWmIycV9GdkJqaGxQM0dTUGpaZVhIRFpEWE9wbjZTQ1Bndm5fNw?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 07:30:33 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "비트코인 양자내성 업그레이드에 지갑 규칙 필요…초안 나왔다",
-    "whatHappened": "비트코인 양자내성 업그레이드에 지갑 규칙 필요…초안 나왔다",
-    "confirmedFacts": [
-     "비트코인 양자내성 업그레이드에 지갑 규칙 필요…초안 나왔다 (CoinDesk)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-wealth-10u3981",
-   "category": "wealth",
-   "headline": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
-   "status": "new",
-   "articles": [
-    {
-     "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZcFd2VHE3T3o1cnFFOWtqZnc2VF84cWl3Q3JRVFk2QXdHaVViTGlYSHlwczJQZTNxcWo0RjBVcmhCVGVwNENvckJPYl9VLW41THJZdWlhcUR6RknSAWBBVV95cUxNX3NPUVg0a0RrN1Q0bS1Ed1VaWk5MU0lSQnNDU1R5Zl94UTliLXcwMWxwWkpYOTVtZWt3RlpsNVNFSkFoQXFvcHdsLXM2SHV4YWRhWWJIYTI1SUJnZ243RjA?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 08:48:13 GMT"
-    }
-   ],
-   "importanceScore": 12,
-   "importanceReasons": [],
-   "confidence": "low",
-   "confidenceReasons": [
-    "단일 출처 보도 — 교차 확인 필요"
-   ],
-   "briefing": {
-    "headline": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
-    "whatHappened": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
-    "confirmedFacts": [
-     "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행 (연합뉴스)"
-    ],
-    "whyItMatters": [],
-    "koreaImpact": [],
-    "uncertainty": [
-     "단일 출처 보도 단계 — 교차 확인 필요."
-    ],
-    "whatToWatch": []
-   },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
-  },
-  {
-   "id": "evt-wealth-1i2bt6l",
-   "category": "wealth",
-   "headline": "국민연금, 전주에 '햇빛발전소' 설립…지역사회 상생형",
+   "headline": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
    "status": "developing",
    "articles": [
     {
-     "title": "국민연금, 전주에 '햇빛발전소' 설립…지역사회 상생형",
-     "source": "연합뉴스",
-     "sourceType": "wire",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IT1dHMEpqTXBTV2xUNVNnR2xJMFh4T0VlSmxOcG01MkZTM2xPcTBBZnBlU1J2dlNTR05zYTh1TVcyZUFBZkVsV1h4V2hVOHNNN1J1M2V5WjNoR1HSAWBBVV95cUxQRXZlUXNSV3ZQdTVwTERPcG5tZ2ZYWXVaMFllSXlyb2wtbkx4RXNUSk9uQnhGaWZzdlhIOHdPUFNKMmVDRVZ2WlhwZHVRMjQ3blJPLVdUQkZvajRlNzdBM2k?oc=5",
-     "publishedAt": "Tue, 29 Dec 2026 06:00:02 GMT"
+     "title": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
+     "source": "CoinDesk",
+     "sourceType": "specialist",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0c2VXQtdXh0T0VrYml6M3d1UHhxUGZldWpPRmRlbnpEa181aTlYbUNCMFYtN3hzZ3M3Z0NrMm40cWtEaU9lSWdxS3pLdWtqUmF2SDU4SjhuTkRTVGJvZzktc2hYQkxpWExfTzJRQm1CTDhjRXRUcHBOZF9hZXl6TVNVWXY0eHk1ODNWUF9yY2ZoVHptVEFqWlhnUTBULXExcHA5UlVoblJ0V1pLckhtRTRMQTliNnpZM1l6Y1U1d3A1TDlqOG9vU21vekF5aWo4?oc=5",
+     "publishedAt": "Tue, 29 Dec 2026 11:15:28 GMT"
     }
    ],
    "importanceScore": 12,
@@ -2581,10 +2733,10 @@
     "단일 출처 보도 — 교차 확인 필요"
    ],
    "briefing": {
-    "headline": "국민연금, 전주에 '햇빛발전소' 설립…지역사회 상생형",
-    "whatHappened": "국민연금, 전주에 '햇빛발전소' 설립…지역사회 상생형",
+    "headline": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
+    "whatHappened": "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재",
     "confirmedFacts": [
-     "국민연금, 전주에 '햇빛발전소' 설립…지역사회 상생형 (연합뉴스)"
+     "테더(USDT) 공급 줄어도 시장 점유율 9% 웃돌며 최고치 경신 행진…비트코인(BTC)엔 악재 (CoinDesk)"
     ],
     "whyItMatters": [],
     "koreaImpact": [],
@@ -2593,277 +2745,277 @@
     ],
     "whatToWatch": []
    },
-   "updatedAt": "2026-12-29T21:10:16.654Z"
+   "updatedAt": "2026-12-30T01:51:16.643Z"
   }
  ],
  "top5": [
-  "evt-world-gxnm7w",
-  "evt-korea-45h",
-  "evt-korea-r4err1",
-  "evt-korea-hipk",
-  "evt-korea-16ufguo"
+  "evt-korea-1d0hc9m",
+  "evt-business-1yybnqz",
+  "evt-korea-16vty7u",
+  "evt-world-1ly4qxh",
+  "evt-korea-yzrmz5"
  ],
  "changedSinceYesterday": [
-  "evt-world-gxnm7w",
-  "evt-korea-r4err1",
-  "evt-korea-hipk",
-  "evt-korea-16ufguo",
-  "evt-korea-hrpq39",
-  "evt-korea-2p9uz1"
+  "evt-korea-1d0hc9m",
+  "evt-business-1yybnqz",
+  "evt-korea-16vty7u",
+  "evt-world-1ly4qxh",
+  "evt-korea-yzrmz5",
+  "evt-korea-wdhdit"
  ],
  "developerSignal": [
   {
-   "title": "Unauthorized exfiltration from a testing environment",
-   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "points": 1307,
-   "comments": 683,
-   "hnLink": "https://news.ycombinator.com/item?id=51104011"
-  },
-  {
    "title": "A 26-year-old glibc bug that gives you root without a password",
    "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "points": 136,
-   "comments": 27,
+   "points": 735,
+   "comments": 282,
    "hnLink": "https://news.ycombinator.com/item?id=51109070"
+  },
+  {
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "points": 107,
+   "comments": 6,
+   "hnLink": "https://news.ycombinator.com/item?id=51111927"
+  },
+  {
+   "title": "Ask HN: Best short but information dense books?",
+   "link": "https://news.ycombinator.com/item?id=51109767",
+   "points": 293,
+   "comments": 234,
+   "hnLink": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "title": "Unauthorized exfiltration from a testing environment",
+   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "points": 1532,
+   "comments": 763,
+   "hnLink": "https://news.ycombinator.com/item?id=51104011"
   },
   {
    "title": "Europe's Electricity, Live",
    "link": "https://380kv.eu/",
-   "points": 394,
-   "comments": 167,
+   "points": 588,
+   "comments": 239,
    "hnLink": "https://news.ycombinator.com/item?id=51106419"
   },
   {
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "link": "https://github.com/simeronAI/marlin",
-   "points": 355,
-   "comments": 95,
-   "hnLink": "https://news.ycombinator.com/item?id=51105330"
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "points": 162,
+   "comments": 16,
+   "hnLink": "https://news.ycombinator.com/item?id=51106581"
   },
   {
-   "title": "Six Polls Say Americans Have Lost Confidence in Food Safety",
-   "link": "https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/",
+   "title": "Why is everyone making the same game?",
+   "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "points": 282,
+   "comments": 207,
+   "hnLink": "https://news.ycombinator.com/item?id=51110905"
+  },
+  {
+   "title": "ChatGPT Is Not Your Friend",
+   "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
    "points": 18,
-   "comments": 1,
-   "hnLink": "https://news.ycombinator.com/item?id=51109633"
+   "comments": 5,
+   "hnLink": "https://news.ycombinator.com/item?id=51112813"
+  },
+  {
+   "title": "Building a joyful and extensive font-testing machine",
+   "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+   "points": 32,
+   "comments": 2,
+   "hnLink": "https://news.ycombinator.com/item?id=51100388"
+  },
+  {
+   "title": "The next wave of software innovation will come from removing layers",
+   "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "points": 104,
+   "comments": 40,
+   "hnLink": "https://news.ycombinator.com/item?id=51105149"
   },
   {
    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
    "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "points": 27,
-   "comments": 6,
+   "points": 159,
+   "comments": 25,
    "hnLink": "https://news.ycombinator.com/item?id=51109304"
   },
   {
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "points": 665,
-   "comments": 367,
-   "hnLink": "https://news.ycombinator.com/item?id=51102198"
-  },
-  {
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-   "link": "https://osano.ai/words/anthropic-is-evil",
-   "points": 414,
-   "comments": 174,
-   "hnLink": "https://news.ycombinator.com/item?id=51107845"
-  },
-  {
-   "title": "We have forgotten that privacy is a means, not a goal [video]",
-   "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-   "points": 45,
-   "comments": 11,
-   "hnLink": "https://news.ycombinator.com/item?id=51108394"
-  },
-  {
-   "title": "Building language models from scratch [video]",
-   "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "points": 188,
-   "comments": 19,
-   "hnLink": "https://news.ycombinator.com/item?id=51106023"
-  },
-  {
-   "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
-   "link": "https://arxiv.org/abs/2609.16720",
-   "points": 40,
-   "comments": 17,
-   "hnLink": "https://news.ycombinator.com/item?id=51108037"
-  },
-  {
-   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-   "link": "https://github.com/kpdyer/dualcoll",
-   "points": 97,
-   "comments": 12,
-   "hnLink": "https://news.ycombinator.com/item?id=51107070"
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "points": 75,
+   "comments": 10,
+   "hnLink": "https://news.ycombinator.com/item?id=51098506"
   }
  ],
  "publicAttentionSignal": [
   {
-   "title": "mbc 방송연예대상",
-   "traffic": "2000+"
-  },
-  {
-   "title": "프리미어리그",
-   "traffic": "500+"
-  },
-  {
-   "title": "헐 시티 대 리즈 유나이티드",
-   "traffic": "500+"
-  },
-  {
-   "title": "epl",
+   "title": "경유",
    "traffic": "200+"
   },
   {
-   "title": "토트넘 대 브라이턴",
-   "traffic": "10000+"
-  },
-  {
-   "title": "임현주",
+   "title": "대동기어",
    "traffic": "100+"
   },
   {
-   "title": "설현",
+   "title": "이란",
    "traffic": "200+"
   },
   {
-   "title": "ai",
+   "title": "총학생회",
+   "traffic": "5000+"
+  },
+  {
+   "title": "대장-홍대선",
    "traffic": "200+"
   },
   {
-   "title": "종합 부동산 세",
+   "title": "동구",
+   "traffic": "200+"
+  },
+  {
+   "title": "anthony davis",
+   "traffic": "100+"
+  },
+  {
+   "title": "김대호",
+   "traffic": "200+"
+  },
+  {
+   "title": "김정은",
    "traffic": "500+"
   },
   {
-   "title": "김진수",
+   "title": "나영석",
    "traffic": "200+"
   }
  ],
  "hackernews": [
   {
-   "title": "Unauthorized exfiltration from a testing environment",
-   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "points": 1307,
-   "comments": 683,
-   "hnLink": "https://news.ycombinator.com/item?id=51104011"
-  },
-  {
    "title": "A 26-year-old glibc bug that gives you root without a password",
    "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "points": 136,
-   "comments": 27,
+   "points": 735,
+   "comments": 282,
    "hnLink": "https://news.ycombinator.com/item?id=51109070"
+  },
+  {
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "points": 107,
+   "comments": 6,
+   "hnLink": "https://news.ycombinator.com/item?id=51111927"
+  },
+  {
+   "title": "Ask HN: Best short but information dense books?",
+   "link": "https://news.ycombinator.com/item?id=51109767",
+   "points": 293,
+   "comments": 234,
+   "hnLink": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "title": "Unauthorized exfiltration from a testing environment",
+   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "points": 1532,
+   "comments": 763,
+   "hnLink": "https://news.ycombinator.com/item?id=51104011"
   },
   {
    "title": "Europe's Electricity, Live",
    "link": "https://380kv.eu/",
-   "points": 394,
-   "comments": 167,
+   "points": 588,
+   "comments": 239,
    "hnLink": "https://news.ycombinator.com/item?id=51106419"
   },
   {
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "link": "https://github.com/simeronAI/marlin",
-   "points": 355,
-   "comments": 95,
-   "hnLink": "https://news.ycombinator.com/item?id=51105330"
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "points": 162,
+   "comments": 16,
+   "hnLink": "https://news.ycombinator.com/item?id=51106581"
   },
   {
-   "title": "Six Polls Say Americans Have Lost Confidence in Food Safety",
-   "link": "https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/",
+   "title": "Why is everyone making the same game?",
+   "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "points": 282,
+   "comments": 207,
+   "hnLink": "https://news.ycombinator.com/item?id=51110905"
+  },
+  {
+   "title": "ChatGPT Is Not Your Friend",
+   "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
    "points": 18,
-   "comments": 1,
-   "hnLink": "https://news.ycombinator.com/item?id=51109633"
+   "comments": 5,
+   "hnLink": "https://news.ycombinator.com/item?id=51112813"
+  },
+  {
+   "title": "Building a joyful and extensive font-testing machine",
+   "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+   "points": 32,
+   "comments": 2,
+   "hnLink": "https://news.ycombinator.com/item?id=51100388"
+  },
+  {
+   "title": "The next wave of software innovation will come from removing layers",
+   "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "points": 104,
+   "comments": 40,
+   "hnLink": "https://news.ycombinator.com/item?id=51105149"
   },
   {
    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
    "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "points": 27,
-   "comments": 6,
+   "points": 159,
+   "comments": 25,
    "hnLink": "https://news.ycombinator.com/item?id=51109304"
   },
   {
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "points": 665,
-   "comments": 367,
-   "hnLink": "https://news.ycombinator.com/item?id=51102198"
-  },
-  {
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-   "link": "https://osano.ai/words/anthropic-is-evil",
-   "points": 414,
-   "comments": 174,
-   "hnLink": "https://news.ycombinator.com/item?id=51107845"
-  },
-  {
-   "title": "We have forgotten that privacy is a means, not a goal [video]",
-   "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-   "points": 45,
-   "comments": 11,
-   "hnLink": "https://news.ycombinator.com/item?id=51108394"
-  },
-  {
-   "title": "Building language models from scratch [video]",
-   "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "points": 188,
-   "comments": 19,
-   "hnLink": "https://news.ycombinator.com/item?id=51106023"
-  },
-  {
-   "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
-   "link": "https://arxiv.org/abs/2609.16720",
-   "points": 40,
-   "comments": 17,
-   "hnLink": "https://news.ycombinator.com/item?id=51108037"
-  },
-  {
-   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-   "link": "https://github.com/kpdyer/dualcoll",
-   "points": 97,
-   "comments": 12,
-   "hnLink": "https://news.ycombinator.com/item?id=51107070"
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "points": 75,
+   "comments": 10,
+   "hnLink": "https://news.ycombinator.com/item?id=51098506"
   }
  ],
  "trends": [
   {
-   "title": "mbc 방송연예대상",
-   "traffic": "2000+"
-  },
-  {
-   "title": "프리미어리그",
-   "traffic": "500+"
-  },
-  {
-   "title": "헐 시티 대 리즈 유나이티드",
-   "traffic": "500+"
-  },
-  {
-   "title": "epl",
+   "title": "경유",
    "traffic": "200+"
   },
   {
-   "title": "토트넘 대 브라이턴",
-   "traffic": "10000+"
-  },
-  {
-   "title": "임현주",
+   "title": "대동기어",
    "traffic": "100+"
   },
   {
-   "title": "설현",
+   "title": "이란",
    "traffic": "200+"
   },
   {
-   "title": "ai",
+   "title": "총학생회",
+   "traffic": "5000+"
+  },
+  {
+   "title": "대장-홍대선",
    "traffic": "200+"
   },
   {
-   "title": "종합 부동산 세",
+   "title": "동구",
+   "traffic": "200+"
+  },
+  {
+   "title": "anthony davis",
+   "traffic": "100+"
+  },
+  {
+   "title": "김대호",
+   "traffic": "200+"
+  },
+  {
+   "title": "김정은",
    "traffic": "500+"
   },
   {
-   "title": "김진수",
+   "title": "나영석",
    "traffic": "200+"
   }
  ],
@@ -2879,30 +3031,31 @@
   },
   "crypto": {
    "btc": {
-    "usd": 48031,
-    "change24h": -1.3017462223769516
+    "usd": 48164,
+    "change24h": -1.7597825793860944
    },
    "eth": {
-    "usd": 1537.42,
-    "change24h": -1.2312111686683713
+    "usd": 1540.19,
+    "change24h": -2.2106368915126784
    }
   },
   "indices": {
-   "kospi": {
-    "price": 5238.44,
-    "changePct": -0.9810333551340849
+   "sp500": {
+    "price": 7393.4,
+    "changePct": 0.601973558882917
    },
    "nasdaq": {
     "price": 24936.332,
     "changePct": -0.32356834955678765
    },
-   "sp500": {
-    "price": 7393.4,
-    "changePct": 0.601973558882917
+   "kospi": {
+    "price": 5165.65,
+    "changePct": -0.14999777709480244
    }
   }
  },
  "errors": [
-  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "GN토픽/headlines/section/topic/SCIENCE: 429 Too Many Requests — https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=ko&gl=KR&ceid=KR:ko"
  ]
 }

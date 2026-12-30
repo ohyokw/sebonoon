@@ -1,9 +1,10 @@
 {
- "lastAttemptAt": "2026-12-29T21:10:16.654Z",
- "lastSuccessAt": "2026-12-29T21:10:16.654Z",
+ "lastAttemptAt": "2026-12-30T01:51:16.643Z",
+ "lastSuccessAt": "2026-12-30T01:51:16.643Z",
  "status": "partial",
  "errors": [
-  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/"
+  "CoinDesk: 429 Too Many Requests — https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "GN토픽/headlines/section/topic/SCIENCE: 429 Too Many Requests — https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=ko&gl=KR&ceid=KR:ko"
  ],
  "quality": {
   "passed": true,
